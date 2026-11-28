@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-11-28T12:29:07+00:00",
+  "aktualisiert": "2026-11-28T20:26:40+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Dynamo Dresden",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-parteitag-afd-sachsen-anhalt-100.html",
+      "titel": "Mehrere Tote bei russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
       "quelle": "Tagesschau",
-      "icon": "🔎"
+      "icon": "🌍"
     },
     {
       "rang": 2,
-      "titel": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-      "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
+      "titel": "Heil wirbt um Unterstützung",
+      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
       "rang": 3,
-      "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+      "titel": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
+      "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
       "quelle": "Tagesschau",
-      "icon": "🌍"
+      "icon": "🔎"
     }
   ]
 }
