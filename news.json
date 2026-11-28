@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-11-28T14:14:38+00:00",
+  "aktualisiert": "2026-11-28T21:47:03+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,166 +7,166 @@
   },
   "meldungen": [
     {
-      "titel": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
-      "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
+      "titel": "Georgien: Zehntausende Menschen demonstrieren für Annäherung an EU",
+      "link": "https://www.spiegel.de/ausland/georgien-zehntausende-menschen-demonstrieren-fuer-annaeherung-an-eu-a-f3fd3c30-c4f0-44ef-a6fb-528af66ca089#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T21:30:00+00:00"
+    },
+    {
+      "titel": "Mahmoud Abbas: Acht Staaten fordern Palästinenserwahl bis Ende März",
+      "link": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T21:12:00+00:00"
+    },
+    {
+      "titel": "New York feiert 100. Thanksgiving-Parade nach",
+      "link": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T14:07:57+00:00"
+      "veroeffentlicht": "2026-11-28T20:48:28+00:00"
     },
     {
-      "titel": "Prinzessin Cathrine teilt ihre Krebserfahrungen im Fernsehen: »Heal« wird ausgestrahlt",
-      "link": "https://www.spiegel.de/panorama/prinzessin-cathrine-teilt-ihre-krebserfahrungen-im-fernsehen-heal-wird-ausgestrahlt-a-a5c47371-57f2-407e-94fa-578779a0fcd0#ref=rss",
+      "titel": "Katy Perry und Justin Trudeau gönnen sich 100.000-Dollar-Luxus-Trip im Orient-Express",
+      "link": "https://www.spiegel.de/panorama/leute/katy-perry-und-justin-trudeau-goennen-sich-100-000-dollar-luxus-trip-im-orient-express-a-5b2a6ec0-8145-4f10-9a2f-e0b4915a1a10#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T14:02:00+00:00"
+      "veroeffentlicht": "2026-11-28T20:31:00+00:00"
     },
     {
-      "titel": "»Wetten, dass..?«: Samuel Koch würde neue Show mit den Kaulitz-Brüdern gern verfolgen",
-      "link": "https://www.spiegel.de/panorama/leute/wetten-dass-samuel-koch-wuerde-neue-show-mit-den-kaulitz-bruedern-gern-verfolgen-a-4528f6b8-222a-4663-ab17-237fd71bf8dd#ref=rss",
+      "titel": "RTL-Weihnachtsshow: Advent, Advent, das LED-Feuer brennt",
+      "link": "https://www.sueddeutsche.de/medien/punkt-12-rtl-weihnachten-katja-burkard-fernsehen-li.3587275",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T20:30:06+00:00"
+    },
+    {
+      "titel": "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
+      "link": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T13:44:00+00:00"
+      "veroeffentlicht": "2026-11-28T20:19:00+00:00"
+    },
+    {
+      "titel": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-28T20:06:42+00:00"
+    },
+    {
+      "titel": "Albanien: Elf Verletzte bei Protesten gegen Edi Rama in Tirana",
+      "link": "https://www.spiegel.de/ausland/albanien-elf-verletzte-bei-protesten-gegen-edi-rama-in-tirana-a-5b3e23e9-96d5-4d89-9829-5ae4d70b120d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T20:02:00+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: BSW sucht Nähe zur AfD und erfüllt Kreml-Traum",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-sucht-naehe-zur-afd-und-erfuellt-kreml-traum-a-ada1b4b1-0f46-4fa1-9d0b-6773cf6d93b2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T20:01:00+00:00"
+    },
+    {
+      "titel": "Nach zwei Tagen am Flughafen in Costa Rica: Uno-Sonderberichterstatterin Francesca Albanese reist weiter nach Mexico",
+      "link": "https://www.spiegel.de/ausland/nach-zwei-tagen-am-flughafen-in-costa-rica-uno-sonderberichterstatterin-francesca-albanese-reist-weiter-nach-mexico-a-6b6dd070-ba22-4b62-a353-be765846029f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T19:53:00+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: VfB Stuttgart und Eintracht Frankfurt trennen sich remis",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-vfb-stuttgart-und-eintracht-frankfurt-trennen-sich-remis-a-2b7d47c8-04d0-4da2-8ac2-f316417b173d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T19:37:00+00:00"
+    },
+    {
+      "titel": "Schach-WM: Dommaraju Gukesh beeindruckt mit einem herausragenden Damenzug",
+      "link": "https://www.spiegel.de/sport/schach/schach-wm-dommaraju-gukesh-beeindruckt-mit-einem-herausragenden-damenzug-a-25b32170-39ee-4e45-9ddd-9f09619766b9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T19:32:00+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Selenskij weitet Zensur aus: Keine Berichte über Schäden an kritischer Infrastruktur",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T19:26:42+00:00"
+    },
+    {
+      "titel": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
+      "link": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-28T19:10:23+00:00"
+    },
+    {
+      "titel": "8:1 gegen Schalke 04: In Paderborn singen sie „Zieht den Bayern die Lederhosen aus“",
+      "link": "https://www.sueddeutsche.de/sport/paderborn-schalke-bundesliga-li.3587717",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T18:32:53+00:00"
+    },
+    {
+      "titel": "Newsblog zu Nahost: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-news-israel-netanjahu-eisenkot-angebot-abwechseln-regierungsfuehrung-li.3586371",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T18:17:42+00:00"
+    },
+    {
+      "titel": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-28T18:08:12+00:00"
+    },
+    {
+      "titel": "AfD-Kurs des BSW: Mit Vernunft hat das nichts zu tun",
+      "link": "https://www.sueddeutsche.de/meinung/bsw-afd-sahra-wagenknecht-kommentar-parteitag-brandmauer-li.3587667",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T18:02:06+00:00"
     },
     {
       "titel": "BSW-Parteitag: „What the fuck! Seit wann sind wir Partner der AfD?“",
-      "link": "https://www.sueddeutsche.de/politik/bsw-parteitag-dresden-afd-sahra-wagenknecht-abgrenzung-zusammenarbeit-klaus-ernst-austritte-li.3587237",
+      "link": "https://www.sueddeutsche.de/politik/bsw-parteitag-dresden-afd-brandmauer-sahra-wagenknecht-zusammenarbeit-klaus-ernst-austritte-li.3587237",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-28T13:41:36+00:00"
+      "veroeffentlicht": "2026-11-28T17:59:08+00:00"
     },
     {
-      "titel": "Israel: Zwei Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-      "link": "https://www.spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T13:39:00+00:00"
-    },
-    {
-      "titel": "»GTA 6« im Test: An der erzählerisch interessantesten Stelle verlässt das Spiel der Mut",
-      "link": "https://www.spiegel.de/netzwelt/games/gta-6-im-test-an-der-erzaehlerisch-interessantesten-stelle-verlaesst-das-spiel-der-mut-a-a12e639b-dfe0-4a40-9c1b-23be246b4261#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T13:36:00+00:00"
-    },
-    {
-      "titel": "AfD: BSW lehnt Antrag auf schärfere Abgrenzung von AfD ab",
-      "link": "https://www.spiegel.de/politik/deutschland/afd-bsw-lehnt-antrag-auf-schaerfere-abgrenzung-von-afd-ab-a-7498235e-a24f-464f-92ef-8e1194d23ce7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T13:28:00+00:00"
-    },
-    {
-      "titel": "Jusos wollen Frau ohne Regierungsamt an SPD-Spitze",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html",
+      "titel": "Warum die Preise wieder stärker steigen könnten",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T13:05:47+00:00"
+      "veroeffentlicht": "2026-11-28T17:46:10+00:00"
     },
     {
-      "titel": "Mehrere Opfer bei Explosion nahe einer Schule in Afghanistan",
-      "link": "https://www.tagesschau.de/ausland/asien/explosion-an-schule-in-afghanistan-100.html",
+      "titel": "FC Bayern beim HSV: Kimmich fliegt und der Hamburger Plan geht auf",
+      "link": "https://www.sueddeutsche.de/sport/fc-bayern-hsv-bundesliga-laimer-li.3587675",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T17:17:51+00:00"
+    },
+    {
+      "titel": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
+      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T12:59:51+00:00"
+      "veroeffentlicht": "2026-11-28T17:15:17+00:00"
     },
     {
-      "titel": "Deutschland: Beginn der Ski-Saison - mit Neuschnee und höheren Preisen",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/ski-saison-deutschland-100.html",
+      "titel": "Bundesliga: Köln feiert eine lustige Sitzung, Mainz ein spätes 2:1",
+      "link": "https://www.sueddeutsche.de/sport/bundesliga-spieltag-ueberblick-zusammenfassung-li.3587283",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T16:45:49+00:00"
+    },
+    {
+      "titel": "Europa-Forum der CSU: Weber an die CSU: „Gönnt bitte Europa Erfolge“",
+      "link": "https://www.sueddeutsche.de/bayern/csu-europa-forum-soeder-weber-li.3585290",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T16:28:52+00:00"
+    },
+    {
+      "titel": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
+      "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T12:48:02+00:00"
+      "veroeffentlicht": "2026-11-28T16:10:05+00:00"
     },
     {
-      "titel": "Premier League: Chelsea-Profi Wesley Fofana von eigenen Fans ausgepfiffen",
-      "link": "https://www.spiegel.de/sport/fussball/premier-league-chelsea-profi-wesley-fofana-von-eigenen-fans-ausgepfiffen-a-c872d14b-6ccc-4c06-92ac-fa41bb8f9c31#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T12:35:00+00:00"
-    },
-    {
-      "titel": "Flugverkehr am Airport Köln/Bonn nach Drohnensichtung zeitweise gestoppt",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/drohnensichtung-flugverkehr-am-airport-koelnbonn-gestoppt-100.html",
+      "titel": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
+      "link": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T12:35:00+00:00"
+      "veroeffentlicht": "2026-11-28T15:50:05+00:00"
     },
     {
-      "titel": "BSW und AfD: Fabio De Masi wirbt für sachbezogene Zusammenarbeit",
-      "link": "https://www.spiegel.de/politik/deutschland/bsw-und-afd-fabio-de-masi-wirbt-fuer-sachbezogene-zusammenarbeit-a-858dd2c9-8a00-41ef-925a-90558ed76c30#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T12:27:00+00:00"
-    },
-    {
-      "titel": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
-      "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
+      "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
+      "link": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T12:20:29+00:00"
-    },
-    {
-      "titel": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T12:16:17+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Selenskij: Angriff auf russisches Schiff in Libyen nicht abgesprochen",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-meloni-kritik-angriff-russisches-schiff-libyen-li.3585810",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-28T12:04:10+00:00"
-    },
-    {
-      "titel": "Debatte: Jean-Luc Mélenchon und die Kunst des Weglassens",
-      "link": "https://www.sueddeutsche.de/kultur/melenchon-berlin-auftritt-frankreich-li.3585934",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-28T11:52:16+00:00"
-    },
-    {
-      "titel": "Zug von Ulm nach Memmingen: Zwei Männer nach Streit in Regionalbahn schwer verletzt",
-      "link": "https://www.spiegel.de/panorama/justiz/zug-von-ulm-nach-memmingen-zwei-maenner-nach-streit-in-regionalbahn-schwer-verletzt-a-cb8c5387-108b-4282-be9d-81d4d4b021dd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T11:28:00+00:00"
-    },
-    {
-      "titel": "USA nach den Midterms: Kommt jetzt das Aus für neue Mega-Data-Center?",
-      "link": "https://www.spiegel.de/ausland/usa-nach-den-midterms-kommt-jetzt-das-aus-fuer-neue-mega-data-center-a-e42518f5-8ec9-4177-9ac7-a6f2d42e366e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T11:20:00+00:00"
-    },
-    {
-      "titel": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-      "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T10:11:40+00:00"
-    },
-    {
-      "titel": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-      "link": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T09:58:16+00:00"
-    },
-    {
-      "titel": "USA: Noch immer Hunderttausende nach Sturm ohne Strom",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-sturm-stromausfall-ostkueste-pennsylvania-li.3578585",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T22:28:30+00:00"
-    },
-    {
-      "titel": "Schach-WM: „Dieser Zug wurde im Spitzenschach seit 40 Jahren nicht mehr gespielt“",
-      "link": "https://www.sueddeutsche.de/sport/schach-wm-analyse-video-kindermann-li.3587378",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T16:17:11+00:00"
-    },
-    {
-      "titel": "Schifffahrt: Vor diesen Spionen kann sich niemand verstecken",
-      "link": "https://www.sueddeutsche.de/wissen/seevoegel-schiffe-artenschutz-fernerkundung-ais-li.3584671",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T15:54:22+00:00"
-    },
-    {
-      "titel": "Jamal Musiala und der FC Bayern: Die Geschichte einer Eskalation",
-      "link": "https://www.sueddeutsche.de/sport/musiala-rummenigge-fc-bayern-hoeness-vertrag-muskelfaserriss-li.3587105",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T15:35:54+00:00"
-    },
-    {
-      "titel": "Nazi-Vergangenheit: Der schwere Umgang mit dem anderen Leben des Günter Leifheit",
-      "link": "https://www.sueddeutsche.de/wirtschaft/guenter-leifheit-nassau-ns-vergangenheit-waffen-ss-maezen-li.3568755",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T15:11:20+00:00"
-    },
-    {
-      "titel": "Jamal Musiala: Gar nicht so einfach, in einer kranken Branche gesund zu werden",
-      "link": "https://www.sueddeutsche.de/meinung/jamal-musiala-fc-bayern-muenchen-kommentar-rummenigge-profifussball-li.3586823",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-27T15:08:19+00:00"
+      "veroeffentlicht": "2026-11-28T15:45:16+00:00"
     }
   ]
 }
