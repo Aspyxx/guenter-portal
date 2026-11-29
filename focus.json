@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-11-29T17:25:48+00:00",
+  "aktualisiert": "2026-11-29T23:13:05+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
       "quelle": "Tagesschau",
       "icon": "🌍"
     },
     {
-      "rang": 2,
-      "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
       "rang": 3,
-      "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+      "titel": "Umfragen deuten auf Sieg der Opposition hin",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
       "quelle": "Tagesschau",
-      "icon": "🔎"
+      "icon": "🏛️"
     }
   ]
 }
