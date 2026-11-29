@@ -1,11 +1,77 @@
 {
-  "aktualisiert": "2026-11-28T21:47:03+00:00",
+  "aktualisiert": "2026-11-29T03:03:14+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-29T01:43:27+00:00"
+    },
+    {
+      "titel": "Erdbeben in Kalifornien verursacht leichte Schäden",
+      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-29T01:42:59+00:00"
+    },
+    {
+      "titel": "Lakenheath: US-Armee wehrt Drohnen an britischer Luftwaffenbasis ab",
+      "link": "https://www.spiegel.de/ausland/lakenheath-us-armee-wehrt-drohnen-an-britischer-luftwaffenbasis-ab-a-79dce480-bc4c-4292-bb7f-7cbc76aa6058#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-29T01:08:00+00:00"
+    },
+    {
+      "titel": "USA: Los Angeles verzeichnet Erdbeben der Stärke 5.0",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-sturm-stromausfall-ostkueste-erdbeben-li.3578585",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-29T00:28:42+00:00"
+    },
+    {
+      "titel": "Box-Weltmeister Agit Kabayel: Deutschland, dein Champion",
+      "link": "https://www.spiegel.de/sport/boxen/box-weltmeister-agit-kabayel-deutschland-dein-champion-a-12303352-43bd-4c46-a5ea-2d002bee4725#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-29T00:13:00+00:00"
+    },
+    {
+      "titel": "Kalifornien: Stärkstes Erdbeben seit einem Jahrzehnt erschüttert Los Angeles",
+      "link": "https://www.spiegel.de/panorama/kalifornien-staerkstes-erdbeben-seit-einem-jahrzehnt-erschuettert-los-angeles-a-439163be-9144-4754-8292-f2ec7e4896a6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T23:33:00+00:00"
+    },
+    {
+      "titel": "FC Bayern München nach dem 0:0 beim HSV: Abgelenkt vom Musiala-Fall hat man fast vergessen - Die Bayern sind in Not",
+      "link": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-nach-dem-0-0-beim-hsv-abgelenkt-vom-musiala-fall-hat-man-fast-vergessen-die-bayern-sind-in-not-a-bee9aebf-c62b-472d-8509-5f1b88297f4f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T22:56:00+00:00"
+    },
+    {
+      "titel": "Florian Silbereisen und Ross Antony stolpern im Dackelkostüm übereinander",
+      "link": "https://www.spiegel.de/kultur/tv/florian-silbereisen-und-ross-antony-stolpern-im-dackelkostuem-uebereinander-a-1a75a79a-8dde-49a5-804b-0da95ac27d6f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T22:44:00+00:00"
+    },
+    {
+      "titel": "Wolodymyr Selenskyj: Ukrainischer Angriff auf russisches Schiff in Libyen war nicht abgesprochen",
+      "link": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-ukrainischer-angriff-auf-russisches-schiff-in-libyen-war-nicht-abgesprochen-a-4aa43e5d-84d5-49a1-90f4-088a91b1d35c#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T22:34:00+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: Mauro Lustrinelli muss als Trainer von Union Berlin gehen",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-mauro-lustrinelli-muss-als-trainer-von-union-berlin-gehen-a-5a5a6ebe-47bf-4a23-bc25-efafd11d022a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-28T22:24:00+00:00"
+    },
+    {
+      "titel": "Bundesliga: Union Berlin trennt sich von Trainer Lustrinelli",
+      "link": "https://www.sueddeutsche.de/sport/union-trainer-trennung-lustrinelli-heldt-li.3587754",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-28T22:03:17+00:00"
+    },
     {
       "titel": "Georgien: Zehntausende Menschen demonstrieren für Annäherung an EU",
       "link": "https://www.spiegel.de/ausland/georgien-zehntausende-menschen-demonstrieren-fuer-annaeherung-an-eu-a-f3fd3c30-c4f0-44ef-a6fb-528af66ca089#ref=rss",
@@ -25,58 +91,16 @@
       "veroeffentlicht": "2026-11-28T20:48:28+00:00"
     },
     {
-      "titel": "Katy Perry und Justin Trudeau gönnen sich 100.000-Dollar-Luxus-Trip im Orient-Express",
-      "link": "https://www.spiegel.de/panorama/leute/katy-perry-und-justin-trudeau-goennen-sich-100-000-dollar-luxus-trip-im-orient-express-a-5b2a6ec0-8145-4f10-9a2f-e0b4915a1a10#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T20:31:00+00:00"
-    },
-    {
       "titel": "RTL-Weihnachtsshow: Advent, Advent, das LED-Feuer brennt",
       "link": "https://www.sueddeutsche.de/medien/punkt-12-rtl-weihnachten-katja-burkard-fernsehen-li.3587275",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-11-28T20:30:06+00:00"
     },
     {
-      "titel": "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
-      "link": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T20:19:00+00:00"
-    },
-    {
       "titel": "Analyse: Wagenknecht setzt sich durch und spaltet das BSW",
       "link": "https://www.tagesschau.de/inland/innenpolitik/analyse-bsw-bundesparteitag-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-11-28T20:06:42+00:00"
-    },
-    {
-      "titel": "Albanien: Elf Verletzte bei Protesten gegen Edi Rama in Tirana",
-      "link": "https://www.spiegel.de/ausland/albanien-elf-verletzte-bei-protesten-gegen-edi-rama-in-tirana-a-5b3e23e9-96d5-4d89-9829-5ae4d70b120d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T20:02:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: BSW sucht Nähe zur AfD und erfüllt Kreml-Traum",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-bsw-sucht-naehe-zur-afd-und-erfuellt-kreml-traum-a-ada1b4b1-0f46-4fa1-9d0b-6773cf6d93b2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T20:01:00+00:00"
-    },
-    {
-      "titel": "Nach zwei Tagen am Flughafen in Costa Rica: Uno-Sonderberichterstatterin Francesca Albanese reist weiter nach Mexico",
-      "link": "https://www.spiegel.de/ausland/nach-zwei-tagen-am-flughafen-in-costa-rica-uno-sonderberichterstatterin-francesca-albanese-reist-weiter-nach-mexico-a-6b6dd070-ba22-4b62-a353-be765846029f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T19:53:00+00:00"
-    },
-    {
-      "titel": "Fußball-Bundesliga: VfB Stuttgart und Eintracht Frankfurt trennen sich remis",
-      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-vfb-stuttgart-und-eintracht-frankfurt-trennen-sich-remis-a-2b7d47c8-04d0-4da2-8ac2-f316417b173d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T19:37:00+00:00"
-    },
-    {
-      "titel": "Schach-WM: Dommaraju Gukesh beeindruckt mit einem herausragenden Damenzug",
-      "link": "https://www.spiegel.de/sport/schach/schach-wm-dommaraju-gukesh-beeindruckt-mit-einem-herausragenden-damenzug-a-25b32170-39ee-4e45-9ddd-9f09619766b9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-28T19:32:00+00:00"
     },
     {
       "titel": "Krieg in der Ukraine: Selenskij weitet Zensur aus: Keine Berichte über Schäden an kritischer Infrastruktur",
@@ -139,34 +163,10 @@
       "veroeffentlicht": "2026-11-28T17:15:17+00:00"
     },
     {
-      "titel": "Bundesliga: Köln feiert eine lustige Sitzung, Mainz ein spätes 2:1",
-      "link": "https://www.sueddeutsche.de/sport/bundesliga-spieltag-ueberblick-zusammenfassung-li.3587283",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-28T16:45:49+00:00"
-    },
-    {
-      "titel": "Europa-Forum der CSU: Weber an die CSU: „Gönnt bitte Europa Erfolge“",
-      "link": "https://www.sueddeutsche.de/bayern/csu-europa-forum-soeder-weber-li.3585290",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-28T16:28:52+00:00"
-    },
-    {
       "titel": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
       "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-11-28T16:10:05+00:00"
-    },
-    {
-      "titel": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
-      "link": "https://www.tagesschau.de/ausland/europa/proteste-gegen-regierungschef-in-albanien-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T15:50:05+00:00"
-    },
-    {
-      "titel": "Ölförderung vor Falklandinseln: Seegerichtshof weist Antrag Argentiniens ab",
-      "link": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-28T15:45:16+00:00"
     }
   ]
 }
