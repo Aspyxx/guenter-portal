@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-11-29T01:27:08+00:00",
+  "aktualisiert": "2026-11-29T08:59:09+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Klingbeil verteidigt Rentenkonzept gegen Kritik",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Mehrere Tote bei russischen Angriffen",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
       "quelle": "Tagesschau",
       "icon": "🌍"
     },
     {
-      "rang": 2,
-      "titel": "Heil wirbt um Unterstützung",
-      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
       "rang": 3,
-      "titel": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-      "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
+      "titel": "Beach-Boys-Mitgründer Mike Love ist tot",
+      "link": "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
