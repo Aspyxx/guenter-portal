@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-11-30T02:13:33+00:00",
+  "aktualisiert": "2026-11-30T11:51:02+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,166 +7,166 @@
   },
   "meldungen": [
     {
-      "titel": "WM-Vorbereitung: DFB-Frauen verlieren Stresstest in Argentinien",
-      "link": "https://www.spiegel.de/sport/fussball/wm-vorbereitung-dfb-frauen-verlieren-stresstest-in-argentinien-a-5a91a570-d59a-477a-bf45-4fe3159542b1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-30T02:08:00+00:00"
+      "titel": "Israelische Siedler greifen Journalisten im Westjordanland an",
+      "link": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T11:34:15+00:00"
     },
     {
-      "titel": "Spanien: Konservative und Rechte gewinnen Parlamentswahl in Spanien",
-      "link": "https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470",
+      "titel": "Künstliche Intelligenz: Die Justiz setzt auf KI-Hilfe – bloß wie?",
+      "link": "https://www.spiegel.de/panorama/justiz/kuenstliche-intelligenz-die-justiz-setzt-auf-ki-hilfe-bloss-wie-a-14301d22-8d1b-4fe0-afdd-7a148153b3db#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T11:28:00+00:00"
+    },
+    {
+      "titel": "Spanien – Wahl: Pedro Sánchez tritt als sozialistischer Parteichef zurück",
+      "link": "https://www.spiegel.de/ausland/spanien-wahl-pedro-sanchez-tritt-als-sozialistischer-parteichef-zurueck-a-ef60ac3b-2fd0-4d44-b548-34b3e9990c1b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T11:27:00+00:00"
+    },
+    {
+      "titel": "Peter Hajek gestorben: »Kommissar Rex«-Erfinder und »Apropos Film«-Macher",
+      "link": "https://www.spiegel.de/kultur/tv/peter-hajek-gestorben-kommissar-rex-erfinder-und-apropos-film-macher-a-7ea85c31-15f8-4a27-823e-b74a7698aad8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T11:23:00+00:00"
+    },
+    {
+      "titel": "Klimaschutz: Umweltverband klagt gegen fossile Vorhaben der Bundesregierung",
+      "link": "https://www.spiegel.de/politik/klimaschutz-umweltverband-klagt-gegen-fossile-vorhaben-der-bundesregierung-a-a8219faa-9932-43ac-af16-d849e4d0036d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T11:10:00+00:00"
+    },
+    {
+      "titel": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
+      "link": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T11:05:38+00:00"
+    },
+    {
+      "titel": "Meteorologie: Wie wird der Winter?",
+      "link": "https://www.sueddeutsche.de/wissen/winterwetter-polarwirbel-meteorologie-prognose-li.3579555",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-30T00:48:29+00:00"
+      "veroeffentlicht": "2026-11-30T11:00:54+00:00"
     },
     {
-      "titel": "Harry Styles in Melbourne: Frau stürzt von Absperrung und verletzt sich",
-      "link": "https://www.spiegel.de/panorama/leute/harry-styles-in-melbourne-frau-stuerzt-von-absperrung-und-verletzt-sich-a-c837f73f-88b4-4313-a62b-ad2599419a9c#ref=rss",
+      "titel": "80. Geburtstag: Marina Abramović - Ikone der Performancekunst",
+      "link": "https://www.tagesschau.de/kultur/marina-abramovic-110.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T10:47:15+00:00"
+    },
+    {
+      "titel": "Südafrika: Flusspferd tötet Touristin",
+      "link": "https://www.spiegel.de/panorama/suedafrika-flusspferd-toetet-touristin-a-fc591d6e-0851-4000-aaf2-2c0702474f26#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-30T00:42:00+00:00"
+      "veroeffentlicht": "2026-11-30T10:44:00+00:00"
+    },
+    {
+      "titel": "Chile: 14 französische Läufer in geschützter Atacama-Stätte festgenommen",
+      "link": "https://www.spiegel.de/sport/leichtathletik/chile-14-franzoesische-laeufer-in-geschuetzter-atacama-staette-festgenommen-a-ebc787a7-e7cb-4e6a-94db-c7b0f4ba99a1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T10:41:00+00:00"
+    },
+    {
+      "titel": "Umgang mit der AfD: Die FDP reißt die Brandmauer ein. Aber wen interessiert das noch",
+      "link": "https://www.sueddeutsche.de/meinung/kommentar-fdp-kubicki-afd-liberalismus-li.3588279",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-30T10:14:42+00:00"
+    },
+    {
+      "titel": "DFB-Frauen: Argentiniens Leidenschaft ist zu viel für Wücks Team",
+      "link": "https://www.sueddeutsche.de/sport/dfb-frauen-deutschland-argentinien-li.3588150",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-30T10:12:55+00:00"
+    },
+    {
+      "titel": "AfD in Sachsen-Anhalt: Kann die Partei die Schulen wirklich umkrempeln?",
+      "link": "https://www.spiegel.de/panorama/bildung/afd-in-sachsen-anhalt-kann-die-partei-die-schulen-wirklich-umkrempeln-a-78b1322f-7f55-4360-8d40-992c64e6d1c6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T10:10:00+00:00"
+    },
+    {
+      "titel": "Rodrigo Duterte: Ex-Präsident der Philippinen weist in Den Haag Schuldvorwurf zurück",
+      "link": "https://www.spiegel.de/ausland/rodrigo-duterte-ex-praesident-der-philippinen-weist-in-den-haag-schuldvorwurf-zurueck-a-bc5f786f-95b4-4369-8741-6810659f6803#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T10:09:00+00:00"
+    },
+    {
+      "titel": "Kanzler Merz zu Papstaudienz in Rom eingetroffen",
+      "link": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T09:55:34+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: Jess Thorup soll Union Berlin vor dem Abstieg retten",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-jess-thorup-soll-union-berlin-vor-dem-abstieg-retten-a-08ec0b62-ff94-4488-b199-2366835603ad#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-11-30T09:53:00+00:00"
+    },
+    {
+      "titel": "80er-Revival: Mit dem Walkman zurück zum Mixtape",
+      "link": "https://www.sueddeutsche.de/panorama/sony-walkman-musik-nostalgie-2026-li.3587188",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-30T09:49:43+00:00"
+    },
+    {
+      "titel": "Nordkoreas Machthaber Kim vor Besuch in China",
+      "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T09:47:52+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+      "link": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T09:45:51+00:00"
+    },
+    {
+      "titel": "Marktbericht: DAX legt vor Inflationsdaten zu",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T09:43:20+00:00"
+    },
+    {
+      "titel": "Brandmauer: „Es heißt nicht, mit der AfD zu verhandeln“",
+      "link": "https://www.sueddeutsche.de/politik/fdp-afd-brandmauer-beschluss-strack-zimmermann-li.3588286",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-30T09:38:34+00:00"
+    },
+    {
+      "titel": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-11-30T09:16:27+00:00"
+    },
+    {
+      "titel": "„Caren Miosga“: Die Bratwurst in stürmischen Zeiten",
+      "link": "https://www.sueddeutsche.de/medien/hubertus-heil-caren-miosga-spd-tv-kritik-li.3587882",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-11-30T09:06:26+00:00"
     },
     {
       "titel": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
       "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-30T00:04:18+00:00"
+      "veroeffentlicht": "2026-11-30T09:06:09+00:00"
     },
     {
-      "titel": "Spanien-Wahl: Alberto Núñez Feijóo gewinnt, Pedro Sánchez abgewählt – die vier Lehren",
-      "link": "https://www.spiegel.de/ausland/spanien-wahl-im-liveticker-verliert-pedro-sanchez-sein-amt-a-0a7336c9-24b5-4ff5-9630-bfa34f995123#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-30T00:04:00+00:00"
-    },
-    {
-      "titel": "Wahl in Israel: Gadi Eisenkot und Benjamin Netanyahu brechen Koalitionsgespräche ab",
-      "link": "https://www.spiegel.de/ausland/wahl-in-israel-gadi-eisenkot-und-benjamin-netanyahu-brechen-koalitionsgespraeche-ab-a-529380fe-f2a7-4400-8a03-0e5ab904eba5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T22:16:00+00:00"
-    },
-    {
-      "titel": "Spanien: Rechtsbündnis gewinnt Parlamentswahl",
-      "link": "https://www.sueddeutsche.de/politik/wahl-spanien-pedro-sanchez-li.3588093",
+      "titel": "Newsblog zu Nahost: Israel billigt begrenzten Einsatz internationaler Truppen im Gazastreifen",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-israel-friedenstruppe-gaza-entwaffnung-hamas-li.3586371",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T22:07:42+00:00"
+      "veroeffentlicht": "2026-11-30T08:49:41+00:00"
     },
     {
-      "titel": "Fußball-Bundesliga: Bayer Leverkusen fügt Borussia Dortmund erste Saisonniederlage zu",
-      "link": "https://www.spiegel.de/sport/formel1/fussball-bundesliga-bayer-leverkusen-fuegt-borussia-dortmund-erste-saisonniederlage-zu-a-e2ee8575-6cb0-4a1f-b57e-62bd743881aa#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T21:17:00+00:00"
-    },
-    {
-      "titel": "AfD: FDP gibt Brandmauer bei Abstimmungen auf",
-      "link": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T21:14:00+00:00"
-    },
-    {
-      "titel": "Wahl in Sachsen-Anhalt: SPD, Linke und Grüne planen offenbar Protest gegen Siegmund-Wahl in Magdeburg",
-      "link": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T20:41:00+00:00"
-    },
-    {
-      "titel": "Katharina Thalbach: Schauspielerin findet sich »als Privatperson relativ uninteressant«",
-      "link": "https://www.spiegel.de/panorama/katharina-thalbach-schauspielerin-findet-sich-als-privatperson-relativ-uninteressant-a-b9e0bf0e-80bf-420e-9cb9-987ba8ab1f11#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T20:34:00+00:00"
-    },
-    {
-      "titel": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T20:29:30+00:00"
-    },
-    {
-      "titel": "Schach-WM: Ein fataler Damentausch entscheidet die fünfte Partie",
-      "link": "https://www.sueddeutsche.de/sport/schach-wm-partie-5-gukesh-dommaraju-javokhir-sindarov-niederlage-li.3588127",
+      "titel": "Formel 1 in Katar: Einer sammelt das Trümmerteil auf: George Russell",
+      "link": "https://www.sueddeutsche.de/sport/formel-1-katar-grand-prix-george-russell-truemmerteil-li.3588151",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T20:16:02+00:00"
+      "veroeffentlicht": "2026-11-30T08:28:02+00:00"
     },
     {
-      "titel": "Harry-Potter-Weihnachtsmarkt in München: Vor dem Eingang bilden sich »Schlangen des Schreckens«",
-      "link": "https://www.spiegel.de/kultur/harry-potter-weihnachtsmarkt-in-muenchen-vor-dem-eingang-bilden-sich-schlangen-des-schreckens-a-ab46ae7d-18a4-43d6-a3e9-bf9cc6d66f61#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-11-29T19:44:00+00:00"
-    },
-    {
-      "titel": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T19:34:37+00:00"
-    },
-    {
-      "titel": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T18:44:09+00:00"
-    },
-    {
-      "titel": "Schweizer stimmen für Lockerung der Waffenexporte",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T18:19:36+00:00"
-    },
-    {
-      "titel": "Schuster bleibt Präsident des Zentralrats der Juden",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T16:56:34+00:00"
-    },
-    {
-      "titel": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T16:41:03+00:00"
-    },
-    {
-      "titel": "Newsblog zu den Landtagswahlen: SPD-Bundestagsfraktion plant Anti-AfD-Protest in Magdeburg",
-      "link": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-spd-protest-bundestag-fraktion-li.3540501",
+      "titel": "Regierungswechsel: Konservative und Rechte gewinnen Parlamentswahl in Spanien",
+      "link": "https://www.sueddeutsche.de/politik/spanien-parlamentswahl-alberto-nunez-feijoo-pedro-sanchez-vox-li.3585470",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T16:37:25+00:00"
-    },
-    {
-      "titel": "Volksabstimmung: Schweizer votieren für einfachere Waffenexporte",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T16:08:50+00:00"
-    },
-    {
-      "titel": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-11-29T15:44:41+00:00"
-    },
-    {
-      "titel": "Merchandising: Daran kann nur Voldemort schuld sein",
-      "link": "https://www.sueddeutsche.de/medien/hbo-weihnachtsmarkt-streamingdienste-praterinsel-polizei-li.3585249",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T14:35:05+00:00"
-    },
-    {
-      "titel": "Serbien: Er wird wohl neuer Präsident des Landes",
-      "link": "https://www.sueddeutsche.de/politik/radomir-saicic-serbien-praesidentschaftswahl-2026-studentenliste-li.3587119",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T14:15:50+00:00"
-    },
-    {
-      "titel": "Schweiz: Ein wichtiges Signal an die Rüstungsindustrie – und an Europa",
-      "link": "https://www.sueddeutsche.de/meinung/schweiz-referendum-kriegsmaterialgesetz-waffen-kommentar-li.3587130",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T14:14:29+00:00"
-    },
-    {
-      "titel": "Rüstungsexporte: Die Schweiz öffnet die Waffenkammer – aber nicht für die Ukraine",
-      "link": "https://www.sueddeutsche.de/politik/schweiz-waffenexporte-ruestungsmaterial-referendum-abstimmung-li.3587047",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T13:48:39+00:00"
-    },
-    {
-      "titel": "Rentenreform: Warum der Widerstand in der Union gegen Schweitzers Rentenpläne wächst",
-      "link": "https://www.sueddeutsche.de/politik/rentenreform-union-alexander-schweitzer-fruehrente-nachhaltigkeitsfaktor-li.3587856",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-11-29T13:29:44+00:00"
+      "veroeffentlicht": "2026-11-30T00:48:29+00:00"
     }
   ]
 }
