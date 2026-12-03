@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-02T03:10:15+00:00",
+  "aktualisiert": "2026-12-03T02:44:42+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Warren Buffett",
-      "link": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html",
+      "titel": "DAX schließt erneut im Plus",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+      "quelle": "Tagesschau",
+      "icon": "📈"
+    },
+    {
+      "rang": 2,
+      "titel": "Was Anleger von Warren Buffett lernen können",
+      "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
-      "rang": 2,
-      "titel": "Mit militärischen Ehren für die sozialistische Sache",
-      "link": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🌍"
-    },
-    {
       "rang": 3,
-      "titel": "Unwetter in Deutschland",
-      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-100.html",
+      "titel": "Pläne der Bundesregierung - Milliarden für deutsche Weltraumbewaffnung",
+      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/weltraum-waffen-bundesregierung-100.html",
       "quelle": "Tagesschau",
-      "icon": "⛈️"
+      "icon": "🔎"
     }
   ]
 }
