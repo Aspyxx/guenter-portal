@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-04T03:38:23+00:00",
+  "aktualisiert": "2026-12-04T13:49:26+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Ukraine Krieg Nato",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-todesopfer-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🌍"
-    },
-    {
-      "rang": 2,
-      "titel": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+      "titel": "Die Grünen wollen raus aus der Nische",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
+      "rang": 2,
+      "titel": "Anthropic steigt in den Nasdaq 100 auf",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+      "quelle": "Tagesschau",
+      "icon": "📈"
+    },
+    {
       "rang": 3,
-      "titel": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
-      "link": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+      "titel": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
