@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-04T18:26:16+00:00",
+  "aktualisiert": "2026-12-05T01:23:59+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,40 +7,142 @@
   },
   "meldungen": [
     {
+      "titel": "US-Kampfjet F-16 nahe Straße von Hormus abgestürzt – Pilot wohlauf",
+      "link": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T01:07:00+00:00"
+    },
+    {
+      "titel": "Lars Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
+      "link": "https://www.spiegel.de/politik/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T00:35:00+00:00"
+    },
+    {
+      "titel": "Tool Artex: Hacker sollen mit KI in Systeme von US-Behörden eingedrungen sein",
+      "link": "https://www.spiegel.de/netzwelt/tool-artex-hacker-sollen-mit-ki-in-systeme-von-us-behoerden-eingedrungen-sein-a-2c5cfa94-c8e1-4072-87de-83d479de4473#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T00:06:00+00:00"
+    },
+    {
+      "titel": "Grüne und AfD: „Jetzt bloß nicht weichen“",
+      "link": "https://www.sueddeutsche.de/politik/gruene-afd-parteitag-felix-banaszak-sachsen-anhalt-2026-li.3590816",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T23:40:44+00:00"
+    },
+    {
+      "titel": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+      "link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T23:04:32+00:00"
+    },
+    {
+      "titel": "Virginia: Mutter und Sohn von ihren Hunden getötet",
+      "link": "https://www.spiegel.de/panorama/virginia-mutter-und-sohn-von-ihren-hunden-getoetet-a-a0708b4d-1ea4-4ba4-83bd-536553e08eff#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T22:26:00+00:00"
+    },
+    {
+      "titel": "Ukrainekrieg: Selenskyj verdoppelt Mindestsold auf umgerechnet 821 Euro",
+      "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-verdoppelt-mindestsold-auf-umgerechnet-821-euro-a-a679ea77-4a22-411f-87fc-17c8a6888c89#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T21:56:00+00:00"
+    },
+    {
+      "titel": "FC Bayern: Münchner nach Erfolg gegen Paderborn an Tabellenspitze",
+      "link": "https://www.spiegel.de/sport/fc-bayern-muenchner-nach-erfolg-gegen-paderborn-an-tabellenspitze-a-b7785c74-1764-42d8-aa0a-4a89af463390#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T21:45:00+00:00"
+    },
+    {
+      "titel": "Knapper Sieg gegen Paderborn: Die Bayern feiern ihren Ulle",
+      "link": "https://www.sueddeutsche.de/sport/bayern-muenchen-sven-ulreich-paderborn-bundesliga-li.3591141",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T21:29:38+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Selenskij verdoppelt Mindest-Sold für Soldaten",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-soldaten-li.3585810",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T21:24:05+00:00"
+    },
+    {
+      "titel": "Ralph Siegel: Ein Leben für den Schlager - seine Karriere in Bildern",
+      "link": "https://www.spiegel.de/kultur/musik/ralph-siegel-ein-leben-fuer-den-schlager-seine-karriere-in-bildern-a-5c1ef082-3786-4546-82f1-15fe42b3e8b7#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T21:17:00+00:00"
+    },
+    {
+      "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T20:51:52+00:00"
+    },
+    {
+      "titel": "ISS: Nasa-Astronaut Anil Menon läuft Marathon im All",
+      "link": "https://www.spiegel.de/panorama/iss-nasa-astronaut-anil-menon-laeuft-marathon-im-all-a-516f50eb-fdae-4507-a2b6-1e56414d58cd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T20:51:00+00:00"
+    },
+    {
+      "titel": "Ralph Siegel ist tot – Nachruf: Seine Lieder für die Götter",
+      "link": "https://www.spiegel.de/kultur/musik/ralph-siegel-ist-tot-nachruf-seine-lieder-fuer-die-goetter-a-ffe12e22-6b73-42c2-954f-69549af2e0eb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-04T20:43:00+00:00"
+    },
+    {
+      "titel": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
+      "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T20:31:11+00:00"
+    },
+    {
+      "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T19:52:44+00:00"
+    },
+    {
+      "titel": "Komponist: Ralph Siegel ist tot",
+      "link": "https://www.sueddeutsche.de/kultur/ralph-siegel-tot-alter-li.3591154",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T19:37:01+00:00"
+    },
+    {
+      "titel": "Zum Tod von Ralph Siegel: Die Herzen von Europa treffen",
+      "link": "https://www.sueddeutsche.de/kultur/ralph-siegel-tot-nachruf-esc-li.3514356",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T19:23:13+00:00"
+    },
+    {
+      "titel": "USA: Früher Trump-Berater Bolton zu Haftstrafe verurteilt",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-bolton-li.3588754",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T18:58:58+00:00"
+    },
+    {
+      "titel": "Nuklearexperte zur Explosion in russischer Atomanlage Sarow",
+      "link": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T18:58:56+00:00"
+    },
+    {
+      "titel": "Literatur: Ist Isabelle Fontanella Pornostar oder Lektorin?",
+      "link": "https://www.sueddeutsche.de/kultur/trabanten-verlag-beschwerden-instagram-buecher-literatur-ki-li.3590789",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-04T18:57:44+00:00"
+    },
+    {
+      "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
+      "link": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-04T18:51:08+00:00"
+    },
+    {
       "titel": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
       "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-04T18:15:13+00:00"
-    },
-    {
-      "titel": "Maximilian Krah: AfD-Politiker wechselt von Sachsen nach Bayern",
-      "link": "https://www.spiegel.de/politik/deutschland/maximilian-krah-afd-politiker-wechselt-von-sachsen-nach-bayern-a-8008e6ee-f2b5-4bde-b2e9-0d1a8fd2b30a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T18:12:00+00:00"
-    },
-    {
-      "titel": "Weltwirtschaftsforum wählt Christine Lagarde zur neuen Präsidentin",
-      "link": "https://www.spiegel.de/wirtschaft/weltwirtschaftsforum-waehlt-christine-lagarde-zur-neuen-praesidentin-a-b92c84e3-7d50-4856-86d9-e902f1838768#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T18:08:00+00:00"
-    },
-    {
-      "titel": "El Niño: Studie zeigt, wie stark die Erderwärmung ihn verstärkt",
-      "link": "https://www.spiegel.de/wissenschaft/mensch/klimakrise-studie-zeigt-wie-stark-die-erderwaermung-el-nino-verstaerkt-a-2231b7a8-2f5c-4cb8-a4af-447fa9c6a5e5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:56:00+00:00"
-    },
-    {
-      "titel": "Ukraine: Schlachtfeld unter Tage – Kampfhandlungen in Pipelines bei Kupjansk - SPIEGEL TV",
-      "link": "https://www.spiegel.de/ausland/ukraine-schlachtfeld-unter-tage-kampfhandlungen-in-pipelines-bei-kupjansk-spiegel-tv-a-3e801809-9015-4c11-9593-84ad30b7ef4c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:50:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Sozialministerin Grimm-Benne tritt gegen AfD-Mann Siegmund an",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sozialministerin-grimm-benne-tritt-gegen-afd-mann-siegmund-an-a-0235764e-68f1-4e65-ae9a-d25aae42e3e8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:42:00+00:00"
     },
     {
       "titel": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
@@ -55,118 +157,16 @@
       "veroeffentlicht": "2026-12-04T17:27:28+00:00"
     },
     {
-      "titel": "G20 in Miami: Wladimir Putin kommt nicht, Sergej Lawrow führt Russlands Delegation an",
-      "link": "https://www.spiegel.de/ausland/g20-in-miami-wladimir-putin-kommt-nicht-sergej-lawrow-fuehrt-russlands-delegation-an-a-c87b5740-967c-4661-8941-ab9a3c2fe461#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:20:00+00:00"
-    },
-    {
-      "titel": "Marktbericht: Anleger wagen sich wieder vor",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T17:18:11+00:00"
-    },
-    {
-      "titel": "Popstar Adéla: Undercover-Agentin in den Charts",
-      "link": "https://www.spiegel.de/kultur/musik/popstar-adela-undercover-agentin-in-den-charts-a-1a229d23-cf2b-41c2-b38e-ebc26a6c1c0f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:12:00+00:00"
-    },
-    {
-      "titel": "Sachsen: Ilse Neumann mit 112 Jahen gestorben",
-      "link": "https://www.spiegel.de/panorama/leute/sachsen-ilse-neumann-mit-112-jahen-gestorben-a-c74ba1e1-5cce-4b53-8d1e-c2b2d024b241#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T17:06:00+00:00"
-    },
-    {
-      "titel": "News des Tages: Unfall in Atomfabrik, Ministerpräsidentenwahl in Sachsen-Anhalt, Grünen-Parteitag",
-      "link": "https://www.spiegel.de/politik/deutschland/news-des-tages-unfall-in-atomfabrik-ministerpraesidentenwahl-in-sachsen-anhalt-gruenen-parteitag-a-78321936-3d87-4264-9bf5-c48e35aed977#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T16:49:00+00:00"
-    },
-    {
-      "titel": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T16:07:03+00:00"
-    },
-    {
-      "titel": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-      "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T16:07:03+00:00"
-    },
-    {
-      "titel": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-      "link": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T16:04:03+00:00"
-    },
-    {
-      "titel": "China schließt Golfplätze: Maßnahme zur Korruptionsbekämpfung?",
-      "link": "https://www.tagesschau.de/ausland/asien/china-golfplaetze-geschlossen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T15:44:18+00:00"
-    },
-    {
-      "titel": "Jericho im Westjordanland: Wenn die Siedler kommen",
-      "link": "https://www.tagesschau.de/ausland/asien/siedler-westjordanland-jericho-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T15:42:33+00:00"
-    },
-    {
-      "titel": "Ärger über den Weltverband: Bis hierher, Fifa, und nicht weiter!",
-      "link": "https://www.sueddeutsche.de/sport/fussball-wm-fifa-spanien-marokko-san-sebastian-verzicht-li.3590821",
+      "titel": "Gasversorgung in Deutschland: Wenn das Geld nicht mehr fürs Heizen reicht",
+      "link": "https://www.sueddeutsche.de/wirtschaft/gasspeicher-gasversorgung-heizkosten-energiearmut-deutschland-li.3589282",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:34:21+00:00"
+      "veroeffentlicht": "2026-12-04T15:02:52+00:00"
     },
     {
-      "titel": "Klimawandel: Eine Dürre kommt selten allein",
-      "link": "https://www.sueddeutsche.de/wissen/duerre-klimawandel-el-nino-trockenheit-2026-li.3588320",
+      "titel": "Ukrainische Turner in Unterhaching: Zwischen Krieg und Sport",
+      "link": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sviatoslav-shved-unterhaching-ukraine-turnen-kiew-li.3585639",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:23:28+00:00"
-    },
-    {
-      "titel": "Freie Wähler: Streibl wünscht sich Klarheit über Todesursache von Aiwanger",
-      "link": "https://www.sueddeutsche.de/bayern/aiwanger-todesursache-freie-waehler-streibl-bayern-li.3591007",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:16:47+00:00"
-    },
-    {
-      "titel": "Innenminister Dobrindt: „Wir sind nicht im Krieg, aber durch Deutschland verläuft eine Schattenfront“",
-      "link": "https://www.sueddeutsche.de/politik/innenminister-hybride-angriffe-drohnenabwehr-schutzraeume-spionage-li.3590774",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:06:21+00:00"
-    },
-    {
-      "titel": "USA: Gerichtsdrama, Baby!",
-      "link": "https://www.sueddeutsche.de/kultur/jensen-huang-senat-anhoerung-gerichtsdrama-unterhaltung-li.3590833",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:05:12+00:00"
-    },
-    {
-      "titel": "Tödlicher Unfall in Atomzentrum: „In der Stadt ist alles in Ordnung“, sagt Russland – Berlin ist besorgt",
-      "link": "https://www.sueddeutsche.de/politik/atomunfall-russland-sarow-atomforschungszentrum-nuklearwaffen-li.3590825",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:03:10+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Eine Kandidatin, die keine Chance hat",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ministerpraesidentenwahl-petra-grimm-benne-ulrich-siegmund-afd-li.3590753",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T13:58:13+00:00"
-    },
-    {
-      "titel": "Russland: Zwischenfall in Atomforschungszentrum: Was wir wissen und was nicht",
-      "link": "https://www.sueddeutsche.de/politik/russland-atomforschungszentrum-sarow-zwischenfall-nischni-nowgorod-tote-li.3590780",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T13:49:28+00:00"
-    },
-    {
-      "titel": "Waldsassen in der Oberpfalz: Mann mit Kopfschuss getötet – Jäger wegen Mordes verurteilt",
-      "link": "https://www.sueddeutsche.de/bayern/waldsassen-mord-jaeger-landgericht-weiden-oberpfalz-li.3590961",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T12:55:27+00:00"
+      "veroeffentlicht": "2026-12-04T14:54:48+00:00"
     }
   ]
 }
