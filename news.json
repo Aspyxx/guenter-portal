@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-05T01:23:59+00:00",
+  "aktualisiert": "2026-12-05T09:48:46+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,52 +7,130 @@
   },
   "meldungen": [
     {
-      "titel": "US-Kampfjet F-16 nahe Straße von Hormus abgestürzt – Pilot wohlauf",
-      "link": "https://www.spiegel.de/ausland/us-kampfjet-f-16-nahe-strasse-von-hormus-abgestuerzt-pilot-wohlauf-a-6a1b65a5-a148-4bd6-b8ae-50dc2bc7156c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T01:07:00+00:00"
+      "titel": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T09:44:55+00:00"
     },
     {
-      "titel": "Lars Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
-      "link": "https://www.spiegel.de/politik/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097#ref=rss",
+      "titel": "Sylvester Stallone erhält Golden-Globe-Ehrenpreis",
+      "link": "https://www.spiegel.de/kultur/kino/sylvester-stallone-erhaelt-golden-globe-ehrenpreis-a-7679685e-1393-43c4-8625-40c907798b35#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T00:35:00+00:00"
+      "veroeffentlicht": "2026-12-05T09:33:00+00:00"
     },
     {
-      "titel": "Tool Artex: Hacker sollen mit KI in Systeme von US-Behörden eingedrungen sein",
-      "link": "https://www.spiegel.de/netzwelt/tool-artex-hacker-sollen-mit-ki-in-systeme-von-us-behoerden-eingedrungen-sein-a-2c5cfa94-c8e1-4072-87de-83d479de4473#ref=rss",
+      "titel": "Armenien und Aserbaidschan: Was wurde aus Donald Trumps Frieden im Südkaukasus?",
+      "link": "https://www.spiegel.de/ausland/armenien-und-aserbaidschan-was-wurde-aus-donald-trumps-frieden-im-suedkaukasus-a-eae8f7d1-4906-4c78-b644-363d07be18af#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T00:06:00+00:00"
+      "veroeffentlicht": "2026-12-05T09:09:00+00:00"
+    },
+    {
+      "titel": "BSW-Großspender verlassen Partei wegen AfD-Annäherung",
+      "link": "https://www.spiegel.de/politik/deutschland/bsw-grossspender-verlassen-partei-wegen-afd-annaeherung-a-c79009c6-7d6f-49ca-9719-5946c00b9702#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T09:04:00+00:00"
+    },
+    {
+      "titel": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/ehrenamt-nachbarschaftshilfe-rheinland-pfalz-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T08:47:55+00:00"
+    },
+    {
+      "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T08:39:58+00:00"
+    },
+    {
+      "titel": "Nvidia verzögert Quartalsbericht nach Affären des Konzernchefs",
+      "link": "https://www.spiegel.de/wirtschaft/nvidia-verzoegert-quartalsbericht-nach-affaeren-des-konzernchefs-a-3622e7dd-39b4-4e29-baf4-da284387e435#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T08:37:00+00:00"
+    },
+    {
+      "titel": "China: 26 Menschen sterben bei Brand in Autobahntunnel",
+      "link": "https://www.spiegel.de/panorama/china-26-menschen-sterben-bei-brand-in-autobahntunnel-a-e1fe027d-78e3-4400-9661-1f7687c7b5df#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T08:27:00+00:00"
+    },
+    {
+      "titel": "Ukrainekrieg: Was ist dran am angeblichen Geheimtelefonat von Burnham und Macron?",
+      "link": "https://www.spiegel.de/ausland/ukrainekrieg-was-ist-dran-am-angeblichen-geheimtelefonat-von-burnham-und-macron-a-f0b762ed-c40d-4335-9e8c-27fe6975836a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T08:21:00+00:00"
+    },
+    {
+      "titel": "Wie die AfD gegen NGOs vorgeht",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T08:18:44+00:00"
+    },
+    {
+      "titel": "Pakistan: Mehrere Tote nach Geiselnahme an Kupfer- und Goldmine",
+      "link": "https://www.spiegel.de/ausland/pakistan-geiselnahme-an-kupfer-und-goldmine-a-8f516311-7e56-4d7e-8fcb-4a7adf21184d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T08:18:00+00:00"
+    },
+    {
+      "titel": "Robert Habeck spricht über mutmaßliche Einschüchterung in China und geheime US-Warnungen vor Russlands Angriffskrieg",
+      "link": "https://www.spiegel.de/politik/deutschland/robert-habeck-spricht-ueber-mutmassliche-einschuechterung-in-china-und-geheime-us-warnungen-vor-russlands-angriffskrieg-a-e9ffb2c8-033b-4746-9255-15e32272511e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T08:17:00+00:00"
+    },
+    {
+      "titel": "Bayreuth: Vater soll Vierjährigen aus Wohnung der Mutter entführt haben",
+      "link": "https://www.spiegel.de/panorama/justiz/bayreuth-vater-soll-vierjaehrigen-aus-wohnung-der-mutter-entfuehrt-haben-a-2d2e3a33-21e7-4905-9772-621f6d9059b1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-05T07:53:00+00:00"
+    },
+    {
+      "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "link": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T07:44:20+00:00"
+    },
+    {
+      "titel": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+      "link": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T07:40:00+00:00"
+    },
+    {
+      "titel": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+      "link": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T07:28:20+00:00"
+    },
+    {
+      "titel": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T07:12:53+00:00"
+    },
+    {
+      "titel": "USA: ICE schießt Mann in Texas an",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-ice-abschiebungen-schuesse-texas-li.3588754",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-05T07:01:52+00:00"
+    },
+    {
+      "titel": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-05T05:31:23+00:00"
+    },
+    {
+      "titel": "DFB-Team der Frauen: Zehn Tore gegen Peru",
+      "link": "https://www.sueddeutsche.de/sport/dfb-peru-argentnien-wueck-gwinn-kuever-anyomi-sehitler-li.3591178",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-05T01:03:05+00:00"
     },
     {
       "titel": "Grüne und AfD: „Jetzt bloß nicht weichen“",
       "link": "https://www.sueddeutsche.de/politik/gruene-afd-parteitag-felix-banaszak-sachsen-anhalt-2026-li.3590816",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-04T23:40:44+00:00"
-    },
-    {
-      "titel": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-      "link": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T23:04:32+00:00"
-    },
-    {
-      "titel": "Virginia: Mutter und Sohn von ihren Hunden getötet",
-      "link": "https://www.spiegel.de/panorama/virginia-mutter-und-sohn-von-ihren-hunden-getoetet-a-a0708b4d-1ea4-4ba4-83bd-536553e08eff#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T22:26:00+00:00"
-    },
-    {
-      "titel": "Ukrainekrieg: Selenskyj verdoppelt Mindestsold auf umgerechnet 821 Euro",
-      "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-verdoppelt-mindestsold-auf-umgerechnet-821-euro-a-a679ea77-4a22-411f-87fc-17c8a6888c89#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T21:56:00+00:00"
-    },
-    {
-      "titel": "FC Bayern: Münchner nach Erfolg gegen Paderborn an Tabellenspitze",
-      "link": "https://www.spiegel.de/sport/fc-bayern-muenchner-nach-erfolg-gegen-paderborn-an-tabellenspitze-a-b7785c74-1764-42d8-aa0a-4a89af463390#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T21:45:00+00:00"
     },
     {
       "titel": "Knapper Sieg gegen Paderborn: Die Bayern feiern ihren Ulle",
@@ -67,42 +145,6 @@
       "veroeffentlicht": "2026-12-04T21:24:05+00:00"
     },
     {
-      "titel": "Ralph Siegel: Ein Leben für den Schlager - seine Karriere in Bildern",
-      "link": "https://www.spiegel.de/kultur/musik/ralph-siegel-ein-leben-fuer-den-schlager-seine-karriere-in-bildern-a-5c1ef082-3786-4546-82f1-15fe42b3e8b7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T21:17:00+00:00"
-    },
-    {
-      "titel": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T20:51:52+00:00"
-    },
-    {
-      "titel": "ISS: Nasa-Astronaut Anil Menon läuft Marathon im All",
-      "link": "https://www.spiegel.de/panorama/iss-nasa-astronaut-anil-menon-laeuft-marathon-im-all-a-516f50eb-fdae-4507-a2b6-1e56414d58cd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T20:51:00+00:00"
-    },
-    {
-      "titel": "Ralph Siegel ist tot – Nachruf: Seine Lieder für die Götter",
-      "link": "https://www.spiegel.de/kultur/musik/ralph-siegel-ist-tot-nachruf-seine-lieder-fuer-die-goetter-a-ffe12e22-6b73-42c2-954f-69549af2e0eb#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-04T20:43:00+00:00"
-    },
-    {
-      "titel": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-      "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T20:31:11+00:00"
-    },
-    {
-      "titel": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T19:52:44+00:00"
-    },
-    {
       "titel": "Komponist: Ralph Siegel ist tot",
       "link": "https://www.sueddeutsche.de/kultur/ralph-siegel-tot-alter-li.3591154",
       "quelle": "Süddeutsche",
@@ -115,58 +157,16 @@
       "veroeffentlicht": "2026-12-04T19:23:13+00:00"
     },
     {
-      "titel": "USA: Früher Trump-Berater Bolton zu Haftstrafe verurteilt",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-bolton-li.3588754",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T18:58:58+00:00"
-    },
-    {
-      "titel": "Nuklearexperte zur Explosion in russischer Atomanlage Sarow",
-      "link": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T18:58:56+00:00"
-    },
-    {
       "titel": "Literatur: Ist Isabelle Fontanella Pornostar oder Lektorin?",
       "link": "https://www.sueddeutsche.de/kultur/trabanten-verlag-beschwerden-instagram-buecher-literatur-ki-li.3590789",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-04T18:57:44+00:00"
     },
     {
-      "titel": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
-      "link": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T18:51:08+00:00"
-    },
-    {
-      "titel": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-      "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T18:15:13+00:00"
-    },
-    {
-      "titel": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
-      "link": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T17:30:13+00:00"
-    },
-    {
-      "titel": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-04T17:27:28+00:00"
-    },
-    {
       "titel": "Gasversorgung in Deutschland: Wenn das Geld nicht mehr fürs Heizen reicht",
       "link": "https://www.sueddeutsche.de/wirtschaft/gasspeicher-gasversorgung-heizkosten-energiearmut-deutschland-li.3589282",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-04T15:02:52+00:00"
-    },
-    {
-      "titel": "Ukrainische Turner in Unterhaching: Zwischen Krieg und Sport",
-      "link": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/sviatoslav-shved-unterhaching-ukraine-turnen-kiew-li.3585639",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-04T14:54:48+00:00"
     }
   ]
 }
