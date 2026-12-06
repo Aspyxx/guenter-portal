@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-06T00:58:32+00:00",
+  "aktualisiert": "2026-12-06T08:54:31+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,46 +7,142 @@
   },
   "meldungen": [
     {
+      "titel": "Australien: Meta sperrt mehr als 1,5 Millionen Accounts von Unter-16-Jährigen",
+      "link": "https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:51:00+00:00"
+    },
+    {
+      "titel": "Globalisierungskritiker Dani Rodrik: Warum Deutschlands Zeit als Industrieriese endet",
+      "link": "https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:40:00+00:00"
+    },
+    {
+      "titel": "Idris Elba spricht übers Älterwerden und seinen »alten Kumpel« König Charles",
+      "link": "https://www.spiegel.de/kultur/kino/idris-elba-spricht-uebers-aelterwerden-und-seinen-alten-kumpel-koenig-charles-a-cc6f7c00-37e2-4e35-aa81-ca34f90b2164#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:39:00+00:00"
+    },
+    {
+      "titel": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
+      "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T08:38:29+00:00"
+    },
+    {
+      "titel": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
+      "link": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T08:38:09+00:00"
+    },
+    {
+      "titel": "Cartoons der Woche von Thomas Plaßmann, Klaus Stuttmann, Julian Fiebach",
+      "link": "https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-julian-fiebach-a-f60f4963-45f8-4597-a4d9-44037609f06e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:36:00+00:00"
+    },
+    {
+      "titel": "Neuer DOSB-Chef Michael Mronz: Die Hinterbühne war schon immer sein liebstes Revier",
+      "link": "https://www.sueddeutsche.de/sport/michael-mronz-dosb-ioc-thomas-bach-portraet-li.3591085",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T08:24:29+00:00"
+    },
+    {
+      "titel": "Pantone-Trendfarbe »Aqua Splash«: Was muss man über die »Farbe des Jahres« wissen?",
+      "link": "https://www.spiegel.de/stil/pantone-trendfarbe-aqua-splash-was-muss-man-ueber-die-farbe-des-jahres-wissen-a-6140d61f-72ad-4e62-a033-4f0a31ef7ba8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:14:00+00:00"
+    },
+    {
+      "titel": "News: Sachsen-Anhalt und die Frage, wie weit die CDU gehen könnte",
+      "link": "https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-und-die-frage-wie-weit-die-cdu-gehen-koennte-a-d80d0727-1687-440b-bea1-2e93aabc8d24#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T08:11:00+00:00"
+    },
+    {
+      "titel": "Ukraine: Der unbedingte Wille zur Freiheit",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-wolodymyr-jermolenko-eine-kultur-des-trotzdem-russland-widerstand-li.3577818",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T08:09:35+00:00"
+    },
+    {
+      "titel": "Familienforschung in Polen: Erzählen von hellen und dunklen Zeiten",
+      "link": "https://www.sueddeutsche.de/politik/lodz-andreas-kossert-polen-zweiter-weltkrieg-vertreibung-elsas-welt-li.3586702",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T08:08:42+00:00"
+    },
+    {
+      "titel": "Nachruf: Er machte es verständlich",
+      "link": "https://www.sueddeutsche.de/kultur/hannes-heer-wehrmachtsausstellung-historiker-gestorben-nachruf-li.3591352",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T07:53:07+00:00"
+    },
+    {
+      "titel": "Elektroflugzeug CE-25A: »Das Rennen ist längst nicht zugunsten von China entschieden«",
+      "link": "https://www.spiegel.de/wissenschaft/technik/elektroflugzeug-ce-25a-das-rennen-ist-laengst-nicht-zugunsten-von-china-entschieden-a-a5e52dcc-2a1d-4d70-9624-b62306922a4f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T07:44:00+00:00"
+    },
+    {
+      "titel": "Gaza: Israel meldet Tötung von Hamas-Militärchef Nafas Sabih",
+      "link": "https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T07:42:00+00:00"
+    },
+    {
+      "titel": "Billie Holiday: Donald Trump rehabilitiert Jazz-Legende",
+      "link": "https://www.spiegel.de/kultur/billie-holiday-donald-trump-rehabilitiert-jazz-legende-a-72f7cf57-d6a8-437a-ae32-ad9a539c38f1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T07:21:00+00:00"
+    },
+    {
+      "titel": "Warum Erbschaften frühzeitig geregelt werden sollten",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T07:17:02+00:00"
+    },
+    {
+      "titel": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+      "link": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T07:11:31+00:00"
+    },
+    {
+      "titel": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+      "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T03:58:54+00:00"
+    },
+    {
+      "titel": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+      "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T03:04:03+00:00"
+    },
+    {
+      "titel": "Wie China den Bau von Rechenzentren vorantreibt",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T03:03:55+00:00"
+    },
+    {
+      "titel": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T03:03:40+00:00"
+    },
+    {
+      "titel": "Newsblog zu den Landtagswahlen: CDU-Spitze fordert Magdeburger Abgeordnete auf, Siegmund keinesfalls zu wählen",
+      "link": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-abstimmung-vorsitzender-cdu-afd-li.3590083",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T02:58:10+00:00"
+    },
+    {
       "titel": "Fernsehen: Und dann wackeln die Pobacken „Atemlos durch die Nacht“",
       "link": "https://www.sueddeutsche.de/medien/wetten-dass-kritik-kaulitz-bill-tom-premiere-li.3589672",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-06T00:10:08+00:00"
-    },
-    {
-      "titel": "»Wetten, dass..?« mit Bill und Tom Kaulitz: Die besten Bilder der Show",
-      "link": "https://www.spiegel.de/kultur/tv/wetten-dass-mit-bill-und-tom-kaulitz-die-besten-bilder-der-show-a-90df7c86-4b06-4ee2-b2a4-05ece3638eff#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T23:34:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: CDU-Generalsekretärin Franziska Hoppermann droht Siegmund-Unterstützern",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T23:08:00+00:00"
-    },
-    {
-      "titel": "»Wetten, dass..?« im Livekommentar: »Wetten, dass..?« gelingt mit den Kaulitz-Brüdern, einem Hintern und einem Bagger der Generationenwechsel",
-      "link": "https://www.spiegel.de/kultur/tv/wetten-dass-im-livekommentar-bill-und-tom-kaulitz-beleben-wetten-dass-wieder-a-5e95f264-3dd0-4f8a-8162-d5e7ec67f2c0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T22:48:00+00:00"
-    },
-    {
-      "titel": "Bare-Knuckle-Fight: Boxer Janusz Magdon stirbt nach Kampf bei umstrittenem Veranstalter",
-      "link": "https://www.spiegel.de/panorama/bare-knuckle-fight-boxer-janusz-magdon-stirbt-nach-kampf-bei-umstrittenem-veranstalter-a-d3a4c775-ec52-4377-9337-3af3583051f3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T22:28:00+00:00"
-    },
-    {
-      "titel": "2. Bundesliga: Hertha BSC verspielt Sieg in Hannover nach spätem Torwarttor",
-      "link": "https://www.spiegel.de/sport/fussball/2-bundesliga-hertha-bsc-verspielt-sieg-in-hannover-nach-spaetem-torwarttor-a-c78a64b4-87fb-4d51-90c8-eaed37745a74#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T21:52:00+00:00"
-    },
-    {
-      "titel": "Gambia wählt – mit Glasmurmeln",
-      "link": "https://www.spiegel.de/ausland/gambia-waehlt-mit-glasmurmeln-a-ad152f39-c7da-4be7-b612-a91dd18cca88#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T21:27:00+00:00"
     },
     {
       "titel": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
@@ -55,28 +151,10 @@
       "veroeffentlicht": "2026-12-05T21:11:37+00:00"
     },
     {
-      "titel": "Sahra Wagenknecht bedauert Austritt von BSW-Gründungsmitgliedern",
-      "link": "https://www.spiegel.de/politik/sahra-wagenknecht-bedauert-austritt-von-bsw-gruendungsmitgliedern-a-2653bc0a-7269-4847-896a-1b1de3329c50#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T21:11:00+00:00"
-    },
-    {
       "titel": "Hinrichtung in den USA: Sie nennen es Gerechtigkeit",
       "link": "https://www.sueddeutsche.de/politik/usa-hinrichtung-hasan-militaer-li.3590514",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-05T21:06:50+00:00"
-    },
-    {
-      "titel": "Ilka Bessin berichtet über Auseinandersetzung bei der Arbeitsagentur",
-      "link": "https://www.spiegel.de/panorama/leute/ilka-bessin-berichtet-ueber-auseinandersetzung-bei-der-arbeitsagentur-a-776fe978-511d-49e4-b9fa-ab0484d6a6cd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T21:00:00+00:00"
-    },
-    {
-      "titel": "USA: Hinrichtung von Fort-Hood-Attentäter Nidal Hasan - Der Kommandant habe die Anklagepunkte verlesen, heißt es. Dann gab er den Befehl zum Schießen",
-      "link": "https://www.spiegel.de/ausland/usa-hinrichtung-von-fort-hood-attentaeter-nidal-hasan-der-kommandant-habe-die-anklagepunkte-verlesen-heisst-es-dann-gab-er-den-befehl-zum-schiessen-a-347ce6d9-fab9-4151-bfae-7b3dfb35d692#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-05T20:50:00+00:00"
     },
     {
       "titel": "USA: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
@@ -85,88 +163,10 @@
       "veroeffentlicht": "2026-12-05T19:41:00+00:00"
     },
     {
-      "titel": "Trump benennt Berg und Wald nach Western-Star John Wayne",
-      "link": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T18:50:56+00:00"
-    },
-    {
-      "titel": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T18:20:29+00:00"
-    },
-    {
-      "titel": "Arbeit: Warum sich Männer in vermeintlichen Frauenberufen unwohl fühlen",
-      "link": "https://www.sueddeutsche.de/leben/beruf-frauen-maenner-diskriminierung-pflege-li.3589046",
+      "titel": "Grünen-Parteitag: „Wer Jobs verliert, verliert Vertrauen“",
+      "link": "https://www.sueddeutsche.de/politik/gruene-parteitag-brantner-wirtschaft-li.3591279",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T17:43:39+00:00"
-    },
-    {
-      "titel": "Landesparteitag: CDU Sachsen-Anhalt: Neuer Chef, alte Spaltung",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-cdu-mueller-schulze-li.3590577",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T17:24:48+00:00"
-    },
-    {
-      "titel": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T17:24:38+00:00"
-    },
-    {
-      "titel": "Joachim Gauck über Ilse Aigner: „Deutschland wartet auf Sie in einer anderen Rolle“",
-      "link": "https://www.sueddeutsche.de/bayern/muenchen-aigner-gauck-landtagspraesidentin-auszeichnung-integration-tuerkische-gemeinde-in-bayern-li.3590759",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T17:03:52+00:00"
-    },
-    {
-      "titel": "Bundesliga: Frankfurt siegt im Topspiel – Gladbach verliert schon wieder spät",
-      "link": "https://www.sueddeutsche.de/sport/bundesliga-spieltag-borussia-moenchengladbach-union-berlin-jess-thorup-patrik-schick-li.3591367",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T16:43:04+00:00"
-    },
-    {
-      "titel": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
-      "link": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T16:01:48+00:00"
-    },
-    {
-      "titel": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "link": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T15:57:47+00:00"
-    },
-    {
-      "titel": "Premier League: Fans von Manchester United blockieren Mannschaftsbus",
-      "link": "https://www.sueddeutsche.de/sport/manchester-united-premier-league-fans-protest-coventry-city-li.3591386",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T15:43:05+00:00"
-    },
-    {
-      "titel": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T15:27:46+00:00"
-    },
-    {
-      "titel": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T15:10:56+00:00"
-    },
-    {
-      "titel": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-05T14:49:53+00:00"
-    },
-    {
-      "titel": "Kopenhagens neues Badehaus: Schöner schwimmen",
-      "link": "https://www.sueddeutsche.de/panorama/kopenhagen-kai-kengo-kuma-badehaus-daenemark-li.3590466",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-05T14:43:45+00:00"
+      "veroeffentlicht": "2026-12-05T18:45:18+00:00"
     }
   ]
 }
