@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-06T17:55:03+00:00",
+  "aktualisiert": "2026-12-07T00:17:42+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,106 +7,154 @@
   },
   "meldungen": [
     {
+      "titel": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+      "link": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-07T00:03:43+00:00"
+    },
+    {
+      "titel": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+      "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T23:03:13+00:00"
+    },
+    {
+      "titel": "Bei Straße von Hormus: Absturz von US-Kampfjet durch eigene Streitkräfte verursacht",
+      "link": "https://www.spiegel.de/ausland/bei-strasse-von-hormus-absturz-von-us-kampfjet-durch-eigene-streitkraefte-verursacht-a-764194bd-728e-46c5-a4c7-749ef629781e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T22:03:00+00:00"
+    },
+    {
+      "titel": "Newsblog zu den Landtagswahlen: Sachsen-Anhalt: CDU will Zieschang für Ministerpräsidentenwahl nominieren",
+      "link": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-ministerpraesidentenwahl-cdu-kandidat-li.3590083",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T22:00:00+00:00"
+    },
+    {
+      "titel": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T21:43:43+00:00"
+    },
+    {
+      "titel": "Gadi Eisenkot: Der Mann, der Benjamin Netanyahu stürzen will - sein Weg in Bildern",
+      "link": "https://www.spiegel.de/ausland/gadi-eisenkot-der-mann-der-benjamin-netanyahu-stuerzen-will-sein-weg-in-bildern-a-dff8d9c6-d796-48f5-bc8e-2752aadab2c9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T21:41:00+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Bundes-CDU erhöht Druck auf Landesverband",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ministerpraesidentenwahl-cdu-afd-ulrich-siegmund-li.3591528",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T21:24:00+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T20:56:00+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: CDU will Zieschang ins Rennen schicken",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-cdu-afd-wahl-ministerpraesident-zieschang-li.3591768",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T20:49:45+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: CDU benennt eigene Kandidatin für Ministerpräsidentenwahl – Innenministerin Tamara Zieschang tritt an",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T20:35:00+00:00"
+    },
+    {
+      "titel": "Victoria, Leonor, Ingrid-Alexandra und Co.: Warum die künftigen Königinnen Europas Monarchien retten können",
+      "link": "https://www.spiegel.de/geschichte/victoria-leonor-ingrid-alexandra-und-co-warum-die-kuenftigen-koeniginnen-europas-monarchien-retten-koennen-a-0c713fb5-7e2d-4d53-8214-8db5e124de3f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T20:19:00+00:00"
+    },
+    {
+      "titel": "Schach-WM: Weltmeister Gukesh muss einen unmenschlichen Bauernzug spielen – jetzt läuft ihm die Zeit davon",
+      "link": "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-muss-einen-unmenschlichen-bauernzug-spielen-jetzt-laeuft-ihm-die-zeit-davon-a-f3014b37-0423-48ab-a9b9-127659d20403#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T20:17:00+00:00"
+    },
+    {
+      "titel": "Eisenkot meldet Regierungsbildung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T20:10:48+00:00"
+    },
+    {
+      "titel": "Israel: Eisenkot will Israel mit Minderheitsregierung führen",
+      "link": "https://www.sueddeutsche.de/politik/eisenkot-netanjahu-israel-premier-li.3591766",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T20:03:23+00:00"
+    },
+    {
+      "titel": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
+      "link": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T19:40:24+00:00"
+    },
+    {
+      "titel": "Israel: Gadi Eisenkot will Minderheitsregierung bilden",
+      "link": "https://www.spiegel.de/ausland/eisenkot-will-israel-mit-minderheitsregierung-fuehren-a-b1750150-7372-4e23-8e8c-f378ec6cf0ac#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T19:28:00+00:00"
+    },
+    {
+      "titel": "Drake bricht mit virtuellem Konzert Rekorde",
+      "link": "https://www.spiegel.de/kultur/musik/drake-bricht-mit-virtuellem-konzert-rekorde-a-a7457bd4-e435-4ca3-850c-5e370eda2ac6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T19:16:00+00:00"
+    },
+    {
+      "titel": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T19:08:47+00:00"
+    },
+    {
+      "titel": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
+      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-06T18:46:04+00:00"
+    },
+    {
+      "titel": "Handball-EM der Frauen: Deutschlands Abwehr überzeugt beim Sieg gegen Serbien",
+      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-deutsche-abwehr-ueberzeugt-beim-sieg-gegen-serbien-a-923fd961-0fd7-417d-8be3-a07a73ed0d13#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T18:45:00+00:00"
+    },
+    {
+      "titel": "Älteste Videothek der Welt: »Wie der Tresen in der Stammkneipe«",
+      "link": "https://www.spiegel.de/kultur/aelteste-videothek-der-welt-wie-der-tresen-in-der-stammkneipe-a-27bd69f0-2e9b-4355-8593-ebd5d4f3c8b9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-06T18:37:00+00:00"
+    },
+    {
+      "titel": "Le Pen bei Meloni: „Wir teilen den gemeinsamen Willen, den Kurs der Europäischen Union zu ändern“",
+      "link": "https://www.sueddeutsche.de/politik/marine-le-pen-giorgia-meloni-rom-atreju-europa-italien-li.3591057",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T18:15:50+00:00"
+    },
+    {
+      "titel": "0:1 gegen BVB im Revierderby: Schalke scheitert an sich selbst – Dortmund verteidigt Platz eins",
+      "link": "https://www.sueddeutsche.de/sport/revierderby-schalke-dortmund-bundesliga-li.3591729",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-06T18:10:22+00:00"
+    },
+    {
       "titel": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
       "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-06T17:45:29+00:00"
     },
     {
-      "titel": "Weibliche Genitalverstümmelung: Wie eine Ärztin aus Gießen die Vulva einer Somalierin rekonstruiert",
-      "link": "https://www.spiegel.de/wissenschaft/weibliche-genitalverstuemmelung-wie-eine-aerztin-aus-giessen-die-vulva-einer-somalierin-rekonstruiert-a-5849291d-af01-4230-b041-fe12512f16d5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T17:15:00+00:00"
-    },
-    {
-      "titel": "Boxen: Alcides Sagarra ist tot – Kubas legendärer Olympiatrainer",
-      "link": "https://www.spiegel.de/sport/boxen/boxen-alcides-sagarra-ist-tot-kubas-legendaerer-olympiatrainer-a-4a7aa55a-a28b-468e-ac6c-82d3365a771f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T17:14:00+00:00"
-    },
-    {
-      "titel": "Fußball-Bundesliga: Schalke 04 verpasst Wiedergutmachung im Derby gegen BVB",
-      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-verpasst-wiedergutmachung-im-derby-gegen-bvb-a-c9f4d7e2-ac90-4299-b4f5-ba699f35dc2e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T17:04:00+00:00"
-    },
-    {
       "titel": "Schalke gegen Dortmund: Ein Guirassy-Tor reicht dem BVB im Revierderby",
       "link": "https://www.sueddeutsche.de/sport/revierderby-bvb-schalke-li.3591734",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-06T16:37:35+00:00"
-    },
-    {
-      "titel": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T16:29:43+00:00"
-    },
-    {
-      "titel": "BSW: Frühere Vertraute legen gegen Wagenknecht nach - weitere Austritte",
-      "link": "https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T16:22:00+00:00"
-    },
-    {
-      "titel": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
-      "link": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T15:57:47+00:00"
-    },
-    {
-      "titel": "Polen: Das Land boomt. Und blickt voller Mitleid auf Deutschland",
-      "link": "https://www.spiegel.de/ausland/polen-drei-jahrzehnte-dauerboom-frueher-osten-heute-westen-a-704b1cd4-fa78-40e1-bab5-e1d8acd855c7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T15:51:00+00:00"
-    },
-    {
-      "titel": "Rentenreform: »So würgt die Rente die Wirtschaft ab. Das ist unvernünftige Politik«",
-      "link": "https://www.spiegel.de/wirtschaft/soziales/rentenreform-so-wuergt-die-rente-die-wirtschaft-ab-das-ist-unvernuenftige-politik-a-c4704f80-dce5-47b9-8214-98effa6b36a3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T15:48:00+00:00"
-    },
-    {
-      "titel": "»Tatort« heute aus Stuttgart: »Lucys Geburtstag« im Schnellcheck",
-      "link": "https://www.spiegel.de/kultur/tv/tatort-heute-aus-stuttgart-lucys-geburtstag-im-schnellcheck-a-acb91435-0bd4-4c13-acf6-b7093c430e77#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T15:45:00+00:00"
-    },
-    {
-      "titel": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
-      "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T15:44:20+00:00"
-    },
-    {
-      "titel": "Gewalt in Nigeria: Mindestens 80 Tote bei mehreren Angriffen, vor allem Christen",
-      "link": "https://www.spiegel.de/ausland/gewalt-in-nigeria-mindestens-80-tote-bei-mehreren-angriffen-vor-allem-christen-a-6e2b5d46-16f2-4f62-a027-0700e4797b09#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T15:39:00+00:00"
-    },
-    {
-      "titel": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu",
-      "link": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T15:38:20+00:00"
-    },
-    {
-      "titel": "Formel 1: Max Verstappen gewinnt letztes Saisonrennen",
-      "link": "https://www.spiegel.de/sport/formel1/formel-1-max-verstappen-gewinnt-letztes-saisonrennen-a-8f2876fb-9a80-44b1-9170-f0fd313145cd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-06T15:06:00+00:00"
-    },
-    {
-      "titel": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T14:51:45+00:00"
-    },
-    {
-      "titel": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T14:50:07+00:00"
     },
     {
       "titel": "Fernsehen: „Abgefuckter und ungesünder geht es nicht“",
@@ -119,54 +167,6 @@
       "link": "https://www.sueddeutsche.de/sport/fc-bayern-karin-potthoff-uli-hoeness-nachruf-li.3591435",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-06T14:38:30+00:00"
-    },
-    {
-      "titel": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T14:32:00+00:00"
-    },
-    {
-      "titel": "Leute: „Und das hat Google mir ausgespuckt“",
-      "link": "https://www.sueddeutsche.de/panorama/leute-chalamet-habeck-sauer-merkel-kloss-li.3590823",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T14:25:36+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Bundes-CDU erhöht Druck auf Landesverband",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ministerpraesidentenwahl-cdu-afd-ulrich-siegmund-li.3591528",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T14:16:54+00:00"
-    },
-    {
-      "titel": "Schweiz: „Haben die jetzt vollkommen den Verstand verloren?“",
-      "link": "https://www.sueddeutsche.de/politik/schweiz-bundesrat-wahl-svp-aeschi-li.3589132",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T14:05:11+00:00"
-    },
-    {
-      "titel": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-      "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-06T13:56:06+00:00"
-    },
-    {
-      "titel": "CDU Sachsen-Anhalt: Da geht’s lang zum Abgrund",
-      "link": "https://www.sueddeutsche.de/meinung/sachsen-anhalt-cdu-afd-ministerpraesidentenwahl-li.3591080",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T13:50:19+00:00"
-    },
-    {
-      "titel": "Newsblog zu den Landtagswahlen: Sachsen-Anhalt: CDU will eigenen Kandidaten für das Amt des Ministerpräsidenten",
-      "link": "https://www.sueddeutsche.de/politik/landtagswahlen-deutschland-sachsen-anhalt-ministerpraesidentenwahl-cdu-kandidat-li.3590083",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T13:43:43+00:00"
-    },
-    {
-      "titel": "Torhüter, die Tore schießen: Butt, Chilavert … Weinkauf!",
-      "link": "https://www.sueddeutsche.de/sport/hannover-96-weinkauf-torhueter-torschuetze-hertha-li.3591575",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-06T13:29:10+00:00"
     }
   ]
 }
