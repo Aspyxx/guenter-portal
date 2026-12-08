@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-07T22:55:18+00:00",
+  "aktualisiert": "2026-12-08T08:14:48+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,76 +7,154 @@
   },
   "meldungen": [
     {
-      "titel": "Newsblog zu Sachsen-Anhalt: Störer befürchtet: AfD-Landtagspräsident ordnet Einlasskontrollen an",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-gruene-ministerpraesident-zieschang-siegmund-afd-cdu-spd-kontrollen-li.3591920",
+      "titel": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T08:12:59+00:00"
+    },
+    {
+      "titel": "Liveblog: ++ BSW hat nach eigenen Angaben weiter überparteilichen Kandidaten \"in petto\" ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T08:12:05+00:00"
+    },
+    {
+      "titel": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+      "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T08:06:21+00:00"
+    },
+    {
+      "titel": "Donald Trump: New York Knicks schicken Trikot und Meisterring statt Besuch ins Weiße Haus",
+      "link": "https://www.spiegel.de/sport/basketball/donald-trump-new-york-knicks-schicken-trikot-und-meisterring-statt-besuch-ins-weisse-haus-a-be1f9633-d841-4bf4-ade9-2fc0a9a43308#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-08T07:57:00+00:00"
+    },
+    {
+      "titel": "Wadephul in China - Putin, Handel und viel Schnee",
+      "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T07:55:55+00:00"
+    },
+    {
+      "titel": "Frank-Walter Steinmeier ist der »Lieblingsmensch« seiner Flugzeugbesatzung",
+      "link": "https://www.spiegel.de/politik/frank-walter-steinmeier-ist-der-lieblingsmensch-seiner-flugzeugbesatzung-a-4c93c9cf-0f9f-4b06-8606-43dd33313e5f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-08T07:55:00+00:00"
+    },
+    {
+      "titel": "Hannover 96 – Leo Weinkauf: 2.-Bundesliga-Torhüter macht es wie einst Jens Lehmann",
+      "link": "https://www.spiegel.de/sport/fussball/hannover-96-leo-weinkauf-2-bundesliga-torhueter-macht-es-wie-einst-jens-lehmann-a-c26e20b4-299f-4867-9857-7a48a5061faf#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-08T07:52:00+00:00"
+    },
+    {
+      "titel": "Debatte: Die AfD soll einfach mal machen? Auf keinen Fall",
+      "link": "https://www.sueddeutsche.de/kultur/rinke-magdeburg-afd-ministerpraesidentenwahl-ulrich-siegmund-li.3592655",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T21:31:44+00:00"
+      "veroeffentlicht": "2026-12-08T07:41:01+00:00"
     },
     {
-      "titel": "Donald Trump droht Demokraten im Haushaltsstreit mit Truppenabzug aus Europa",
-      "link": "https://www.spiegel.de/ausland/donald-trump-droht-demokraten-im-haushaltsstreit-mit-truppenabzug-aus-europa-a-9fcce520-1220-4b6c-b74b-c2b87bb7ec0e#ref=rss",
+      "titel": "»Maxton Hall«: Harriet Herbig-Matten berichtet von Filmkuss unter erschwerten Bedingungen",
+      "link": "https://www.spiegel.de/panorama/leute/maxton-hall-harriet-herbig-matten-berichtet-von-filmkuss-unter-erschwerten-bedingungen-a-01768f61-4156-4e2e-9cd0-8ff0615865bc#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T21:31:00+00:00"
+      "veroeffentlicht": "2026-12-08T07:38:00+00:00"
     },
     {
-      "titel": "Macron weiht trotz Kritik moderne Kirchenfenster in Notre-Dame ein",
-      "link": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
+      "titel": "Konjunktur: Deutsche Wirtschaft mit wenig Zuversicht ins neue Jahr",
+      "link": "https://www.spiegel.de/wirtschaft/konjunktur-deutsche-wirtschaft-mit-wenig-zuversicht-ins-neue-jahr-a-f5169acb-dc6b-4a81-af2c-34c5ba8869e3#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-08T07:35:00+00:00"
+    },
+    {
+      "titel": "Newsblog zu Sachsen-Anhalt: Demonstranten versammeln sich in Magdeburg vor Beginn der Landtagssitzung",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-demonstrationen-siegmund-afd-cdu-spd-li.3591920",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T07:34:00+00:00"
+    },
+    {
+      "titel": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T20:42:50+00:00"
+      "veroeffentlicht": "2026-12-08T07:17:33+00:00"
     },
     {
-      "titel": "Iran: Krieg kostet US-Haushalte im Schnitt 2340 Dollar",
-      "link": "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss",
+      "titel": "Handball-EM der Frauen: Torrekord - Spanierin Daniela So Delgado wirft 22 Tore",
+      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-torrekord-spanierin-daniela-so-delgado-wirft-22-tore-a-44799407-b7b9-4a92-953b-20e09ad97841#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T20:37:00+00:00"
+      "veroeffentlicht": "2026-12-08T07:10:00+00:00"
     },
     {
-      "titel": "Schach-WM: Weltmeister Gukesh bricht Herausforderer Javokhir Sindarov",
-      "link": "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-bricht-herausforderer-javokhir-sindarov-a-912fd549-3a93-4ec1-9d1f-e53fff447c3b#ref=rss",
+      "titel": "Afghanistan: Pakistan bombardiert Grenzgebiet nach Angriff auf Mine",
+      "link": "https://www.spiegel.de/ausland/afghanistan-pakistan-bombardiert-grenzgebiet-nach-angriff-auf-mine-a-0906f928-a52e-4fb6-b516-3d1b50dda2f5#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T20:24:00+00:00"
+      "veroeffentlicht": "2026-12-08T06:59:00+00:00"
     },
     {
-      "titel": "Völkermord-Urteil: Myanmar setzt Angriffe auf Rohingya laut Uno fort",
-      "link": "https://www.spiegel.de/ausland/voelkermord-urteil-myanmar-setzt-angriffe-auf-rohingya-laut-uno-fort-a-5a269bc9-f020-4bf3-a5f7-106a1781c780#ref=rss",
+      "titel": "Ukraine: Selenskyj verneint Freundschaft mit US-Präsident Donald Trump",
+      "link": "https://www.spiegel.de/ausland/ukraine-selenskyj-verneint-freundschaft-mit-us-praesident-donald-trump-a-320550e3-9341-4de2-b678-7a7580c96670#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T20:02:00+00:00"
+      "veroeffentlicht": "2026-12-08T06:57:00+00:00"
     },
     {
-      "titel": "Bolivien und Brasilien: Bewaffnete stürmen Klinik, um Bandenchef zu befreien",
-      "link": "https://www.spiegel.de/ausland/bolivien-und-brasilien-bewaffnete-stuermen-klinik-um-bandenchef-zu-befreien-a-a1ee0978-2c8a-48c6-aca5-b328cc5bfd33#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T19:40:00+00:00"
-    },
-    {
-      "titel": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html",
+      "titel": "Albaniens schwieriger Kampf gegen die Mafia",
+      "link": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T19:39:30+00:00"
+      "veroeffentlicht": "2026-12-08T06:53:42+00:00"
     },
     {
-      "titel": "China: Deutschland importiert mehr Maschinen aus China als umgekehrt",
-      "link": "https://www.spiegel.de/wirtschaft/china-deutschland-importiert-mehr-maschinen-aus-china-als-umgekehrt-a-a00a4c59-5c62-4aed-b238-af6ab4c58034#ref=rss",
+      "titel": "USA: Rassistisches Massaker in Buffalo – Täter erneut vor Gericht",
+      "link": "https://www.spiegel.de/panorama/justiz/usa-rassistisches-massaker-in-buffalo-taeter-erneut-vor-gericht-a-80845142-e61d-482d-93f7-164f33930e38#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T19:23:00+00:00"
+      "veroeffentlicht": "2026-12-08T06:51:00+00:00"
     },
     {
-      "titel": "Sachsen-Anhalt: AfD-Mann Ulrich Siegmund will Ministerpräsident werden - die Szenarien",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-afd-mann-ulrich-siegmund-will-ministerpraesident-werden-die-szenarien-a-5466821f-9297-41aa-90a5-ea783b58becf#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T19:08:00+00:00"
+      "titel": "Krieg in der Ukraine: Nato-Generalsekretär: Russland hat 700 000 Soldaten verloren",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-rutte-nato-russland-tote-soldaten-li.3585810",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T06:50:40+00:00"
     },
     {
-      "titel": "Alfred Freyberg: Wer wer der erste Ministerpräsident der NSDAP?",
-      "link": "https://www.spiegel.de/geschichte/alfred-freyberg-wer-wer-der-erste-ministerpraesident-der-nsdap-a-22e88508-a7fc-481e-b443-343fa4bbcc28#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T18:55:00+00:00"
+      "titel": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T06:29:48+00:00"
     },
     {
-      "titel": "Sachsen-Anhalt: AfD-Regierung könnte Gesundheitsversorgung gefährden",
-      "link": "https://www.spiegel.de/politik/sachsen-anhalt-afd-regierung-koennte-gesundheitsversorgung-gefaehrden-a-4021b5c4-99c4-43fc-bd25-2351f849ee17#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-07T18:48:00+00:00"
+      "titel": "Vereinte Nationen: Bleiben die UN führungslos?",
+      "link": "https://www.sueddeutsche.de/politik/un-generalsekretaer-antonio-guterres-rebeca-grynspan-lana-nusseibeh-vereinte-nationen-li.3592254",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T06:10:32+00:00"
+    },
+    {
+      "titel": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T06:03:14+00:00"
+    },
+    {
+      "titel": "USA: US-Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-us-haushaltsstreit-trump-ukraine-us-truppen-europa-li.3588754",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T05:45:16+00:00"
+    },
+    {
+      "titel": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T05:00:07+00:00"
+    },
+    {
+      "titel": "TV-Kritik „Hart aber fair“: Macht Porno-Ronny bald Bildungspolitik?",
+      "link": "https://www.sueddeutsche.de/medien/tv-kritik-hart-aber-fair-porno-ronny-bildungspolitik-li.3592428",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T03:14:36+00:00"
+    },
+    {
+      "titel": "AfD in Sachsen-Anhalt: Überläufer, Fernbleiber, Enthaltungen: Wie Siegmund an die Macht kommen kann",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-ministerpraesidentenwahl-afd-landtag-li.3590770",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-07T19:20:00+00:00"
     },
     {
       "titel": "Sachsen-Anhalt: Jetzt also zwei Frauen gegen Siegmund",
@@ -85,88 +163,10 @@
       "veroeffentlicht": "2026-12-07T18:26:14+00:00"
     },
     {
-      "titel": "ARD-Umfrage: Leichte Verschiebung nach rechts",
-      "link": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T18:20:32+00:00"
-    },
-    {
-      "titel": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T18:09:17+00:00"
-    },
-    {
       "titel": "Sachsen-Anhalt: Nur mit der Methode Ungarn lässt sich ein Ministerpräsident Siegmund verhindern",
       "link": "https://www.sueddeutsche.de/meinung/kommentar-sachsen-anhalt-ulrich-siegmund-afd-ministerpraesidentenwahl-li.3591949",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-07T18:02:00+00:00"
-    },
-    {
-      "titel": "Zeitung übernimmt Filmplattform: „New York Times“ kauft Letterboxd",
-      "link": "https://www.sueddeutsche.de/medien/new-york-times-letterboxd-uebernahme-filmbewertungsplattform-social-media-li.3592535",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T17:58:30+00:00"
-    },
-    {
-      "titel": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
-      "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T17:25:58+00:00"
-    },
-    {
-      "titel": "Marktbericht: DAX gerät aus dem Tritt",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T17:19:33+00:00"
-    },
-    {
-      "titel": "Haben & Sein: Weihnachten: Was Frauen wollen – zehn Geschenkideen",
-      "link": "https://www.sueddeutsche.de/stil/geschenk-frau-weihnachten-ideen-li.3586759",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T16:53:30+00:00"
-    },
-    {
-      "titel": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T16:47:55+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T16:38:47+00:00"
-    },
-    {
-      "titel": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
-      "link": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-07T16:29:49+00:00"
-    },
-    {
-      "titel": "FC Liverpool: Milliarden für die Reds",
-      "link": "https://www.sueddeutsche.de/sport/jeff-bezos-investment-fc-liverpool-li.3592479",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T16:06:00+00:00"
-    },
-    {
-      "titel": "Radio: Sind wir doof, Deutschlandfunk?",
-      "link": "https://www.sueddeutsche.de/medien/dlf-deutschlandfunk-reform-kritik-li.3592386",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T15:39:37+00:00"
-    },
-    {
-      "titel": "Urteil im „White Tiger“-Prozess: Ein Mord, bei dem Opfer und Täter auf anderen Kontinenten waren",
-      "link": "https://www.sueddeutsche.de/panorama/white-tiger-prozess-urteil-mord-com-gruppen-764-hamburg-li.3590814",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T15:23:22+00:00"
-    },
-    {
-      "titel": "Niederlage im Revierderby: Die Torkrankheit macht Schalke nervös",
-      "link": "https://www.sueddeutsche.de/sport/bundesliga-schalke-torflaute-bvb-dortmund-tabellenfuehrer-li.3591996",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-07T14:55:00+00:00"
     }
   ]
 }
