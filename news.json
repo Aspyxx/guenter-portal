@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-08T20:34:56+00:00",
+  "aktualisiert": "2026-12-09T05:05:50+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,10 +7,148 @@
   },
   "meldungen": [
     {
+      "titel": "Jensen Huang und Manuel Neuer: Warum wir Urteile über prominente Liebesdramen hinterfragen sollten",
+      "link": "https://www.spiegel.de/kultur/jensen-huang-und-manuel-neuer-warum-wir-urteile-ueber-prominente-liebesdramen-hinterfragen-sollten-a-347277a2-8b92-456a-b0da-978391b32614#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T04:44:00+00:00"
+    },
+    {
+      "titel": "News: Friedrich Merz beschwichtigt nach Siegmund-Wahl, Bundestag stimmt über Widerspruchslösung bei Organspenden ab, Strompreise teuer wie lange nicht",
+      "link": "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-beschwichtigt-nach-siegmund-wahl-bundestag-stimmt-ueber-widerspruchsloesung-bei-organspenden-ab-strompreise-teuer-wie-lange-nicht-a-0c108ab8-c462-4643-9446-71b7e0326821#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T04:43:00+00:00"
+    },
+    {
+      "titel": "Liveblog Sachsen-Anhalt: ++ Siegmund kündigt Streichung eines Ministeriums an ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-09T04:38:59+00:00"
+    },
+    {
+      "titel": "ETF-Boom: Wie Thomas Kehl Anleger auf einen möglichen Halbierungs-Crash vorbereitet",
+      "link": "https://www.spiegel.de/wirtschaft/service/etf-boom-wie-thomas-kehl-anleger-auf-einen-moeglichen-halbierungs-crash-vorbereitet-a-d525f002-6c58-4e79-a8bf-13aed4b501f6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T04:30:00+00:00"
+    },
+    {
+      "titel": "Geldanlage: Das sind die fünf Aktien-Enttäuschungen des Jahres",
+      "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-das-sind-die-fuenf-aktien-enttaeuschungen-des-jahres-a-8869c524-e954-4928-92e8-c9239587fd1e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T04:30:00+00:00"
+    },
+    {
+      "titel": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-09T04:26:13+00:00"
+    },
+    {
+      "titel": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-09T04:22:34+00:00"
+    },
+    {
+      "titel": "Israel im Umbruch: Netanjahu droht Machtverlust",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-09T04:02:54+00:00"
+    },
+    {
+      "titel": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+      "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-09T03:38:24+00:00"
+    },
+    {
+      "titel": "Zum Tod von Cornelia Froboess - Nachruf: In ihrem Gesicht strahlte das Beste der alten BRD",
+      "link": "https://www.spiegel.de/kultur/zum-tod-von-cornelia-froboess-nachruf-in-ihrem-gesicht-strahlte-das-beste-der-alten-brd-a-9d3210f9-2431-4616-900c-1021764fcb23#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T03:30:00+00:00"
+    },
+    {
+      "titel": "Australien: Regierung feiert höhere Bußgelder gegen Social-Media-Konzerne",
+      "link": "https://www.spiegel.de/netzwelt/australien-regierung-feiert-hoehere-bussgelder-gegen-social-media-konzerne-a-7fbee03d-9244-4949-8f7c-2981088d15ce#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T03:24:00+00:00"
+    },
+    {
+      "titel": "USA: Alexandria Ocasio-Cortez verzichtet auf Präsidentschaftskandidatur",
+      "link": "https://www.sueddeutsche.de/politik/trump-wahlkampf-praesidentschaft-schumer-mamdani-el-sayed-bernie-sanders-li.3593138",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-09T03:18:25+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt - Siegmund-Wahl im Newsblog: Friedrich Merz gratuliert",
+      "link": "https://www.spiegel.de/politik/deutschland/ministerpraesidenten-wahl-friedrich-merz-gratuliert-ulrich-siegmund-newsblog-a-f1a93ae4-96f2-4eb8-87b5-6d18edfa0fc6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T03:17:00+00:00"
+    },
+    {
+      "titel": "Huthi greifen Wolkenkratzer in Riad an – 13 Verletzte",
+      "link": "https://www.spiegel.de/ausland/huthi-greifen-wolkenkratzer-in-riad-an-13-verletzte-a-be623e7e-8fb0-4650-b2d3-5c45e2e09f08#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T02:49:00+00:00"
+    },
+    {
+      "titel": "Analysen im Fernsehen: Des Kanzlers schwerster Schlag",
+      "link": "https://www.sueddeutsche.de/medien/lanz-maischberger-siegmund-afd-ard-zdf-merz-soeder-sachsen-anhalt-li.3593000",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-09T01:32:28+00:00"
+    },
+    {
       "titel": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T20:26:27+00:00"
+      "veroeffentlicht": "2026-12-09T00:48:48+00:00"
+    },
+    {
+      "titel": "Donald Trump: Kommunikationsdirektor Steven Cheung verlässt das Weiße Haus",
+      "link": "https://www.spiegel.de/ausland/donald-trump-kommunikationsdirektor-steven-cheung-verlaesst-das-weisse-haus-a-f0f03ddf-34fc-4a7f-bb47-dadbca3ef697#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-09T00:11:00+00:00"
+    },
+    {
+      "titel": "Koalition: Und dann redet Pistorius von „Verrat“",
+      "link": "https://www.sueddeutsche.de/politik/boris-pistorius-sachsen-anhalt-ulrich-siegmund-friedrich-merz-spd-li.3593032",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T23:47:00+00:00"
+    },
+    {
+      "titel": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T23:00:15+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Zeit für Merz, die Fehler seiner Partei zu benennen",
+      "link": "https://www.sueddeutsche.de/meinung/kommentar-friedrich-merz-cdu-sachsen-anhalt-magdeburg-li.3593180",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T22:39:35+00:00"
+    },
+    {
+      "titel": "FC Bayern in der Champions League: Prager Favoritensturz",
+      "link": "https://www.sueddeutsche.de/sport/fc-bayern-prag-champions-league-tore-niederlage-li.3593170",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T22:11:01+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Und plötzlich ist da Gemeinschaft",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-magdeburg-andacht-dom-li.3593173",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T21:35:55+00:00"
+    },
+    {
+      "titel": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-08T21:03:39+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-08T20:30:00+00:00"
     },
     {
       "titel": "Bundesrats-Initiative: Länder wollen Erfolgsaussichten für AfD-Verbot prüfen",
@@ -19,154 +157,16 @@
       "veroeffentlicht": "2026-12-08T20:10:00+00:00"
     },
     {
-      "titel": "Comic-Ikone Frank Miller ist tot",
-      "link": "https://www.spiegel.de/panorama/comic-ikone-frank-miller-ist-tot-a-a1b29a03-b84e-49ab-8b63-e33a407bee40#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:57:00+00:00"
-    },
-    {
-      "titel": "Schach-WM: Weltmeister Gukesh verliert das Gefühl für die Gefahr, dann ereilt ihn der Horror",
-      "link": "https://www.spiegel.de/sport/schach/schach-wm-weltmeister-gukesh-verliert-das-gefuehl-fuer-die-gefahr-dann-ereilt-ihn-der-horror-a-06012eb8-a16d-4554-aace-347f01da8782#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:56:00+00:00"
-    },
-    {
       "titel": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
       "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-08T19:46:52+00:00"
     },
     {
-      "titel": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T19:41:21+00:00"
-    },
-    {
       "titel": "Newsblog zu Sachsen-Anhalt: CDU-Führung leitet einstimmig Parteiausschluss von Mike Mohring ein",
       "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-mohring-cdu-bundesvorstand-parteiausschlussverfahren-merz-li.3591920",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-08T19:40:40+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt und die AfD: Brennt jetzt wirklich die Demokratie oder ist alles nur ein Fehlalarm?",
-      "link": "https://www.spiegel.de/kultur/sachsen-anhalt-und-die-afd-brennt-jetzt-wirklich-die-demokratie-oder-ist-alles-nur-ein-fehlalarm-a-7689a44f-f39b-41fd-9151-780b1f3cfd94#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:40:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Störaktionen bei Siegmund-Wahl mit Punksongs und Alarmen",
-      "link": "https://www.spiegel.de/politik/sachsen-anhalt-stoeraktionen-bei-siegmund-wahl-mit-punksongs-und-alarmen-a-30a8add3-4fc0-4dd7-8411-0002fe2327c4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:40:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Das sind die Minister in Siegmunds Kabinett",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-ulrich-siegmund-afd-kabinett-2026-li.3593076",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T19:39:00+00:00"
-    },
-    {
-      "titel": "Ulrich Siegmund-Wahl in Sachsen-Anhalt: Für Friedrich Merz kommt es knüppeldick",
-      "link": "https://www.spiegel.de/politik/ulrich-siegmund-wahl-in-sachsen-anhalt-fuer-friedrich-merz-kommt-es-knueppeldick-a-67194afc-023b-4c3d-932c-531ded63e059#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:39:00+00:00"
-    },
-    {
-      "titel": "CDU in Thüringen: Wie Mike Mohring im AfD-Kabinett landet",
-      "link": "https://www.spiegel.de/politik/cdu-in-thueringen-wie-mike-mohring-im-afd-kabinett-landet-a-152c513b-4037-4994-b384-b0a55c613f0a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:37:00+00:00"
-    },
-    {
-      "titel": "Wie Ulrich Siegmund die CDU in den Untergang lockt",
-      "link": "https://www.spiegel.de/politik/rechter-verfuehrer-wie-ulrich-siegmund-die-cdu-in-den-untergang-lockt-a-ba8d1ad7-cb39-4b46-bd2c-9eb00353f58d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T19:34:00+00:00"
-    },
-    {
-      "titel": "AfD: Erster rechtsextremer Ministerpräsident seit 1945",
-      "link": "https://www.sueddeutsche.de/politik/ulrich-siegmund-afd-sachsen-anhalt-ministerpraesident-rechtsextremismus-li.3592383",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T19:30:00+00:00"
-    },
-    {
-      "titel": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T18:42:12+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Woher kam der Stimmenzuwachs für Ulrich Siegmund?",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-woher-kam-der-stimmenzuwachs-fuer-ulrich-siegmund-a-8a321a16-6b4e-433c-8382-1a2bb0319798#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T18:23:00+00:00"
-    },
-    {
-      "titel": "\"Zäsur für die politische Kultur der Bundesrepublik\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T18:14:05+00:00"
-    },
-    {
-      "titel": "Mercedes: Unruhe in der Belegschaft – wackelt jetzt der Deal?",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-08T18:12:00+00:00"
-    },
-    {
-      "titel": "Kommentar zum ersten AfD-Ministerpräsidenten: Eine Katastrophe",
-      "link": "https://www.tagesschau.de/kommentar/afd-regierung-sachsen-anhalt-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T17:48:46+00:00"
-    },
-    {
-      "titel": "CDU: Erst spricht Merz von einer Zäsur, dann geht er über zur Tagesordnung",
-      "link": "https://www.sueddeutsche.de/politik/cdu-reaktion-ministerpraesidentenwahl-sachsen-anhalt-li.3593023",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T17:30:00+00:00"
-    },
-    {
-      "titel": "Marktbericht: DAX driftet erneut ins Minus",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T17:16:45+00:00"
-    },
-    {
-      "titel": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
-      "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T16:11:12+00:00"
-    },
-    {
-      "titel": "Podcast „Auf den Punkt“: Erster AfD-Ministerpräsident: Protest, Trotz und Tränen in Magdeburg",
-      "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-ulrich-siegmund-li.3592510",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T16:09:11+00:00"
-    },
-    {
-      "titel": "USA: Ocasio-Cortez kündigt Kandidatur für Schumers Senatssitz 2028 an",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-ocasio-cortez-chuck-schumer-senat-li.3588754",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T15:49:58+00:00"
-    },
-    {
-      "titel": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-08T15:28:41+00:00"
-    },
-    {
-      "titel": "Tech-Konzern: So sieht der neue Apple-Standort in München aus",
-      "link": "https://www.sueddeutsche.de/muenchen/muenchen-apple-zentrum-ternus-besuch-li.3593074",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T15:19:49+00:00"
-    },
-    {
-      "titel": "Luftfahrt: Wenige Gewinner, viele Verlierer",
-      "link": "https://www.sueddeutsche.de/wirtschaft/iata-prognose-2027-treibstoff-li.3592670",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-08T15:05:17+00:00"
     }
   ]
 }
