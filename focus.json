@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-09T18:07:08+00:00",
+  "aktualisiert": "2026-12-10T07:43:47+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
-      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🏛️"
-    },
-    {
-      "rang": 2,
-      "titel": "DAX auf Klettertour",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+      "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
       "quelle": "Tagesschau",
       "icon": "📈"
     },
     {
+      "rang": 2,
+      "titel": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🏛️"
+    },
+    {
       "rang": 3,
-      "titel": "Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
-      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+      "titel": "Zuspruch von Ärzten, Kritik von Patientenschützer",
+      "link": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
