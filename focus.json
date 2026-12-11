@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-11T00:46:30+00:00",
+  "aktualisiert": "2026-12-11T15:53:40+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
-      "rang": 2,
-      "titel": "Kann die AfD die Medienstaatsverträge kündigen?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html",
+      "titel": "Tote bei Angriff auf Bus - Autoexplosion in Kiew",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
-      "rang": 3,
-      "titel": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
+      "rang": 2,
+      "titel": "Ist der KI-Boom noch zu bezahlen?",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
       "quelle": "Tagesschau",
-      "icon": "🔎"
+      "icon": "📈"
+    },
+    {
+      "rang": 3,
+      "titel": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
+      "link": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🏛️"
     }
   ]
 }
