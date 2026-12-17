@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-17T00:57:03+00:00",
+  "aktualisiert": "2026-12-17T07:19:50+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,76 +7,124 @@
   },
   "meldungen": [
     {
-      "titel": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
-      "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0#ref=rss",
+      "titel": "Women's Champions League: FC Bayern München entzaubert FC Barcelona 4:2",
+      "link": "https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T00:55:00+00:00"
+      "veroeffentlicht": "2026-12-17T07:07:00+00:00"
     },
     {
-      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-      "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+      "titel": "Manuela Schwesig: Wie gefährlich die designierte SPD-Chefin für die Koalition ist",
+      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T07:02:00+00:00"
+    },
+    {
+      "titel": "Car Ban: US-Senat für Verbot chinesischer Autos",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T06:56:00+00:00"
+    },
+    {
+      "titel": "Bundestag stimmt über Änderungen im Mietrecht ab",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T00:40:22+00:00"
+      "veroeffentlicht": "2026-12-17T06:53:26+00:00"
     },
     {
-      "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+      "titel": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T00:12:23+00:00"
+      "veroeffentlicht": "2026-12-17T06:47:59+00:00"
     },
     {
-      "titel": "Nvidia: New Yorker Staatsanwaltschaft ermittelt im Spionageskandal",
-      "link": "https://www.spiegel.de/ausland/nvidia-new-yorker-staatsanwaltschaft-ermittelt-im-spionageskandal-a-45aa9eab-1d45-4600-b6a8-b2fbdd0c1c7b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T23:53:00+00:00"
-    },
-    {
-      "titel": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
-      "link": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T23:53:00+00:00"
-    },
-    {
-      "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+      "titel": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T23:29:23+00:00"
+      "veroeffentlicht": "2026-12-17T06:41:35+00:00"
     },
     {
-      "titel": "UN-Soldaten bei israelischem Beschuss getötet",
-      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T23:08:28+00:00"
+      "veroeffentlicht": "2026-12-17T06:39:32+00:00"
     },
     {
-      "titel": "Jimmy Kimmel: Late-Night-Vertrag trotz Trumps Kritik bis 2028 verlängert",
-      "link": "https://www.spiegel.de/ausland/jimmy-kimmel-late-night-vertrag-trotz-trumps-kritik-bis-2028-verlaengert-a-542c5592-3625-4976-a6d2-dceddb8b1dfe#ref=rss",
+      "titel": "USA: Absturz in Florida - Piloten hatten mit Turbulenzen und Vereisung zu kämpfen",
+      "link": "https://www.spiegel.de/panorama/usa-absturz-in-florida-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen-a-6442e888-65fa-4abf-9b7d-a1c283074b5e#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T22:35:00+00:00"
+      "veroeffentlicht": "2026-12-17T06:21:00+00:00"
     },
     {
-      "titel": "Israel: Neuer Premier Eisenkot lässt Siedlungsbau im Westjordanland zu",
-      "link": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd#ref=rss",
+      "titel": "Uno-Generalsekretär Antonio Guterres bringt Übergangslösung für seine Nachfolge ins Spiel",
+      "link": "https://www.spiegel.de/ausland/uno-generalsekretaer-antonio-guterres-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T22:20:00+00:00"
+      "veroeffentlicht": "2026-12-17T06:16:00+00:00"
     },
     {
-      "titel": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+      "titel": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T21:37:14+00:00"
+      "veroeffentlicht": "2026-12-17T05:58:00+00:00"
     },
     {
-      "titel": "Israels Militär tötet offenbar versehentlich vier Uno-Soldaten",
-      "link": "https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-vier-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T21:00:00+00:00"
+      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+      "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T05:35:21+00:00"
     },
     {
-      "titel": "Dan S. Sullivan und Dan J. Sullivan: Behörde sieht keine Verstöße bei Senatswahl in Alaska",
-      "link": "https://www.spiegel.de/ausland/dan-s-sullivan-und-dan-j-sullivan-behoerde-sieht-keine-verstoesse-bei-senatswahl-in-alaska-a-90300006-3f74-4223-9753-c822a1d67eee#ref=rss",
+      "titel": "Bertelsmann-Chef Thomas Rabe: »In der Zeit hätte ich fast meine Stimme verloren«",
+      "link": "https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T20:50:00+00:00"
+      "veroeffentlicht": "2026-12-17T05:21:00+00:00"
+    },
+    {
+      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "link": "https://www.spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T05:17:00+00:00"
+    },
+    {
+      "titel": "Missbrauch von Kassenleistungen: Teure Geschenke",
+      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T05:00:47+00:00"
+    },
+    {
+      "titel": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
+      "link": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T05:00:38+00:00"
+    },
+    {
+      "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T05:00:28+00:00"
+    },
+    {
+      "titel": "USA: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-veto-gesetz-aufarbeitung-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T05:00:11+00:00"
+    },
+    {
+      "titel": "Norwegen: Warum der Geheimdienst gerade jetzt vor Sabotage aus Russland warnt",
+      "link": "https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T04:50:00+00:00"
+    },
+    {
+      "titel": "Wladimir Klitschko im Kinder-Interview über Krieg und Stärke",
+      "link": "https://www.spiegel.de/deinspiegel/wladimir-klitschko-im-kinder-interview-ueber-krieg-und-staerke-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T04:49:00+00:00"
+    },
+    {
+      "titel": "Streaming: So ist die neue „Harry Potter“-Serie",
+      "link": "https://www.sueddeutsche.de/kultur/harry-potter-serie-rezension-london-premiere-li.3587469",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T01:12:12+00:00"
     },
     {
       "titel": "Neue SPD-Doppelspitze: Hubi und Manu: Warum Schwesig nun auf Heil setzt",
@@ -85,52 +133,22 @@
       "veroeffentlicht": "2026-12-16T20:30:00+00:00"
     },
     {
-      "titel": "Handball-EM: DHB-Auswahl besiegt auch Niederlande – Halbfinale gegen Ungarn",
-      "link": "https://www.spiegel.de/sport/handball/handball-em-dhb-auswahl-besiegt-auch-niederlande-halbfinale-gegen-ungarn-a-1bbfa82f-5878-4117-aa78-be2cc2ce894f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T19:46:00+00:00"
-    },
-    {
-      "titel": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
-      "link": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T19:30:00+00:00"
-    },
-    {
       "titel": "Öffentlich-rechtlicher Rundfunk: Das wird teuer, so oder so",
       "link": "https://www.sueddeutsche.de/medien/oeffentlich-rechtlicher-rundfunk-sachsen-anhalt-magdeburg-ulrich-siegmund-kuendigung-medienstaatsvertrag-li.3597085",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-16T18:54:19+00:00"
     },
     {
-      "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T18:37:22+00:00"
-    },
-    {
-      "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-      "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T17:43:45+00:00"
-    },
-    {
-      "titel": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T17:25:32+00:00"
-    },
-    {
-      "titel": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T17:15:11+00:00"
-    },
-    {
       "titel": "Podcast: „Auf den Punkt“: Ist der öffentlich-rechtliche Rundfunk gegen die AfD gewappnet?",
       "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-medienstaatsvertraege-oeffentlich-rechtlicher-rundfunk-li.3597387",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-16T15:43:18+00:00"
+    },
+    {
+      "titel": "Debatte um LMU-Finanzen: 1,48 Millionen Euro für den Präsidentensitz",
+      "link": "https://www.sueddeutsche.de/muenchen/lmu-muenchen-universitaet-studiengebuehren-haushalt-millionen-praesident-li.3590540",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T15:25:11+00:00"
     },
     {
       "titel": "Zollpolitik: EU und Indien unterzeichnen Freihandelsabkommen",
@@ -149,24 +167,6 @@
       "link": "https://www.sueddeutsche.de/muenchen/haushalt-muenchen-schulden-mango-koalition-dominik-krause-li.3596886",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-16T15:04:04+00:00"
-    },
-    {
-      "titel": "Newsblog zu Sachsen-Anhalt: Landtag in Sachsen-Anhalt spricht sich für Kündigung von Medienstaatsverträgen aus",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-siegmund-mdr-li.3591920",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:01:00+00:00"
-    },
-    {
-      "titel": "Olympia: Das große olympische Zittern",
-      "link": "https://www.sueddeutsche.de/sport/olympia-disziplinen-reitsport-hockey-zukunft-li.3597109",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T14:47:11+00:00"
-    },
-    {
-      "titel": "Haushalt: Kunst in Zeiten des Geldmangels",
-      "link": "https://www.sueddeutsche.de/kultur/neue-studie-kommunen-sparen-kultur-li.3594624",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T14:38:52+00:00"
     }
   ]
 }
