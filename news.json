@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-17T07:19:50+00:00",
+  "aktualisiert": "2026-12-17T14:38:46+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,166 +7,166 @@
   },
   "meldungen": [
     {
-      "titel": "Women's Champions League: FC Bayern München entzaubert FC Barcelona 4:2",
-      "link": "https://www.spiegel.de/sport/fussball/womens-champions-league-fc-bayern-muenchen-entzaubert-fc-barcelona-4-2-a-7aef7a5e-be80-46b8-b8b8-ac23468e8e68#ref=rss",
+      "titel": "Nord Stream 2: Umwelthilfe will Genehmigungen aufheben lassen",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/nord-stream-2-umwelthilfe-will-genehmigungen-aufheben-lassen-a-c5a1776c-f992-417b-98a1-9ac1cf046437#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T07:07:00+00:00"
+      "veroeffentlicht": "2026-12-17T14:36:00+00:00"
     },
     {
-      "titel": "Manuela Schwesig: Wie gefährlich die designierte SPD-Chefin für die Koalition ist",
-      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3#ref=rss",
+      "titel": "Microlino: Neues Modell Microverdi kommt in Geländewagen-Optik",
+      "link": "https://www.spiegel.de/mobilitaet/auto/microlino-neues-modell-microverdi-kommt-in-gelaendewagen-optik-a-0da1b03b-4067-4509-8590-17ff12fb763e#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T07:02:00+00:00"
+      "veroeffentlicht": "2026-12-17T14:21:00+00:00"
     },
     {
-      "titel": "Car Ban: US-Senat für Verbot chinesischer Autos",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/car-ban-us-senat-fuer-verbot-chinesischer-autos-a-a35bd727-0d6d-4c22-be7b-fa29c3a2968e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T06:56:00+00:00"
+      "titel": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T14:17:13+00:00"
     },
     {
-      "titel": "Bundestag stimmt über Änderungen im Mietrecht ab",
+      "titel": "Berliner BASF-Beschäftigte demonstrieren gegen Verlagerung ihrer Jobs nach Indien",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/berliner-basf-beschaeftigte-demonstrieren-gegen-verlagerung-ihrer-jobs-nach-indien-a-01e882d1-0c66-4158-b6af-3e50a57b2697#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T14:14:00+00:00"
+    },
+    {
+      "titel": "Frankreich: Le Pen widersetzt sich dem Wunsch einer Holocaust-Überlebenden",
+      "link": "https://www.sueddeutsche.de/politik/marine-le-pen-ginette-kolinka-rassemblement-national-holocaust-ueberlebende-frankreich-li.3597609",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T14:11:48+00:00"
+    },
+    {
+      "titel": "Bundesregierung: Die neue SPD-Führung und die Union: Kann das gutgehen?",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-spd-union-schwesig-merz-heil-li.3597634",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T14:09:53+00:00"
+    },
+    {
+      "titel": "Prominente fordern in offenem Brief sofortige Vorbereitung von AfD-Verbotsverfahren",
+      "link": "https://www.spiegel.de/politik/deutschland/prominente-fordern-in-offenem-brief-sofortige-vorbereitung-von-afd-verbotsverfahren-a-ddab2113-a533-4a13-a5da-b8b87b5b494d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T14:09:00+00:00"
+    },
+    {
+      "titel": "Frankreich: EVP-Chef Weber wirft Grünen Doppelmoral im Umgang mit Le Pen vor",
+      "link": "https://www.spiegel.de/politik/deutschland/frankreich-evp-chef-weber-wirft-gruenen-doppelmoral-im-umgang-mit-le-pen-vor-a-b86c1df1-c909-42fc-be50-b6520885cf92#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T14:07:00+00:00"
+    },
+    {
+      "titel": "Steidl beantragt zum dritten Mal Insolvenz",
+      "link": "https://www.spiegel.de/kultur/literatur/steidl-beantragt-zum-dritten-mal-insolvenz-a-d06abf17-2116-47a2-a0ce-fa0501e47632#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T14:05:00+00:00"
+    },
+    {
+      "titel": "Landwirtschaftliche Rentenbank: Wie die geheime Kasse der Bauernlobby funktioniert",
+      "link": "https://www.spiegel.de/politik/deutschland/landwirtschaftliche-rentenbank-wie-die-geheime-kasse-der-bauernlobby-funktioniert-a-9662c331-ebc5-4725-9486-4258b4e6a4bc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T14:03:00+00:00"
+    },
+    {
+      "titel": "Nvidia-Affäre: Handelsminister Howard Lutnick muss im US-Senat Antworten liefern",
+      "link": "https://www.spiegel.de/ausland/nvidia-affaere-handelsminister-howard-lutnick-muss-im-us-senat-antworten-liefern-a-b03f86de-b433-4aa3-a381-f53a64808a14#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T13:59:00+00:00"
+    },
+    {
+      "titel": "Shiloh Jolie »möchte keine öffentliche Person sein«",
+      "link": "https://www.spiegel.de/panorama/leute/shiloh-jolie-moechte-keine-oeffentliche-person-sein-a-696eb195-3b70-445b-8428-6c1e802a560f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T13:48:00+00:00"
+    },
+    {
+      "titel": "So schlagen Tages- und Festgeld die Inflation",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T13:36:49+00:00"
+    },
+    {
+      "titel": "EZB hebt Leitzins zum dritten Mal an",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T13:17:24+00:00"
+    },
+    {
+      "titel": "Geldpolitik: EZB schraubt Leitzinsen erneut hoch",
+      "link": "https://www.sueddeutsche.de/wirtschaft/ezb-leitzins-inflation-christine-lagarde-pablo-hernandez-de-cos-li.3596750",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T13:16:28+00:00"
+    },
+    {
+      "titel": "SPD: Manuela Schwesig widersteht hoffentlich den Versuchungen",
+      "link": "https://www.sueddeutsche.de/meinung/manuela-schwesig-hubertus-heil-spd-kommentar-friedrich-merz-li.3597425",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T13:16:10+00:00"
+    },
+    {
+      "titel": "Kinostart von \"Dune 3\": Wenn das Echte die KI ersetzt",
+      "link": "https://www.tagesschau.de/kultur/dune-drei-kinostart-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T13:10:21+00:00"
+    },
+    {
+      "titel": "2026 sind laut IW weniger Wohnungen neu gebaut worden.",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T13:01:17+00:00"
+    },
+    {
+      "titel": "SPD-Vorsitz: Ein ungleiches Paar – und vorerst ein bisschen Frieden",
+      "link": "https://www.sueddeutsche.de/politik/spd-schwesig-heil-doppelspitze-herausforderungen-doppelspitze-li.3597632",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T12:57:41+00:00"
+    },
+    {
+      "titel": "Gentherapie in China: Nach Tod eines sechsjährigen Mädchens: Tierstudie zur Gen-Editierung zurückgezogen",
+      "link": "https://www.sueddeutsche.de/gesundheit/gen-editierung-tierstudie-tod-li.3597711",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T12:55:59+00:00"
+    },
+    {
+      "titel": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T06:53:26+00:00"
+      "veroeffentlicht": "2026-12-17T12:52:34+00:00"
     },
     {
-      "titel": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "titel": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T06:47:59+00:00"
+      "veroeffentlicht": "2026-12-17T12:48:15+00:00"
     },
     {
-      "titel": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+      "titel": "Paris Hilton: „Tu so, als wärst du verzogen, eine Art dummes Blondchen“",
+      "link": "https://www.sueddeutsche.de/panorama/paris-hilton-wandel-deepfakes-aktivistin-ocasio-cortez-donald-trump-li.3594048",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T12:44:12+00:00"
+    },
+    {
+      "titel": "Freiheitsstrafe für Andreas Scheuer: „Wir sind überzeugt, die Anklagevorwürfe treffen zu“",
+      "link": "https://www.sueddeutsche.de/politik/andreas-scheuer-freiheitsstrafe-luege-maut-untersuchungsausschuss-li.3597626",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T12:39:59+00:00"
+    },
+    {
+      "titel": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T06:41:35+00:00"
+      "veroeffentlicht": "2026-12-17T12:39:37+00:00"
     },
     {
-      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+      "titel": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T06:39:32+00:00"
+      "veroeffentlicht": "2026-12-17T12:38:59+00:00"
     },
     {
-      "titel": "USA: Absturz in Florida - Piloten hatten mit Turbulenzen und Vereisung zu kämpfen",
-      "link": "https://www.spiegel.de/panorama/usa-absturz-in-florida-piloten-hatten-mit-turbulenzen-und-vereisung-zu-kaempfen-a-6442e888-65fa-4abf-9b7d-a1c283074b5e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T06:21:00+00:00"
-    },
-    {
-      "titel": "Uno-Generalsekretär Antonio Guterres bringt Übergangslösung für seine Nachfolge ins Spiel",
-      "link": "https://www.spiegel.de/ausland/uno-generalsekretaer-antonio-guterres-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T06:16:00+00:00"
-    },
-    {
-      "titel": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T05:58:00+00:00"
-    },
-    {
-      "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-      "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T05:35:21+00:00"
-    },
-    {
-      "titel": "Bertelsmann-Chef Thomas Rabe: »In der Zeit hätte ich fast meine Stimme verloren«",
-      "link": "https://www.spiegel.de/kultur/bertelsmann-chef-thomas-rabe-in-der-zeit-haette-ich-fast-meine-stimme-verloren-a-a863b8c2-6e5f-40a2-9c53-093f2a06713b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T05:21:00+00:00"
-    },
-    {
-      "titel": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-      "link": "https://www.spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T05:17:00+00:00"
-    },
-    {
-      "titel": "Missbrauch von Kassenleistungen: Teure Geschenke",
-      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T05:00:47+00:00"
-    },
-    {
-      "titel": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
-      "link": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T05:00:38+00:00"
-    },
-    {
-      "titel": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-      "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T05:00:28+00:00"
-    },
-    {
-      "titel": "USA: Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-veto-gesetz-aufarbeitung-li.3593852",
+      "titel": "Streaming: „Ich will diese Chance nutzen und mich entschuldigen: bei absolut niemandem“",
+      "link": "https://www.sueddeutsche.de/medien/justin-timberlake-doku-britney-spears-apple-tv-streaming-li.3596044",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T05:00:11+00:00"
-    },
-    {
-      "titel": "Norwegen: Warum der Geheimdienst gerade jetzt vor Sabotage aus Russland warnt",
-      "link": "https://www.spiegel.de/ausland/norwegen-warum-der-geheimdienst-gerade-jetzt-vor-sabotage-aus-russland-warnt-a-b7754953-4835-4d96-b5aa-32d6d5317214#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T04:50:00+00:00"
-    },
-    {
-      "titel": "Wladimir Klitschko im Kinder-Interview über Krieg und Stärke",
-      "link": "https://www.spiegel.de/deinspiegel/wladimir-klitschko-im-kinder-interview-ueber-krieg-und-staerke-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T04:49:00+00:00"
-    },
-    {
-      "titel": "Streaming: So ist die neue „Harry Potter“-Serie",
-      "link": "https://www.sueddeutsche.de/kultur/harry-potter-serie-rezension-london-premiere-li.3587469",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T01:12:12+00:00"
-    },
-    {
-      "titel": "Neue SPD-Doppelspitze: Hubi und Manu: Warum Schwesig nun auf Heil setzt",
-      "link": "https://www.sueddeutsche.de/politik/spd-doppelspitze-hubertus-heil-manuela-schwesig-li.3597078",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T20:30:00+00:00"
-    },
-    {
-      "titel": "Öffentlich-rechtlicher Rundfunk: Das wird teuer, so oder so",
-      "link": "https://www.sueddeutsche.de/medien/oeffentlich-rechtlicher-rundfunk-sachsen-anhalt-magdeburg-ulrich-siegmund-kuendigung-medienstaatsvertrag-li.3597085",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T18:54:19+00:00"
-    },
-    {
-      "titel": "Podcast: „Auf den Punkt“: Ist der öffentlich-rechtliche Rundfunk gegen die AfD gewappnet?",
-      "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-medienstaatsvertraege-oeffentlich-rechtlicher-rundfunk-li.3597387",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:43:18+00:00"
-    },
-    {
-      "titel": "Debatte um LMU-Finanzen: 1,48 Millionen Euro für den Präsidentensitz",
-      "link": "https://www.sueddeutsche.de/muenchen/lmu-muenchen-universitaet-studiengebuehren-haushalt-millionen-praesident-li.3590540",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:25:11+00:00"
-    },
-    {
-      "titel": "Zollpolitik: EU und Indien unterzeichnen Freihandelsabkommen",
-      "link": "https://www.sueddeutsche.de/politik/eu-indien-freihandelsabkommen-modi-von-der-leyen-li.3597064",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:11:39+00:00"
-    },
-    {
-      "titel": "Streaming: Neue Gladiatoren im Kolosseum",
-      "link": "https://www.sueddeutsche.de/medien/mr-beast-kolosseum-rom-beast-games-staffel-3-li.3596602",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:04:18+00:00"
-    },
-    {
-      "titel": "Städtische Finanzen: „Die finanzielle Lage Münchens war noch nie so ernst wie heute“",
-      "link": "https://www.sueddeutsche.de/muenchen/haushalt-muenchen-schulden-mango-koalition-dominik-krause-li.3596886",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T15:04:04+00:00"
+      "veroeffentlicht": "2026-12-17T11:30:54+00:00"
     }
   ]
 }
