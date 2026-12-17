@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-16T18:57:27+00:00",
+  "aktualisiert": "2026-12-17T00:57:03+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,70 +7,112 @@
   },
   "meldungen": [
     {
+      "titel": "Ukraine: Wolodymyr Selenskyj wirft Donald Trump Parteinahme für Russland vor",
+      "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-wirft-donald-trump-parteinahme-fuer-russland-vor-a-54baab65-2fd1-4a4c-bf4e-ffd1163494d0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T00:55:00+00:00"
+    },
+    {
+      "titel": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+      "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T00:40:22+00:00"
+    },
+    {
+      "titel": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T00:12:23+00:00"
+    },
+    {
+      "titel": "Nvidia: New Yorker Staatsanwaltschaft ermittelt im Spionageskandal",
+      "link": "https://www.spiegel.de/ausland/nvidia-new-yorker-staatsanwaltschaft-ermittelt-im-spionageskandal-a-45aa9eab-1d45-4600-b6a8-b2fbdd0c1c7b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T23:53:00+00:00"
+    },
+    {
+      "titel": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+      "link": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T23:53:00+00:00"
+    },
+    {
+      "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-16T23:29:23+00:00"
+    },
+    {
+      "titel": "UN-Soldaten bei israelischem Beschuss getötet",
+      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-16T23:08:28+00:00"
+    },
+    {
+      "titel": "Jimmy Kimmel: Late-Night-Vertrag trotz Trumps Kritik bis 2028 verlängert",
+      "link": "https://www.spiegel.de/ausland/jimmy-kimmel-late-night-vertrag-trotz-trumps-kritik-bis-2028-verlaengert-a-542c5592-3625-4976-a6d2-dceddb8b1dfe#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T22:35:00+00:00"
+    },
+    {
+      "titel": "Israel: Neuer Premier Eisenkot lässt Siedlungsbau im Westjordanland zu",
+      "link": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T22:20:00+00:00"
+    },
+    {
+      "titel": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-16T21:37:14+00:00"
+    },
+    {
+      "titel": "Israels Militär tötet offenbar versehentlich vier Uno-Soldaten",
+      "link": "https://www.spiegel.de/ausland/syrien-israels-militaer-toetet-offenbar-versehentlich-vier-uno-soldaten-a-0b454838-cb4f-4686-bf0c-ef42aa07fe22#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T21:00:00+00:00"
+    },
+    {
+      "titel": "Dan S. Sullivan und Dan J. Sullivan: Behörde sieht keine Verstöße bei Senatswahl in Alaska",
+      "link": "https://www.spiegel.de/ausland/dan-s-sullivan-und-dan-j-sullivan-behoerde-sieht-keine-verstoesse-bei-senatswahl-in-alaska-a-90300006-3f74-4223-9753-c822a1d67eee#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T20:50:00+00:00"
+    },
+    {
+      "titel": "Neue SPD-Doppelspitze: Hubi und Manu: Warum Schwesig nun auf Heil setzt",
+      "link": "https://www.sueddeutsche.de/politik/spd-doppelspitze-hubertus-heil-manuela-schwesig-li.3597078",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T20:30:00+00:00"
+    },
+    {
+      "titel": "Handball-EM: DHB-Auswahl besiegt auch Niederlande – Halbfinale gegen Ungarn",
+      "link": "https://www.spiegel.de/sport/handball/handball-em-dhb-auswahl-besiegt-auch-niederlande-halbfinale-gegen-ungarn-a-1bbfa82f-5878-4117-aa78-be2cc2ce894f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T19:46:00+00:00"
+    },
+    {
+      "titel": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-16T19:30:00+00:00"
+    },
+    {
+      "titel": "Öffentlich-rechtlicher Rundfunk: Das wird teuer, so oder so",
+      "link": "https://www.sueddeutsche.de/medien/oeffentlich-rechtlicher-rundfunk-sachsen-anhalt-magdeburg-ulrich-siegmund-kuendigung-medienstaatsvertrag-li.3597085",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T18:54:19+00:00"
+    },
+    {
       "titel": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-16T18:37:22+00:00"
     },
     {
-      "titel": "Nazi-Mitgliedskarteien lösen Ansturm auf deutsche Archive aus",
-      "link": "https://www.spiegel.de/geschichte/nazi-mitgliedskarteien-loesen-ansturm-auf-deutsche-archive-aus-a-470e02d0-b424-4036-8c99-50ac70502098#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T18:32:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Stehen die Frauenhäuser wegen der Haushaltssperre vor dem Aus?",
-      "link": "https://www.spiegel.de/panorama/sachsen-anhalt-stehen-die-frauenhaeuser-wegen-der-haushaltssperre-vor-dem-aus-a-3b4e89aa-db44-47d3-908b-9fd47feb519e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T18:28:00+00:00"
-    },
-    {
-      "titel": "Moses Pelham vs. Kraftwerk: Warum sie seit 27 Jahren vor Gericht streiten",
-      "link": "https://www.spiegel.de/panorama/moses-pelham-vs-kraftwerk-warum-sie-seit-27-jahren-vor-gericht-streiten-a-0b9ddf51-6b66-4aad-82ee-fd03f77c4dec#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T18:25:00+00:00"
-    },
-    {
-      "titel": "Norwegen: Geschlechterquote für bestimmte Studiengänge kommt",
-      "link": "https://www.spiegel.de/panorama/bildung/norwegen-geschlechterquote-fuer-bestimmte-studiengaenge-kommt-a-adb93caa-7b67-41a3-a947-5759eb6a53a3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:57:00+00:00"
-    },
-    {
-      "titel": "Formel 1: Heiko Waßer, Kai Ebel, Christian Danner – RTL verzichtet bei Formel 1 auf Star-Trio",
-      "link": "https://www.spiegel.de/sport/formel1/rtl-verzichtet-bei-formel-1-auf-bekannte-journalisten-a-ea927094-7f92-4431-8ab8-56c6cc33c0f3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:45:00+00:00"
-    },
-    {
       "titel": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
       "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-16T17:43:45+00:00"
-    },
-    {
-      "titel": "Ukraine-Krieg: Russland und Ukraine tauschen Tausende Gefangene in Belarus aus",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-und-ukraine-tauschen-tausende-gefangene-in-belarus-aus-a-159bd86d-4820-43ff-8b4a-cf82eaa0ef4c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:34:00+00:00"
-    },
-    {
-      "titel": "»Großstadtrevier«: Maria Ketikidou über die Zukunft der ARD-Kultserie",
-      "link": "https://www.spiegel.de/kultur/tv/grossstadtrevier-maria-ketikidou-ueber-die-zukunft-der-ard-kultserie-a-e30e6d9c-3452-4a2d-a59d-ed05c6693c1f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:28:00+00:00"
-    },
-    {
-      "titel": "Köln: Konrad Adenauer wird zur Krippenfigur in der Basilika Sankt Aposteln",
-      "link": "https://www.spiegel.de/panorama/leute/koeln-konrad-adenauer-wird-zur-krippenfigur-in-der-basilika-sankt-aposteln-a-a3873874-9f62-4c45-985f-26ee29d7a48d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:28:00+00:00"
-    },
-    {
-      "titel": "Erziehung von Söhnen: Wie vermittle ich meinen Söhnen ein neues Männerbild? - Kolumne",
-      "link": "https://www.spiegel.de/familie/erziehung-von-soehnen-wie-vermittle-ich-meinen-soehnen-ein-neues-maennerbild-kolumne-a-94a05289-7829-4226-9e17-0d4166711942#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-16T17:28:00+00:00"
     },
     {
       "titel": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
@@ -85,34 +127,28 @@
       "veroeffentlicht": "2026-12-16T17:15:11+00:00"
     },
     {
-      "titel": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T16:31:34+00:00"
-    },
-    {
-      "titel": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T16:07:31+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T16:04:23+00:00"
-    },
-    {
-      "titel": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T15:27:13+00:00"
+      "titel": "Podcast: „Auf den Punkt“: Ist der öffentlich-rechtliche Rundfunk gegen die AfD gewappnet?",
+      "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-afd-sachsen-anhalt-medienstaatsvertraege-oeffentlich-rechtlicher-rundfunk-li.3597387",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T15:43:18+00:00"
     },
     {
       "titel": "Zollpolitik: EU und Indien unterzeichnen Freihandelsabkommen",
       "link": "https://www.sueddeutsche.de/politik/eu-indien-freihandelsabkommen-modi-von-der-leyen-li.3597064",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-16T15:11:39+00:00"
+    },
+    {
+      "titel": "Streaming: Neue Gladiatoren im Kolosseum",
+      "link": "https://www.sueddeutsche.de/medien/mr-beast-kolosseum-rom-beast-games-staffel-3-li.3596602",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T15:04:18+00:00"
+    },
+    {
+      "titel": "Städtische Finanzen: „Die finanzielle Lage Münchens war noch nie so ernst wie heute“",
+      "link": "https://www.sueddeutsche.de/muenchen/haushalt-muenchen-schulden-mango-koalition-dominik-krause-li.3596886",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-16T15:04:04+00:00"
     },
     {
       "titel": "Newsblog zu Sachsen-Anhalt: Landtag in Sachsen-Anhalt spricht sich für Kündigung von Medienstaatsverträgen aus",
@@ -131,42 +167,6 @@
       "link": "https://www.sueddeutsche.de/kultur/neue-studie-kommunen-sparen-kultur-li.3594624",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-16T14:38:52+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Die AfD droht dem MDR. Mehr aber zunächst noch nicht",
-      "link": "https://www.sueddeutsche.de/meinung/afd-sachsen-anhalt-mdr-rundfunkstaatsvertrag-kommentar-li.3596815",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T14:24:12+00:00"
-    },
-    {
-      "titel": "Reiten und Olympia: Wenn es dem IOC um Emotionen geht, muss Reiten olympisch bleiben",
-      "link": "https://www.sueddeutsche.de/sport/reiten-olympia-ioc-kommentar-li.3597138",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T14:13:28+00:00"
-    },
-    {
-      "titel": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-16T14:02:51+00:00"
-    },
-    {
-      "titel": "Literatur: Es muss ein Wunder sein",
-      "link": "https://www.sueddeutsche.de/kultur/john-le-carre-roman-manuskript-entdeckt-george-smiley-end-of-the-line-li.3596564",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T13:43:18+00:00"
-    },
-    {
-      "titel": "Israel: Eisenkots Ton ist gut, aber entscheidend ist der Umgang mit den Palästinensern",
-      "link": "https://www.sueddeutsche.de/meinung/israel-deutschland-gadi-eisenkot-benjamin-netanjahu-li.3596253",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T13:32:12+00:00"
-    },
-    {
-      "titel": "Neue SPD-Doppelspitze: Hubi und Manu: Warum Schwesig nun auf Heil setzt",
-      "link": "https://www.sueddeutsche.de/politik/spd-doppelspitze-hubertus-heil-manuela-schwesig-li.3597078",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-16T13:30:06+00:00"
     }
   ]
 }
