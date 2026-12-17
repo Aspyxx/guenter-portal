@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-17T19:23:10+00:00",
+  "aktualisiert": "2026-12-17T23:06:20+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,16 +7,76 @@
   },
   "meldungen": [
     {
+      "titel": "Schwäbische Alb: 21 Menschen erleiden Kohlenmonoxid-Vergiftung bei Weihnachtsfeier",
+      "link": "https://www.spiegel.de/panorama/schwaebische-alb-21-menschen-erleiden-kohlenmonoxid-vergiftung-bei-weihnachtsfeier-a-53ac68cb-2f3c-4c4d-b9b1-1c40c8464370#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T22:27:00+00:00"
+    },
+    {
+      "titel": "Haftbefehl: Rapper veröffentlicht überraschend zwei neue Alben",
+      "link": "https://www.spiegel.de/kultur/musik/haftbefehl-rapper-veroeffentlicht-ueberraschend-zwei-neue-alben-a-f8145b71-8443-4e04-b3a6-a8516844b71b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T22:01:00+00:00"
+    },
+    {
+      "titel": "Donald Trump hat sich selbst blamiert – und nun hat er gleich drei Probleme",
+      "link": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T21:44:00+00:00"
+    },
+    {
+      "titel": "USA: Reaktionen nach überstimmtem Veto: „Das war heute eine große Lektion für ihn“",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-reaktionen-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T21:30:00+00:00"
+    },
+    {
+      "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+      "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-17T21:27:17+00:00"
+    },
+    {
+      "titel": "Torsten Sträter über Krebs: »Deine Wünsche werden kleiner, wenn du schlimm Krebs hast«",
+      "link": "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T21:01:00+00:00"
+    },
+    {
+      "titel": "Nvidia-Affäre: Ich war's nicht",
+      "link": "https://www.sueddeutsche.de/politik/nvidia-handelsminister-lutnick-verantwortung-li.3597938",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T20:35:35+00:00"
+    },
+    {
+      "titel": "Epstein-Files: Sogar die eigenen Leute fertigen Donald Trump ab",
+      "link": "https://www.sueddeutsche.de/politik/usa-trump-kongress-niederlage-epstein-files-li.3597751",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-17T20:12:24+00:00"
+    },
+    {
+      "titel": "Igor Levit: »Angst vor der AfD? Ich habe Angst vor Grippe« - SPIEGEL-Spitzengespräch",
+      "link": "https://www.spiegel.de/politik/deutschland/igor-levit-angst-vor-der-afd-ich-habe-angst-vor-grippe-spiegel-spitzengespraech-a-9747c6bf-72e5-479b-96ec-506f7af13810#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "titel": "Großbritannien: Andy Burnham plant Abschaffung des Oberhauses",
+      "link": "https://www.spiegel.de/ausland/grossbritannien-andy-burnham-plant-abschaffung-des-oberhauses-a-527cc2ec-e9a4-431e-9287-22e1fb53fff0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T19:46:00+00:00"
+    },
+    {
+      "titel": "Donald Trump feuert Uno-Vizebotschafterin Tammy Bruce",
+      "link": "https://www.spiegel.de/ausland/donald-trump-feuert-uno-vizebotschafterin-tammy-bruce-a-b4f53789-04bd-441c-9fe5-2c2711acf2f2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T19:32:00+00:00"
+    },
+    {
       "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
       "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-17T19:22:08+00:00"
-    },
-    {
-      "titel": "USA: Auch US-Senat überstimmt Trumps Veto: Epstein-Gesetz in Kraft",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-epstein-gesetz-veto-repraesentatenhaus-senat-ueberstimmt-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T19:05:00+00:00"
     },
     {
       "titel": "Arnold Schwarzenegger: Österreichs Post veröffentlicht Sonderbriefmarke",
@@ -31,18 +91,6 @@
       "veroeffentlicht": "2026-12-17T18:52:00+00:00"
     },
     {
-      "titel": "Epstein-Akten :Auch US-Senat überstimmt Trumps Epstein-Veto",
-      "link": "https://www.spiegel.de/ausland/epstein-akten-auch-us-senat-ueberstimmt-trumps-epstein-veto-a-5020c62e-5eae-430f-a9e4-3da733ba7abd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:49:00+00:00"
-    },
-    {
-      "titel": "Flüchtlinge aus Syrien: Bundesamt für Migration prüft Verschärfung der Asylkriterien für Syrer",
-      "link": "https://www.spiegel.de/politik/fluechtlinge-aus-syrien-bundesamt-fuer-migration-prueft-verschaerfung-der-asylkriterien-fuer-syrer-a-92ed1dc8-462b-4e32-8f43-e26a8d611a67#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:43:00+00:00"
-    },
-    {
       "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "quelle": "Tagesschau",
@@ -55,52 +103,16 @@
       "veroeffentlicht": "2026-12-17T18:30:17+00:00"
     },
     {
-      "titel": "Von »Last Christmas« bis »Stille Nacht«: Küren Sie Ihren Lieblings-Weihnachtssong",
-      "link": "https://www.spiegel.de/kultur/musik/von-last-christmas-bis-stille-nacht-kueren-sie-ihren-lieblings-weihnachtssong-a-7b942153-b6e4-4181-a454-901bcd0d87b6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:16:00+00:00"
-    },
-    {
-      "titel": "»Ein Hinweis auf die Bildschirmzeit, den man mit einem Klick wegwischen kann, dürfte kaum ausreichen«",
-      "link": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:14:00+00:00"
-    },
-    {
-      "titel": "Rüstungsausgaben: Verteidigungsministerium rechtfertigt Abbruch des Fregattenprojekts",
-      "link": "https://www.spiegel.de/politik/deutschland/ruestungsausgaben-verteidigungsministerium-rechtfertigt-abbruch-des-fregattenprojekts-a-b978feb6-a4d9-4cb4-b9a9-857a944e16c1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:11:00+00:00"
-    },
-    {
-      "titel": "»Avengers: Doomsday«: Diese Marvel-Filme sollten Sie vor dem Kinobesuch sehen",
-      "link": "https://www.spiegel.de/kultur/kino/avengers-doomsday-diese-marvel-filme-sollten-sie-vor-dem-kinobesuch-sehen-a-4ce8b30c-19bb-46e3-b41a-855010129ee6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:09:00+00:00"
-    },
-    {
       "titel": "Augsburg könnte Vorreiter in Süddeutschland werden: Keine Haft für Schwarzfahren?",
       "link": "https://www.sueddeutsche.de/bayern/augsburg-schwarzfahren-haft-stadtwerke-entkriminalisierung-li.3595741",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T18:03:00+00:00"
     },
     {
-      "titel": "China: US-Repräsentantenhaus beschließt Importverbot von chinesischen Autos",
-      "link": "https://www.spiegel.de/ausland/china-us-repraesentantenhaus-beschliesst-importverbot-von-chinesischen-autos-a-26f92ca2-8e85-4dda-8951-a03dd3aaf97b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T17:58:00+00:00"
-    },
-    {
       "titel": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
       "link": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-17T17:52:20+00:00"
-    },
-    {
-      "titel": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
-      "link": "https://www.tagesschau.de/inland/regional/hessen/hr-marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T17:48:07+00:00"
     },
     {
       "titel": "Bundespolitik: Prominente fordern: AfD-Verbotsverfahren sofort vorbereiten",
@@ -155,18 +167,6 @@
       "link": "https://www.sueddeutsche.de/wirtschaft/audi-werk-usa-zoelle-li.3597961",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T15:09:36+00:00"
-    },
-    {
-      "titel": "FC Bayern: Kompany trotzt den Besserwissern",
-      "link": "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T15:08:19+00:00"
-    },
-    {
-      "titel": "Mögliches Strafmaß von Manchester City: Alles andere als ein Zwangsabstieg wäre absurd",
-      "link": "https://www.sueddeutsche.de/sport/manchester-city-premier-league-finanzbetrug-zwangsabstieg-kommentar-li.3597749",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T15:04:59+00:00"
     }
   ]
 }
