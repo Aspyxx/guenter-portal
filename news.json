@@ -1,11 +1,47 @@
 {
-  "aktualisiert": "2026-12-17T23:06:20+00:00",
+  "aktualisiert": "2026-12-18T02:21:54+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T02:03:27+00:00"
+    },
+    {
+      "titel": "Kosovo: Festnahme von Oppositionsführer Haradinaj löst Ausschreitungen aus",
+      "link": "https://www.spiegel.de/ausland/kosovo-festnahme-von-oppositionsfuehrer-haradinaj-loest-ausschreitungen-aus-a-6b1136c0-85be-4a21-96b9-58e87c1da46f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T01:36:00+00:00"
+    },
+    {
+      "titel": "Kuba beklagt Zunahme von US-Aufklärungsflügen",
+      "link": "https://www.spiegel.de/ausland/kuba-beklagt-zunahme-von-us-aufklaerungsfluegen-a-d722daca-ed46-4878-b4b0-1df0bbd443a8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T01:10:00+00:00"
+    },
+    {
+      "titel": "Jahrespass für US-Nationalparks ab 2027 wieder ohne Donald-Trump-Porträt",
+      "link": "https://www.spiegel.de/ausland/jahrespass-fuer-us-nationalparks-ab-2027-wieder-ohne-donald-trump-portraet-a-851590ce-8826-4793-9558-ac8b48eca921#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T00:16:00+00:00"
+    },
+    {
+      "titel": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T00:07:46+00:00"
+    },
+    {
+      "titel": "AfD: Pistorius kritisiert Weidels Aussagen zu jüdischem Leben scharf",
+      "link": "https://www.spiegel.de/politik/deutschland/afd-pistorius-kritisiert-weidels-aussagen-zu-juedischem-leben-scharf-a-db2cb51c-1790-4d51-802c-1bcec2015b43#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-17T23:56:00+00:00"
+    },
     {
       "titel": "Schwäbische Alb: 21 Menschen erleiden Kohlenmonoxid-Vergiftung bei Weihnachtsfeier",
       "link": "https://www.spiegel.de/panorama/schwaebische-alb-21-menschen-erleiden-kohlenmonoxid-vergiftung-bei-weihnachtsfeier-a-53ac68cb-2f3c-4c4d-b9b1-1c40c8464370#ref=rss",
@@ -61,34 +97,10 @@
       "veroeffentlicht": "2026-12-17T20:00:00+00:00"
     },
     {
-      "titel": "Großbritannien: Andy Burnham plant Abschaffung des Oberhauses",
-      "link": "https://www.spiegel.de/ausland/grossbritannien-andy-burnham-plant-abschaffung-des-oberhauses-a-527cc2ec-e9a4-431e-9287-22e1fb53fff0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T19:46:00+00:00"
-    },
-    {
-      "titel": "Donald Trump feuert Uno-Vizebotschafterin Tammy Bruce",
-      "link": "https://www.spiegel.de/ausland/donald-trump-feuert-uno-vizebotschafterin-tammy-bruce-a-b4f53789-04bd-441c-9fe5-2c2711acf2f2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T19:32:00+00:00"
-    },
-    {
       "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
       "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-17T19:22:08+00:00"
-    },
-    {
-      "titel": "Arnold Schwarzenegger: Österreichs Post veröffentlicht Sonderbriefmarke",
-      "link": "https://www.spiegel.de/panorama/leute/arnold-schwarzenegger-oesterreichs-post-veroeffentlicht-sonderbriefmarke-a-d48f9102-6660-43c6-9cf5-5fba46e1b573#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T19:03:00+00:00"
-    },
-    {
-      "titel": "Alexander Dobrindt: Innenminister schlägt neues Vorgehen bei Prüfung von AfD-Verbotsantrag vor",
-      "link": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T18:52:00+00:00"
     },
     {
       "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
@@ -139,22 +151,10 @@
       "veroeffentlicht": "2026-12-17T16:55:25+00:00"
     },
     {
-      "titel": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "link": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T16:34:16+00:00"
-    },
-    {
       "titel": "Andreas Scheuer: Sein Verhalten beschädigt so viel mehr als nur seinen Namen",
       "link": "https://www.sueddeutsche.de/meinung/andreas-scheuer-pkw-maut-prozess-urteil-kommentar-li.3597260",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T15:52:24+00:00"
-    },
-    {
-      "titel": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T15:42:58+00:00"
     },
     {
       "titel": "Podcast: „Auf den Punkt“: Schwesig + Heil = Aufbruch: Geht die Rechnung der SPD auf?",
