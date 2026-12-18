@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-18T02:21:54+00:00",
+  "aktualisiert": "2026-12-18T08:51:02+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,58 +7,130 @@
   },
   "meldungen": [
     {
-      "titel": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+      "titel": "Weihnachten: Teure Energie und Lebensmittelpreise drücken Konsumlaune der Deutschen",
+      "link": "https://www.spiegel.de/wirtschaft/service/weihnachten-teure-energie-und-lebensmittelpreise-druecken-konsumlaune-der-deutschen-a-ed004198-f6ae-45f6-af8f-0700a1e18671#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T08:48:00+00:00"
+    },
+    {
+      "titel": "Berglen: Unbekannte stehlen 2,5 Tonnen schweren Bagger von Baustelle",
+      "link": "https://www.spiegel.de/panorama/justiz/berglen-unbekannte-stehlen-2-5-tonnen-schweren-bagger-von-baustelle-a-a0876683-65cc-408a-9a82-7450fc060534#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T08:38:00+00:00"
+    },
+    {
+      "titel": "Donald Trump: Wie fit ist der US-Präsident wirklich?",
+      "link": "https://www.spiegel.de/ausland/donald-trump-die-usa-spekulieren-ueber-seinen-geisteszustand-a-7d7dd463-e097-4269-9382-e1202120c0d9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T08:24:00+00:00"
+    },
+    {
+      "titel": "Stuttgart 21: Digitaler Knoten als Testfall für Deutsche Bahn",
+      "link": "https://www.spiegel.de/mobilitaet/bus-bahn/stuttgart-21-digitaler-knoten-als-testfall-fuer-deutsche-bahn-a-22b32c7e-e82a-4b0e-9ff8-0c31a222ecb8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T08:18:00+00:00"
+    },
+    {
+      "titel": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T02:03:27+00:00"
+      "veroeffentlicht": "2026-12-18T08:16:14+00:00"
     },
     {
-      "titel": "Kosovo: Festnahme von Oppositionsführer Haradinaj löst Ausschreitungen aus",
-      "link": "https://www.spiegel.de/ausland/kosovo-festnahme-von-oppositionsfuehrer-haradinaj-loest-ausschreitungen-aus-a-6b1136c0-85be-4a21-96b9-58e87c1da46f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T01:36:00+00:00"
-    },
-    {
-      "titel": "Kuba beklagt Zunahme von US-Aufklärungsflügen",
-      "link": "https://www.spiegel.de/ausland/kuba-beklagt-zunahme-von-us-aufklaerungsfluegen-a-d722daca-ed46-4878-b4b0-1df0bbd443a8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T01:10:00+00:00"
-    },
-    {
-      "titel": "Jahrespass für US-Nationalparks ab 2027 wieder ohne Donald-Trump-Porträt",
-      "link": "https://www.spiegel.de/ausland/jahrespass-fuer-us-nationalparks-ab-2027-wieder-ohne-donald-trump-portraet-a-851590ce-8826-4793-9558-ac8b48eca921#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T00:16:00+00:00"
-    },
-    {
-      "titel": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "titel": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T00:07:46+00:00"
+      "veroeffentlicht": "2026-12-18T08:14:40+00:00"
     },
     {
-      "titel": "AfD: Pistorius kritisiert Weidels Aussagen zu jüdischem Leben scharf",
-      "link": "https://www.spiegel.de/politik/deutschland/afd-pistorius-kritisiert-weidels-aussagen-zu-juedischem-leben-scharf-a-db2cb51c-1790-4d51-802c-1bcec2015b43#ref=rss",
+      "titel": "Darts-WM: Gerwyn Price scheidet überraschend in Runde eins gegen Raymond Smith aus",
+      "link": "https://www.spiegel.de/sport/darts-wm-gerwyn-price-scheidet-ueberraschend-in-runde-eins-gegen-raymond-smith-aus-a-7681fb1f-0cfe-4e63-81ca-c0d7c229c2f2#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T23:56:00+00:00"
+      "veroeffentlicht": "2026-12-18T08:13:00+00:00"
     },
     {
-      "titel": "Schwäbische Alb: 21 Menschen erleiden Kohlenmonoxid-Vergiftung bei Weihnachtsfeier",
-      "link": "https://www.spiegel.de/panorama/schwaebische-alb-21-menschen-erleiden-kohlenmonoxid-vergiftung-bei-weihnachtsfeier-a-53ac68cb-2f3c-4c4d-b9b1-1c40c8464370#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T22:27:00+00:00"
+      "titel": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
+      "link": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T08:00:16+00:00"
     },
     {
-      "titel": "Haftbefehl: Rapper veröffentlicht überraschend zwei neue Alben",
-      "link": "https://www.spiegel.de/kultur/musik/haftbefehl-rapper-veroeffentlicht-ueberraschend-zwei-neue-alben-a-f8145b71-8443-4e04-b3a6-a8516844b71b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T22:01:00+00:00"
+      "titel": "Krieg in der Ukraine: Verkehr auf Krim-Brücke nach Angriffen komplett eingestellt",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-gesperrt-angriffe-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-18T07:58:41+00:00"
     },
     {
-      "titel": "Donald Trump hat sich selbst blamiert – und nun hat er gleich drei Probleme",
-      "link": "https://www.spiegel.de/ausland/donald-trump-hat-sich-selbst-blamiert-und-nun-hat-er-gleich-drei-probleme-a-16b7907f-0369-408f-afba-108e5facf049#ref=rss",
+      "titel": "Ukraine-Krieg: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-bruecke-a-6edd16ce-eee4-435d-b4d8-b83577ee8526#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T21:44:00+00:00"
+      "veroeffentlicht": "2026-12-18T07:57:00+00:00"
+    },
+    {
+      "titel": "Peru: Tote und Verletzte durch Erdrutsch",
+      "link": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T07:53:06+00:00"
+    },
+    {
+      "titel": "Conference League: SC Freiburg nach Schockmoment um gegnerischen Torwart im Achtelfinale",
+      "link": "https://www.spiegel.de/sport/fussball/conference-league-sc-freiburg-nach-schockmoment-um-gegnerischen-torwart-im-achtelfinale-a-08eabbdf-a77d-4071-91ca-7ae65874c5af#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T07:29:00+00:00"
+    },
+    {
+      "titel": "Unternehmer Martin Herrenknecht: Hausverbot für Cem Özdemir wegen Wahlkampfvideo",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/unternehmer-martin-herrenknecht-hausverbot-fuer-cem-oezdemir-wegen-wahlkampfvideo-a-ce1916a4-7e9c-406e-843b-7ba1a08bb399#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T07:26:00+00:00"
+    },
+    {
+      "titel": "Jan Hofer sagt geplante Tour aus gesundheitlichen Gründen ab",
+      "link": "https://www.spiegel.de/panorama/leute/jan-hofer-sagt-geplante-tour-aus-gesundheitlichen-gruenden-ab-a-09efd3c8-37a7-4708-943c-d68d9c352227#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-18T07:12:00+00:00"
+    },
+    {
+      "titel": "Marktbericht: Was bringt der Hexensabbat?",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T06:42:33+00:00"
+    },
+    {
+      "titel": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T06:32:50+00:00"
+    },
+    {
+      "titel": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T06:19:15+00:00"
+    },
+    {
+      "titel": "Börsenskandale: Was können die Anleger daraus lernen?",
+      "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T05:08:12+00:00"
+    },
+    {
+      "titel": "Bundespolitik: Bundesrat stimmt über Prüfung von AfD-Verbotsantrag ab",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-prominente-offener-brief-afd-verbotsverfahren-li.3587609",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-18T04:55:21+00:00"
+    },
+    {
+      "titel": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-18T04:00:39+00:00"
+    },
+    {
+      "titel": "Talkshow „Maybrit Illner“: Schwesig stichelt, Warken rollt mit den Augen",
+      "link": "https://www.sueddeutsche.de/medien/spp-kanzler-koalition-rente-wahlkampf-regierung-stillstand-li.3597300",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-18T02:56:55+00:00"
     },
     {
       "titel": "USA: Reaktionen nach überstimmtem Veto: „Das war heute eine große Lektion für ihn“",
@@ -67,52 +139,16 @@
       "veroeffentlicht": "2026-12-17T21:30:00+00:00"
     },
     {
-      "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-      "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T21:27:17+00:00"
-    },
-    {
-      "titel": "Torsten Sträter über Krebs: »Deine Wünsche werden kleiner, wenn du schlimm Krebs hast«",
-      "link": "https://www.spiegel.de/panorama/leute/torsten-straeter-ueber-krebs-deine-wuensche-werden-kleiner-wenn-du-schlimm-krebs-hast-a-d22b985c-127c-4734-9ea1-4094a2360996#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T21:01:00+00:00"
-    },
-    {
-      "titel": "Nvidia-Affäre: Ich war's nicht",
+      "titel": "Nvidia-Affäre: Ich war’s nicht",
       "link": "https://www.sueddeutsche.de/politik/nvidia-handelsminister-lutnick-verantwortung-li.3597938",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T20:35:35+00:00"
     },
     {
-      "titel": "Epstein-Files: Sogar die eigenen Leute fertigen Donald Trump ab",
+      "titel": "Epstein-Akten: Sogar die eigenen Leute fertigen Donald Trump ab",
       "link": "https://www.sueddeutsche.de/politik/usa-trump-kongress-niederlage-epstein-files-li.3597751",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T20:12:24+00:00"
-    },
-    {
-      "titel": "Igor Levit: »Angst vor der AfD? Ich habe Angst vor Grippe« - SPIEGEL-Spitzengespräch",
-      "link": "https://www.spiegel.de/politik/deutschland/igor-levit-angst-vor-der-afd-ich-habe-angst-vor-grippe-spiegel-spitzengespraech-a-9747c6bf-72e5-479b-96ec-506f7af13810#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-17T20:00:00+00:00"
-    },
-    {
-      "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
-      "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T19:22:08+00:00"
-    },
-    {
-      "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T18:31:39+00:00"
-    },
-    {
-      "titel": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T18:30:17+00:00"
     },
     {
       "titel": "Augsburg könnte Vorreiter in Süddeutschland werden: Keine Haft für Schwarzfahren?",
@@ -121,52 +157,16 @@
       "veroeffentlicht": "2026-12-17T18:03:00+00:00"
     },
     {
-      "titel": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-      "link": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T17:52:20+00:00"
-    },
-    {
-      "titel": "Bundespolitik: Prominente fordern: AfD-Verbotsverfahren sofort vorbereiten",
-      "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-prominente-offener-brief-afd-verbotsverfahren-li.3587609",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T17:40:00+00:00"
-    },
-    {
-      "titel": "Marktbericht: DAX auf Erholungskurs",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T17:11:04+00:00"
-    },
-    {
-      "titel": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-17T16:56:20+00:00"
-    },
-    {
       "titel": "Medien: MDR-Intendant Ludwig: 1000 Arbeitsplätze bedroht bei Austritt Sachsen-Anhalts",
       "link": "https://www.sueddeutsche.de/medien/mdr-sachsen-anhalt-arbeitsplaetze-austritt-rundfunk-li.3598076",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-17T16:55:25+00:00"
     },
     {
-      "titel": "Andreas Scheuer: Sein Verhalten beschädigt so viel mehr als nur seinen Namen",
-      "link": "https://www.sueddeutsche.de/meinung/andreas-scheuer-pkw-maut-prozess-urteil-kommentar-li.3597260",
+      "titel": "Demokratie: Alarmistischer Übereifer nutzt nur der AfD",
+      "link": "https://www.sueddeutsche.de/meinung/afd-sachsen-anhalt-cdu-spd-gruene-linke-ulrich-siegmund-li.3595762",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T15:52:24+00:00"
-    },
-    {
-      "titel": "Podcast: „Auf den Punkt“: Schwesig + Heil = Aufbruch: Geht die Rechnung der SPD auf?",
-      "link": "https://www.sueddeutsche.de/politik/sz-podcast-spd-manuela-schwesig-hubertus-heil-doppelspitze-li.3597719",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T15:39:32+00:00"
-    },
-    {
-      "titel": "USA: Audi erweitert Produktion in South Carolina",
-      "link": "https://www.sueddeutsche.de/wirtschaft/audi-werk-usa-zoelle-li.3597961",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-17T15:09:36+00:00"
+      "veroeffentlicht": "2026-12-17T16:51:39+00:00"
     }
   ]
 }
