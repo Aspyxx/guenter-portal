@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-17T23:58:13+00:00",
+  "aktualisiert": "2026-12-18T03:42:57+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "titel": "Trump News",
       "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
       "rang": 2,
+      "titel": "Wehrübung für Reservisten zukünftig verpflichtend",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 3,
       "titel": "Bundestag beschließt Investitionspflicht für Streamingdienste",
       "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
-    },
-    {
-      "rang": 3,
-      "titel": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-      "link": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
     }
   ]
 }
