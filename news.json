@@ -1,11 +1,59 @@
 {
-  "aktualisiert": "2026-12-19T19:50:52+00:00",
+  "aktualisiert": "2026-12-19T23:04:01+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Proteste in Israel: Tausende folgen Benjamin Netanyahus Aufruf zu Protesten gegen Gadi Eisenkot",
+      "link": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T21:34:00+00:00"
+    },
+    {
+      "titel": "MLB: Baseball-Liga untersagt Regenbogen-Uniformen bei Pride-Spielen",
+      "link": "https://www.spiegel.de/sport/mlb-baseball-liga-untersagt-regenbogen-uniformen-bei-pride-spielen-a-6da6d800-e234-48b1-a547-1854bf3b0701#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T21:21:00+00:00"
+    },
+    {
+      "titel": "Breitscheidplatz Berlin: Politiker und Hinterbliebene gedenken Opfern des Anschlags",
+      "link": "https://www.spiegel.de/panorama/breitscheidplatz-berlin-politiker-und-hinterbliebene-gedenken-opfern-des-anschlags-a-4db88011-9166-4aed-b861-fe493e0afd43#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T21:01:00+00:00"
+    },
+    {
+      "titel": "Newsblog zu Sachsen-Anhalt: AfD ändert Vorgaben zur Verfassungstreue neuer Beamter",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-beamte-verfassung-li.3591920",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T20:35:14+00:00"
+    },
+    {
+      "titel": "Donald Trump liebäugelt mit einem Schlag gegen Kuba – so gefährlich wäre ein Angriff",
+      "link": "https://www.spiegel.de/ausland/donald-trump-liebaeugelt-mit-einem-schlag-gegen-kuba-so-gefaehrlich-waere-ein-angriff-a-a5b93afc-a2a0-4d54-aca3-aa7a992b8511#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T20:29:00+00:00"
+    },
+    {
+      "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T20:11:20+00:00"
+    },
+    {
+      "titel": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T20:06:45+00:00"
+    },
+    {
+      "titel": "Leipzigs 2:0 gegen Dortmund: Und siehe da: ein Meisterschaftskampf wie lange nicht",
+      "link": "https://www.sueddeutsche.de/sport/bundesliga-leipzig-dortmund-li.3598957",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T19:47:29+00:00"
+    },
     {
       "titel": "Fußball-Bundesliga: Borussia Dortmund verpasst Weihnachtsmeisterschaft in Leipzig",
       "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-verpasst-weihnachtsmeisterschaft-in-leipzig-a-75662019-1a55-4ef4-aa59-dd325817205d#ref=rss",
@@ -37,40 +85,16 @@
       "veroeffentlicht": "2026-12-19T18:47:00+00:00"
     },
     {
-      "titel": "Grundschule in Fröndenberg: Lernen mit Kaninchen und Kuschelpädagogik",
-      "link": "https://www.spiegel.de/panorama/bildung/grundschule-in-froendenberg-lernen-mit-kaninchen-und-kuschelpaedagogik-a-4f1238bb-f7ee-479c-8123-23568e767904#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T18:29:00+00:00"
-    },
-    {
       "titel": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T18:11:38+00:00"
     },
     {
-      "titel": "Dune 3: China sagt Filmpremieren von »Dune 3« wohl wegen Kommentar zu Dalai Lama ab",
-      "link": "https://www.spiegel.de/kultur/kino/dune-3-china-sagt-filmpremieren-von-dune-3-wohl-wegen-kommentar-zu-dalai-lama-ab-a-7fe52004-52b0-442b-8956-e7b2857174ec#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T18:03:00+00:00"
-    },
-    {
       "titel": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
       "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T18:02:19+00:00"
-    },
-    {
-      "titel": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
-      "link": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T17:54:00+00:00"
-    },
-    {
-      "titel": "Italien: Eindringling schmiert Hakenkreuze und Anarchie-Symbol auf Kunstwerke",
-      "link": "https://www.spiegel.de/panorama/italien-eindringling-schmiert-hakenkreuze-und-anarchie-symbol-auf-kunstwerke-a-d6bc9c39-61ae-4aaf-ae03-8e16c96585db#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T17:46:00+00:00"
     },
     {
       "titel": "Bayern: Neue Doppelspitze der Freien Wähler",
@@ -121,18 +145,6 @@
       "veroeffentlicht": "2026-12-19T15:33:42+00:00"
     },
     {
-      "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-      "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T14:36:27+00:00"
-    },
-    {
-      "titel": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-      "link": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T14:31:49+00:00"
-    },
-    {
       "titel": "Social Media: Gestatten: Journalistin und Influencerin",
       "link": "https://www.sueddeutsche.de/medien/journalismus-influencerin-cora-marleen-kamerabrille-smart-glasses-social-media-operation-li.3579415",
       "quelle": "Süddeutsche",
@@ -155,18 +167,6 @@
       "link": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-mls-finale-li.3598222",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-19T07:16:39+00:00"
-    },
-    {
-      "titel": "Fußball: Müller und Vancouver gewinnen erstmals MLS-Titel",
-      "link": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-whitecaps-mls-fussball-2026-li.3598805",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-19T05:25:01+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-19T04:21:50+00:00"
     }
   ]
 }
