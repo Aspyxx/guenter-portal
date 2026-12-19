@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-19T05:16:38+00:00",
+  "aktualisiert": "2026-12-19T11:01:17+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,46 +7,88 @@
   },
   "meldungen": [
     {
-      "titel": "Vor zehn Jahren kamen bei dem Terror vom Breitscheidplatz 13 Menschen ums Leben. Warum fällt es uns so schwer, an sie zu erinnern?",
-      "link": "https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss",
+      "titel": "USA: Forschende entdecken bisher unbekannte Spitzmaus in Colorado",
+      "link": "https://www.spiegel.de/wissenschaft/natur/usa-forschende-entdecken-bisher-unbekannte-spitzmaus-in-colorado-a-895c212f-b409-4339-a175-ad7c52964d42#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T05:08:00+00:00"
+      "veroeffentlicht": "2026-12-19T10:59:00+00:00"
     },
     {
-      "titel": "News: Zehn Jahre Terroranschlag Breitscheidplatz, Aiwanger-Nachfolge bei Freien Wählern, Alkoholkonsum, Manuela Schwesig",
-      "link": "https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss",
+      "titel": "Fußball-Bundesliga: FC Bayern München beendet turbulentes Jahr mit 2:0 gegen Bremen",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-turbulentes-jahr-mit-2-0-gegen-bremen-a-35d1dfa6-8b46-4a2b-954c-7a56ccbefecb#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T05:03:00+00:00"
+      "veroeffentlicht": "2026-12-19T10:56:00+00:00"
     },
     {
-      "titel": "Mit Insiderwissen auf Maduro-Sturz gewettet: US-Elitesoldat wegen Betrugs verurteilt",
-      "link": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss",
+      "titel": "Grünenchefin in Sachsen-Anhalt wütet gegen Aussagen von Sven Schulze im SPIEGEL",
+      "link": "https://www.spiegel.de/politik/deutschland/gruenenchefin-in-sachsen-anhalt-wuetet-gegen-aussagen-von-sven-schulze-im-spiegel-a-1d7d1419-876b-4489-95c6-e4c92818921a#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T04:49:00+00:00"
+      "veroeffentlicht": "2026-12-19T10:42:00+00:00"
     },
     {
-      "titel": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
-      "link": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss",
+      "titel": "Alkohol: Weshalb ohne Bier keine Gesellschaft denkbar scheint",
+      "link": "https://www.spiegel.de/kultur/alkohol-weshalb-ohne-bier-keine-gesellschaft-denkbar-scheint-a-1df352f2-21d0-46b6-8f76-e81742bbbfd4#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T04:30:00+00:00"
+      "veroeffentlicht": "2026-12-19T10:41:00+00:00"
     },
     {
-      "titel": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
-      "link": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss",
+      "titel": "Frankreich: Gesetz stellt klar – Ehe begründet kein Recht auf Sex",
+      "link": "https://www.spiegel.de/ausland/frankreich-gesetz-stellt-klar-ehe-begruendet-kein-recht-auf-sex-a-f395f887-ef3b-47be-8d13-b205c66a6f81#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T04:30:00+00:00"
+      "veroeffentlicht": "2026-12-19T09:05:00+00:00"
+    },
+    {
+      "titel": "CDU: Daniel Günther kritisiert Bundesregierung für Vertrauensverlust",
+      "link": "https://www.spiegel.de/politik/deutschland/cdu-daniel-guenther-kritisiert-bundesregierung-fuer-vertrauensverlust-a-99880452-0ec5-46a3-a828-164fa98ec5f9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T08:49:00+00:00"
+    },
+    {
+      "titel": "Gesundheit: Wie Ernährung und Schlaf zusammenspielen – Podcast mit Ingo Fietze",
+      "link": "https://www.spiegel.de/gesundheit/gesundheit-wie-ernaehrung-und-schlaf-zusammenspielen-podcast-mit-ingo-fietze-a-e333f91c-bd6f-4d87-816f-617220381dfc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T08:42:00+00:00"
+    },
+    {
+      "titel": "Griechenland: Das große Comeback nach dem Finanzcrash",
+      "link": "https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T08:34:00+00:00"
+    },
+    {
+      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T08:27:03+00:00"
+    },
+    {
+      "titel": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T08:21:55+00:00"
+    },
+    {
+      "titel": "Stuttgart: Auto fährt durch Stadtbahntunnel und bleibt stecken",
+      "link": "https://www.spiegel.de/panorama/stuttgart-charlottenplatz-auto-faehrt-durch-stadtbahntunnel-bleibt-stecken-a-5d554447-eaa1-4f36-9236-8652074100aa#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T08:17:00+00:00"
+    },
+    {
+      "titel": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T06:14:04+00:00"
+    },
+    {
+      "titel": "Fußball: Müller und Vancouver gewinnen erstmals MLS-Titel",
+      "link": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-whitecaps-mls-fussball-2026-li.3598805",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T05:25:01+00:00"
     },
     {
       "titel": "Krieg in der Ukraine: Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-angriffe-rumaenien-li.3597521",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-19T04:21:50+00:00"
-    },
-    {
-      "titel": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
-      "link": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T04:16:00+00:00"
     },
     {
       "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
@@ -61,24 +103,6 @@
       "veroeffentlicht": "2026-12-19T03:44:36+00:00"
     },
     {
-      "titel": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T03:31:37+00:00"
-    },
-    {
-      "titel": "Donald Trump hofft auf Treffen mit Nordkoreas Diktator und droht Südkorea",
-      "link": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T02:46:00+00:00"
-    },
-    {
-      "titel": "Zwei Tote bei ICE-Unfall in Brandenburg",
-      "link": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T01:55:00+00:00"
-    },
-    {
       "titel": "Jan Böhmermann: Es ist nicht leicht, ein Komiker zu sein in Deutschland",
       "link": "https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584",
       "quelle": "Süddeutsche",
@@ -89,12 +113,6 @@
       "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T01:06:33+00:00"
-    },
-    {
-      "titel": "Drei Handelsschiffe vor Rumäniens Küste angegriffen – Vorwürfe gegen Russland",
-      "link": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T23:31:00+00:00"
     },
     {
       "titel": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
@@ -145,28 +163,10 @@
       "veroeffentlicht": "2026-12-18T18:34:45+00:00"
     },
     {
-      "titel": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T17:54:31+00:00"
-    },
-    {
-      "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "link": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T17:22:37+00:00"
-    },
-    {
       "titel": "Sozialdemokraten: Die SPD sendet Friedensbotschaften in alle Richtungen",
       "link": "https://www.sueddeutsche.de/politik/spd-schwesig-heil-li.3598243",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-18T16:46:40+00:00"
-    },
-    {
-      "titel": "Sanktionen gegen Russland: EU-Verordnung 2026/2846: War’s das mit Olympia in München?",
-      "link": "https://www.sueddeutsche.de/sport/sportpolitik-russland-gesetze-turniere-kritik-li.3598490",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T15:46:00+00:00"
     }
   ]
 }
