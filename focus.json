@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-19T03:28:26+00:00",
+  "aktualisiert": "2026-12-19T09:30:29+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Mls Finale",
-      "link": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
-      "quelle": "Tagesschau",
-      "icon": "⚽"
-    },
-    {
-      "rang": 2,
-      "titel": "Zwei Tote bei ICE-Unfall in Brandenburg",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+      "titel": "ICE rammt Auto an Bahnübergang - zwei Tote",
+      "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
+      "rang": 2,
+      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
       "rang": 3,
-      "titel": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
