@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-18T23:55:11+00:00",
+  "aktualisiert": "2026-12-19T05:16:38+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,7 +7,91 @@
   },
   "meldungen": [
     {
-      "titel": "Drei Handelsschiffe vor Rumäniens Küste von Drohnen getroffen",
+      "titel": "Vor zehn Jahren kamen bei dem Terror vom Breitscheidplatz 13 Menschen ums Leben. Warum fällt es uns so schwer, an sie zu erinnern?",
+      "link": "https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T05:08:00+00:00"
+    },
+    {
+      "titel": "News: Zehn Jahre Terroranschlag Breitscheidplatz, Aiwanger-Nachfolge bei Freien Wählern, Alkoholkonsum, Manuela Schwesig",
+      "link": "https://www.spiegel.de/politik/deutschland/news-zehn-jahre-terroranschlag-breitscheidplatz-aiwanger-nachfolge-bei-freien-waehlern-alkoholkonsum-manuela-schwesig-a-a72abc50-69b0-4132-b7aa-8544a22966a7#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T05:03:00+00:00"
+    },
+    {
+      "titel": "Mit Insiderwissen auf Maduro-Sturz gewettet: US-Elitesoldat wegen Betrugs verurteilt",
+      "link": "https://www.spiegel.de/ausland/mit-insiderwissen-auf-maduro-sturz-gewettet-us-elitesoldat-wegen-betrugs-verurteilt-a-d73a2c20-6300-4428-a0e2-31fa3694006d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T04:49:00+00:00"
+    },
+    {
+      "titel": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
+      "link": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T04:30:00+00:00"
+    },
+    {
+      "titel": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
+      "link": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T04:30:00+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-krim-bruecke-verkehr-angriffe-rumaenien-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T04:21:50+00:00"
+    },
+    {
+      "titel": "Hausärzte kritisieren Regeln zur Teilkrankschreibung als »realitätsfern«",
+      "link": "https://www.spiegel.de/wirtschaft/hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern-a-38a6cea2-afb2-427d-8d9c-d6f4346709a3#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T04:16:00+00:00"
+    },
+    {
+      "titel": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T04:00:25+00:00"
+    },
+    {
+      "titel": "USA: Trump droht Südkorea mit Truppenabzug",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-epstein-suedkorea-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T03:44:36+00:00"
+    },
+    {
+      "titel": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T03:31:37+00:00"
+    },
+    {
+      "titel": "Donald Trump hofft auf Treffen mit Nordkoreas Diktator und droht Südkorea",
+      "link": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T02:46:00+00:00"
+    },
+    {
+      "titel": "Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T01:55:00+00:00"
+    },
+    {
+      "titel": "Jan Böhmermann: Es ist nicht leicht, ein Komiker zu sein in Deutschland",
+      "link": "https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T01:22:18+00:00"
+    },
+    {
+      "titel": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T01:06:33+00:00"
+    },
+    {
+      "titel": "Drei Handelsschiffe vor Rumäniens Küste angegriffen – Vorwürfe gegen Russland",
       "link": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-18T23:31:00+00:00"
@@ -17,18 +101,6 @@
       "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-18T23:02:23+00:00"
-    },
-    {
-      "titel": "Handball-EM der Frauen 2026: Deutschland trifft im Finale auf Frankreich",
-      "link": "https://www.spiegel.de/sport/handball/handball-em-der-frauen-2026-deutschland-trifft-im-finale-auf-frankreich-a-aff1c007-a8dc-4b41-a40b-3182fd6a5d5a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T22:22:00+00:00"
-    },
-    {
-      "titel": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
-      "link": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T22:17:00+00:00"
     },
     {
       "titel": "FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz",
@@ -47,42 +119,6 @@
       "link": "https://www.sueddeutsche.de/panorama/mangione-gericht-urteil-new-york-li.3598715",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-18T21:41:56+00:00"
-    },
-    {
-      "titel": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
-      "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T21:36:00+00:00"
-    },
-    {
-      "titel": "Fußball-Bundesliga: FC Bayern München beendet das Jahr mit Heimsieg gegen Werder Bremen",
-      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-fc-bayern-muenchen-beendet-das-jahr-mit-heimsieg-gegen-werder-bremen-a-6c802711-2897-4c4f-8543-229f4afb25dc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T21:23:00+00:00"
-    },
-    {
-      "titel": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T21:15:00+00:00"
-    },
-    {
-      "titel": "Spanien: Genervter Anwohner schreibt wegen schlechter Straßen an Giorgia Meloni",
-      "link": "https://www.spiegel.de/ausland/spanien-genervter-anwohner-schreibt-wegen-schlechter-strassen-an-giorgia-meloni-a-3c56daa7-5c2c-4c15-9ca7-44c44549f8d8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T21:07:00+00:00"
-    },
-    {
-      "titel": "Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«",
-      "link": "https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T20:30:00+00:00"
-    },
-    {
-      "titel": "Kirche: Warum Ricarda Lang wieder Mitglied geworden ist",
-      "link": "https://www.spiegel.de/panorama/leute/kirche-warum-ricarda-lang-wieder-mitglied-geworden-ist-a-27159f76-6533-40fb-9bdf-6caf829dee15#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-18T20:29:00+00:00"
     },
     {
       "titel": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
@@ -121,52 +157,16 @@
       "veroeffentlicht": "2026-12-18T17:22:37+00:00"
     },
     {
-      "titel": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
-      "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T17:14:48+00:00"
-    },
-    {
-      "titel": "Marktbericht: Anleger greifen bei Aktien wieder zu",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T17:10:23+00:00"
-    },
-    {
-      "titel": "USA: Trump wirbt für Vance und Rubio als Nachfolger",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T16:56:00+00:00"
-    },
-    {
       "titel": "Sozialdemokraten: Die SPD sendet Friedensbotschaften in alle Richtungen",
       "link": "https://www.sueddeutsche.de/politik/spd-schwesig-heil-li.3598243",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-18T16:46:40+00:00"
     },
     {
-      "titel": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
-      "link": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-18T16:36:19+00:00"
-    },
-    {
       "titel": "Sanktionen gegen Russland: EU-Verordnung 2026/2846: War’s das mit Olympia in München?",
       "link": "https://www.sueddeutsche.de/sport/sportpolitik-russland-gesetze-turniere-kritik-li.3598490",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-18T15:46:00+00:00"
-    },
-    {
-      "titel": "FC Bayern: Nächster Ausfall: Pavlovic fehlt gegen Bremen",
-      "link": "https://www.sueddeutsche.de/sport/fc-bayern-bremen-verletzte-pavlovic-olise-li.3598660",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T15:32:22+00:00"
-    },
-    {
-      "titel": "Arbeitswelt: Endlich kommt die Teilkrankschreibung",
-      "link": "https://www.sueddeutsche.de/wirtschaft/teilkrankschreibung-arbeitnehmer-arbeitswelt-krankmeldung-kommentar-li.3598344",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T15:03:50+00:00"
     }
   ]
 }
