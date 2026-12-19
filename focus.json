@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-19T15:13:38+00:00",
+  "aktualisiert": "2026-12-19T19:11:22+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Präsident Von Frankreich",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "ICE rammt Auto an Bahnübergang - zwei Tote",
       "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
-      "rang": 2,
-      "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
-      "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
       "rang": 3,
-      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "titel": "Polizei nimmt Islamisten fest",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
