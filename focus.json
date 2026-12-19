@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-18T23:57:45+00:00",
+  "aktualisiert": "2026-12-19T03:28:26+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🏛️"
-    },
-    {
-      "rang": 2,
-      "titel": "Deutsche Handballerinnen erreichen EM-Finale",
+      "titel": "Mls Finale",
       "link": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
       "quelle": "Tagesschau",
       "icon": "⚽"
     },
     {
+      "rang": 2,
+      "titel": "Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🏛️"
+    },
+    {
       "rang": 3,
-      "titel": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
+      "titel": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
