@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-19T15:55:01+00:00",
+  "aktualisiert": "2026-12-19T19:50:52+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,40 +7,118 @@
   },
   "meldungen": [
     {
+      "titel": "Fußball-Bundesliga: Borussia Dortmund verpasst Weihnachtsmeisterschaft in Leipzig",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-borussia-dortmund-verpasst-weihnachtsmeisterschaft-in-leipzig-a-75662019-1a55-4ef4-aa59-dd325817205d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T19:45:00+00:00"
+    },
+    {
+      "titel": "Frankreich: 70.000 Polizisten im Einsatz gegen 73.000 Demonstranten",
+      "link": "https://www.spiegel.de/ausland/frankreich-70-000-polizisten-im-einsatz-gegen-73-000-demonstranten-a-7fadba38-6a0f-4f7b-bdf0-2717bf899da6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T19:39:00+00:00"
+    },
+    {
+      "titel": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik",
+      "link": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T19:29:00+00:00"
+    },
+    {
+      "titel": "Blutiger Familienstreit: Banale Hantel-Fehde mit tödlichem Ausgang - SPIEGEL TV",
+      "link": "https://www.spiegel.de/panorama/justiz/blutiger-familienstreit-banale-hantel-fehde-mit-toedlichem-ausgang-spiegel-tv-a-2f3c3d56-dbe4-4dd6-ba57-3ef9ecccd0ad#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T18:52:00+00:00"
+    },
+    {
+      "titel": "Nationalsozialismus: Braucht es wirklich noch mehr Nazi-Archive? Ja, unbedingt! - Essay",
+      "link": "https://www.spiegel.de/geschichte/nationalsozialismus-braucht-es-wirklich-noch-mehr-nazi-archive-ja-unbedingt-essay-a-dec14a45-b1c6-45e0-8f01-67000e16cd2e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T18:47:00+00:00"
+    },
+    {
+      "titel": "Grundschule in Fröndenberg: Lernen mit Kaninchen und Kuschelpädagogik",
+      "link": "https://www.spiegel.de/panorama/bildung/grundschule-in-froendenberg-lernen-mit-kaninchen-und-kuschelpaedagogik-a-4f1238bb-f7ee-479c-8123-23568e767904#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T18:29:00+00:00"
+    },
+    {
+      "titel": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T18:11:38+00:00"
+    },
+    {
+      "titel": "Dune 3: China sagt Filmpremieren von »Dune 3« wohl wegen Kommentar zu Dalai Lama ab",
+      "link": "https://www.spiegel.de/kultur/kino/dune-3-china-sagt-filmpremieren-von-dune-3-wohl-wegen-kommentar-zu-dalai-lama-ab-a-7fe52004-52b0-442b-8956-e7b2857174ec#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T18:03:00+00:00"
+    },
+    {
+      "titel": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T18:02:19+00:00"
+    },
+    {
+      "titel": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
+      "link": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T17:54:00+00:00"
+    },
+    {
+      "titel": "Italien: Eindringling schmiert Hakenkreuze und Anarchie-Symbol auf Kunstwerke",
+      "link": "https://www.spiegel.de/panorama/italien-eindringling-schmiert-hakenkreuze-und-anarchie-symbol-auf-kunstwerke-a-d6bc9c39-61ae-4aaf-ae03-8e16c96585db#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-19T17:46:00+00:00"
+    },
+    {
+      "titel": "Bayern: Neue Doppelspitze der Freien Wähler",
+      "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T17:23:07+00:00"
+    },
+    {
+      "titel": "14. Spieltag der Bundesliga: Leverkusen ist Wintermeister, Augsburg feiert Gouweleeuw",
+      "link": "https://www.sueddeutsche.de/sport/bundesliga-ueberblick-14-spieltag-li.3598218",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T16:52:00+00:00"
+    },
+    {
+      "titel": "Landespolitik: Den Freien Wählern droht ein Niederbayern-Problem",
+      "link": "https://www.sueddeutsche.de/bayern/freie-waehler-aiwanger-niederbayern-fabian-mehring-sonja-rahm-kommentar-li.3597656",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T16:47:57+00:00"
+    },
+    {
+      "titel": "Bayerische Landespolitik: Nachfolge von Hubert Aiwanger: Freie Wähler küren Doppelspitze",
+      "link": "https://www.sueddeutsche.de/bayern/freie-waehler-bayern-parteivorsitz-wahl-fabian-mehring-sonja-rahm-li.3598338",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T16:45:14+00:00"
+    },
+    {
+      "titel": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T16:08:54+00:00"
+    },
+    {
+      "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+      "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-19T15:58:52+00:00"
+    },
+    {
       "titel": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
       "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T15:53:12+00:00"
     },
     {
-      "titel": "Künstliche Intelligenz in China: Wo steht Peking in Sachen KI?",
-      "link": "https://www.spiegel.de/ausland/kuenstliche-intelligenz-in-china-wo-steht-peking-in-sachen-ki-a-c07178af-a5ad-4814-b1a0-774c7c45e1ef#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T15:51:00+00:00"
-    },
-    {
-      "titel": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T15:48:51+00:00"
-    },
-    {
-      "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+      "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
       "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T15:33:42+00:00"
-    },
-    {
-      "titel": "Sparkassen-Einbruch von Gelsenkirchen: Gutachten rügt Sicherheitsmängel",
-      "link": "https://www.spiegel.de/panorama/sparkassen-einbruch-von-gelsenkirchen-gutachten-ruegt-sicherheitsmaengel-a-36d32221-a5f8-4ffb-8a4a-07296f2b7c73#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T15:27:00+00:00"
-    },
-    {
-      "titel": "Die Linke: Gregor Gysi sieht Gefahr einer gezielten Unterwanderung der Linken",
-      "link": "https://www.spiegel.de/politik/deutschland/die-linke-gregor-gysi-sieht-gefahr-einer-gezielten-unterwanderung-der-linken-a-e0048a92-cbbb-4e58-a399-c73e99d631cc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T15:10:00+00:00"
     },
     {
       "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
@@ -55,42 +133,6 @@
       "veroeffentlicht": "2026-12-19T14:31:49+00:00"
     },
     {
-      "titel": "»Ungeduld des Herzens« am Wiener Burgtheater: Taugt eine Liebeskatastrophe als Vorbotin der Weltkriegskatastrophe?",
-      "link": "https://www.spiegel.de/kultur/ungeduld-des-herzens-am-wiener-burgtheater-taugt-eine-liebeskatastrophe-als-vorbotin-der-weltkriegskatastrophe-a-0a1e89b1-c4d7-4496-84ac-97ddec3d0439#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T14:27:00+00:00"
-    },
-    {
-      "titel": "Ökostrom in Norddeutschland: Küstenstädte fordern Steuereinnahmen aus Offshore-Windparks",
-      "link": "https://www.spiegel.de/politik/deutschland/oekostrom-in-norddeutschland-kuestenstaedte-fordern-steuereinnahmen-aus-offshore-windparks-a-fa3b05df-e1c2-4475-826f-a34f0bc50423#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T14:19:00+00:00"
-    },
-    {
-      "titel": "»Back to the Beginning« von Black Sabbath: Fröhliche Höllenfahrt",
-      "link": "https://www.spiegel.de/kultur/back-to-the-beginning-von-black-sabbath-froehliche-hoellenfahrt-a-c0613a8f-a1a9-47f9-923e-7a58456a76a2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T13:58:00+00:00"
-    },
-    {
-      "titel": "Serena Williams: Bereut Beichte über Schwangerschaft gegenüber Schwester Venus",
-      "link": "https://www.spiegel.de/sport/tennis/serena-williams-bereut-beichte-ueber-schwangerschaft-gegenueber-schwester-venus-a-4c139a67-e65f-468a-9c87-4ff446514487#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T13:39:00+00:00"
-    },
-    {
-      "titel": "Cyberattacken auf Aldi – Filialen in Australien betroffen",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T13:37:00+00:00"
-    },
-    {
-      "titel": "Niedersachsen: Eltern fordern Entschädigungen für falsche Zeugnisse",
-      "link": "https://www.spiegel.de/panorama/bildung/niedersachsen-eltern-fordern-entschaedigungen-fuer-falsche-zeugnisse-a-4595eede-e701-4b95-9aa6-432cb758e84f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T13:33:00+00:00"
-    },
-    {
       "titel": "Social Media: Gestatten: Journalistin und Influencerin",
       "link": "https://www.sueddeutsche.de/medien/journalismus-influencerin-cora-marleen-kamerabrille-smart-glasses-social-media-operation-li.3579415",
       "quelle": "Süddeutsche",
@@ -103,34 +145,16 @@
       "veroeffentlicht": "2026-12-19T12:31:49+00:00"
     },
     {
-      "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T12:25:03+00:00"
-    },
-    {
-      "titel": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "link": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T12:24:12+00:00"
-    },
-    {
-      "titel": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-      "link": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T12:09:38+00:00"
-    },
-    {
       "titel": "FC Bayern gegen Bremen: Dayot Upamecano und das Gleichnis vom Oktoberfest",
       "link": "https://www.sueddeutsche.de/sport/fc-bayern-bremen-bundesliga-li.3598829",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-19T11:56:08+00:00"
     },
     {
-      "titel": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T11:12:25+00:00"
+      "titel": "MLS-Meister mit Vancouver: Radio Müller sendet und triumphiert",
+      "link": "https://www.sueddeutsche.de/sport/thomas-mueller-vancouver-mls-finale-li.3598222",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-19T07:16:39+00:00"
     },
     {
       "titel": "Fußball: Müller und Vancouver gewinnen erstmals MLS-Titel",
@@ -143,30 +167,6 @@
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-rumaenien-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-19T04:21:50+00:00"
-    },
-    {
-      "titel": "USA: Trump droht Südkorea mit Truppenabzug",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-vance-rubio-nachfolge-kandidatur-praesidentschaft-epstein-suedkorea-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-19T03:44:36+00:00"
-    },
-    {
-      "titel": "Jan Böhmermann: Es ist nicht leicht, ein Komiker zu sein in Deutschland",
-      "link": "https://www.sueddeutsche.de/medien/zdf-magazin-royale-letzte-sendung-boehmermann-kritik-li.3596584",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-19T01:22:18+00:00"
-    },
-    {
-      "titel": "FC Bayern in der Einzelkritik: Luis Díaz spielt wieder wie Luis Díaz",
-      "link": "https://www.sueddeutsche.de/sport/bayern-werder-einzelkritik-diaz-upamecano-li.3598726",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T22:06:37+00:00"
-    },
-    {
-      "titel": "2:0 gegen Bremen: Selten war ein schnöder Sieg wertvoller für den FC Bayern",
-      "link": "https://www.sueddeutsche.de/sport/bayern-bremen-bundesliga-aktuell-li.3598724",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-18T21:45:59+00:00"
     }
   ]
 }
