@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-19T22:23:13+00:00",
+  "aktualisiert": "2026-12-20T01:11:39+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Serbien Explosion Sprengstofffabrik",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
       "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
-      "rang": 2,
+      "rang": 3,
       "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
       "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
-    },
-    {
-      "rang": 3,
-      "titel": "\"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🏛️"
     }
   ]
 }
