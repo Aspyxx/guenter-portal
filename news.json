@@ -1,11 +1,29 @@
 {
-  "aktualisiert": "2026-12-19T23:04:01+00:00",
+  "aktualisiert": "2026-12-20T01:56:52+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-20T01:16:31+00:00"
+    },
+    {
+      "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-20T01:08:18+00:00"
+    },
+    {
+      "titel": "Melania Trump über Jeffrey Epstein: First Lady weist Spekulationen zurück",
+      "link": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-20T00:15:00+00:00"
+    },
     {
       "titel": "Proteste in Israel: Tausende folgen Benjamin Netanyahus Aufruf zu Protesten gegen Gadi Eisenkot",
       "link": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss",
@@ -79,12 +97,6 @@
       "veroeffentlicht": "2026-12-19T18:52:00+00:00"
     },
     {
-      "titel": "Nationalsozialismus: Braucht es wirklich noch mehr Nazi-Archive? Ja, unbedingt! - Essay",
-      "link": "https://www.spiegel.de/geschichte/nationalsozialismus-braucht-es-wirklich-noch-mehr-nazi-archive-ja-unbedingt-essay-a-dec14a45-b1c6-45e0-8f01-67000e16cd2e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-19T18:47:00+00:00"
-    },
-    {
       "titel": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
       "quelle": "Tagesschau",
@@ -131,18 +143,6 @@
       "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-19T15:58:52+00:00"
-    },
-    {
-      "titel": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T15:53:12+00:00"
-    },
-    {
-      "titel": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-19T15:33:42+00:00"
     },
     {
       "titel": "Social Media: Gestatten: Journalistin und Influencerin",
