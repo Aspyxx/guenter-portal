@@ -1,11 +1,53 @@
 {
-  "aktualisiert": "2026-12-20T22:26:26+00:00",
+  "aktualisiert": "2026-12-21T01:34:45+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T01:15:00+00:00"
+    },
+    {
+      "titel": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
+      "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T01:05:00+00:00"
+    },
+    {
+      "titel": "Brisante Wende im griechischen Abhörskandal",
+      "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T00:58:49+00:00"
+    },
+    {
+      "titel": "Sigourney Weaver: Hollywood-Star spricht über Nervenzusammenbruch als Studentin",
+      "link": "https://www.spiegel.de/panorama/leute/sigourney-weaver-hollywood-star-spricht-ueber-nervenzusammenbruch-als-studentin-a-c31f8be5-2854-484d-bafb-9ceb6a08730b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T00:45:00+00:00"
+    },
+    {
+      "titel": "Donald Trump: US-Präsident rechnet auf Truth Social mit Parteikollegen ab",
+      "link": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T00:17:00+00:00"
+    },
+    {
+      "titel": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
+      "link": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-20T23:51:00+00:00"
+    },
+    {
+      "titel": "Lateinamerika: Wie Kuba auf Trumps Drohungen reagiert",
+      "link": "https://www.sueddeutsche.de/politik/kuba-trump-invasion-li.3599265",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-20T22:20:28+00:00"
+    },
     {
       "titel": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
       "link": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss",
@@ -37,34 +79,10 @@
       "veroeffentlicht": "2026-12-20T21:21:00+00:00"
     },
     {
-      "titel": "England: Hinrichtungen wegen Hexerei-Vorwurf wohl länger als gedacht",
-      "link": "https://www.spiegel.de/wissenschaft/england-hinrichtungen-wegen-hexerei-vorwurf-wohl-laenger-als-gedacht-a-d062cbee-efe9-431e-a8c0-944619a48ffb#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T20:59:00+00:00"
-    },
-    {
-      "titel": "Fußball-Bundesliga: Schalke 04 schießt bei spätem Sieg gegen Gladbach erste Heim-Tore",
-      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-schalke-04-schiesst-bei-spaetem-sieg-gegen-gladbach-erste-heim-tore-a-6d3a5706-89bb-4127-af14-f3b0a5cef3f2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T20:51:00+00:00"
-    },
-    {
       "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
       "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-20T20:43:17+00:00"
-    },
-    {
-      "titel": "Google-Mutter Alphabet zahlt kaum Steuern in Europa",
-      "link": "https://www.spiegel.de/netzwelt/google-mutter-alphabet-zahlt-kaum-steuern-in-europa-a-9f3919f6-9a7e-44d0-a42b-a8c0aafa9d4c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T20:34:00+00:00"
-    },
-    {
-      "titel": "Weihnachten in Heim oder Pflegefamilie: »Familie ist für mich ein irrationales Konzept«",
-      "link": "https://www.spiegel.de/familie/weihnachten-in-heim-oder-pflegefamilie-familie-ist-fuer-mich-ein-irrationales-konzept-a-334c7fa5-5ffa-42ab-be8a-a7662baef24a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T20:29:00+00:00"
     },
     {
       "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
@@ -133,12 +151,6 @@
       "veroeffentlicht": "2026-12-20T13:13:11+00:00"
     },
     {
-      "titel": "Umgang mit der AfD: Leise rieselt die Union",
-      "link": "https://www.sueddeutsche.de/meinung/union-afd-antrag-bundesrat-merz-soeder-kommentar-li.3599064",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T12:57:13+00:00"
-    },
-    {
       "titel": "USA: Schule der Weihnachtsmänner",
       "link": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
       "quelle": "Tagesschau",
@@ -155,18 +167,6 @@
       "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-20T11:36:08+00:00"
-    },
-    {
-      "titel": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-      "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T11:20:24+00:00"
-    },
-    {
-      "titel": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T10:42:44+00:00"
     }
   ]
 }
