@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-21T01:34:45+00:00",
+  "aktualisiert": "2026-12-21T07:55:40+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,100 +7,154 @@
   },
   "meldungen": [
     {
-      "titel": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
+      "titel": "»Avengers: Doomsday« und »Dune Teil 3«: Kinorekord in den USA und Kanada",
+      "link": "https://www.spiegel.de/kultur/kino/avengers-doomsday-und-dune-teil-3-kinorekord-in-den-usa-und-kanada-a-5a1e0b13-eeda-4920-8202-5cc93393f93e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T07:48:00+00:00"
+    },
+    {
+      "titel": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
+      "link": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-21T01:15:00+00:00"
+      "veroeffentlicht": "2026-12-21T07:39:55+00:00"
     },
     {
-      "titel": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
-      "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
+      "titel": "Pflege: Wo der Platz im Pflegeheim besonders viel kostet",
+      "link": "https://www.spiegel.de/wirtschaft/soziales/pflege-wo-der-platz-im-pflegeheim-besonders-viel-kostet-a-c7cf0911-1022-4418-b21f-cfcdc0318a31#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T01:05:00+00:00"
+      "veroeffentlicht": "2026-12-21T07:37:00+00:00"
     },
     {
-      "titel": "Brisante Wende im griechischen Abhörskandal",
-      "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
+      "titel": "Sportler des Jahres: Alexander Zverev und „das schönste Gefühl der Welt“",
+      "link": "https://www.sueddeutsche.de/sport/sportler-des-jahres-aicher-zverev-li.3599347",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T07:36:31+00:00"
+    },
+    {
+      "titel": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
+      "link": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-21T00:58:49+00:00"
+      "veroeffentlicht": "2026-12-21T07:33:35+00:00"
     },
     {
-      "titel": "Sigourney Weaver: Hollywood-Star spricht über Nervenzusammenbruch als Studentin",
-      "link": "https://www.spiegel.de/panorama/leute/sigourney-weaver-hollywood-star-spricht-ueber-nervenzusammenbruch-als-studentin-a-c31f8be5-2854-484d-bafb-9ceb6a08730b#ref=rss",
+      "titel": "Weihnachtszeit: Carsten Linnemann bittet um Anrufe für einsame Menschen",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/weihnachtszeit-carsten-linnemann-bittet-um-anrufe-fuer-einsame-menschen-a-43ff7471-749c-4178-bd29-6dc30080154b#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T00:45:00+00:00"
+      "veroeffentlicht": "2026-12-21T07:18:00+00:00"
     },
     {
-      "titel": "Donald Trump: US-Präsident rechnet auf Truth Social mit Parteikollegen ab",
-      "link": "https://www.spiegel.de/ausland/donald-trump-us-praesident-rechnet-auf-truth-social-mit-parteikollegen-ab-a-fa258e45-5a75-4ad0-86e6-e1087a72c3a8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T00:17:00+00:00"
+      "titel": "USA: Trump rechnet mit Parteikollegen ab",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-donald-trump-republikaner-truth-social-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T06:50:00+00:00"
     },
     {
-      "titel": "Iran: Behörden und Schulen bleiben wegen Energie-Krise einen Tag geschlossen",
-      "link": "https://www.spiegel.de/ausland/iran-behoerden-und-schulen-bleiben-wegen-energie-krise-einen-tag-geschlossen-a-ae5a5e07-0937-406f-9cd4-f786e25b506a#ref=rss",
+      "titel": "Windenergie-Funktionärin attestiert Deutschland die »dümmsten Netze«",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/windenergie-funktionaerin-attestiert-deutschland-die-duemmsten-netze-a-6a1c6530-f0d6-4325-807d-671d272ba97b#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T23:51:00+00:00"
+      "veroeffentlicht": "2026-12-21T06:50:00+00:00"
+    },
+    {
+      "titel": "AfD-Verbotsverfahren: SPD-Fraktionsvize legt neuen Vorschlag vor",
+      "link": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T06:43:00+00:00"
+    },
+    {
+      "titel": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
+      "link": "https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T06:31:41+00:00"
+    },
+    {
+      "titel": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
+      "link": "https://www.tagesschau.de/inland/getoeteter-tunesier-schwarzwald-prozess-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T06:26:13+00:00"
+    },
+    {
+      "titel": "Burkhard Garweg, Ernst-Volker Staub: Hinweise zu mutmaßlichen Ex-RAF-Terroristen",
+      "link": "https://www.spiegel.de/panorama/justiz/burkhard-garweg-ernst-volker-staub-hinweise-zu-mutmasslichen-ex-raf-terroristen-a-04b8cc94-87c7-44ce-9bfb-6baa382d6a2c#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T06:26:00+00:00"
+    },
+    {
+      "titel": "Marktbericht: Letzte Chance für DAX-Endspurt",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T06:18:06+00:00"
+    },
+    {
+      "titel": "Frankie Valli: Sänger der »Four Seasons« ist tot",
+      "link": "https://www.spiegel.de/kultur/musik/frankie-valli-saenger-der-four-seasons-ist-tot-a-e8d8b129-48b5-4a82-b1fc-ee77431e6be7#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T06:14:00+00:00"
+    },
+    {
+      "titel": "US-Wahl 2028: Kann der Linke Ro Khanna wirklich Präsident werden?",
+      "link": "https://www.spiegel.de/ausland/us-wahl-2028-kann-der-linke-ro-khanna-wirklich-praesident-werden-a-ea6dd6f9-cb20-4074-876a-d2c8624706cd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T05:34:00+00:00"
+    },
+    {
+      "titel": "Opel Combo im Test: Mehr Kasten wagen",
+      "link": "https://www.spiegel.de/mobilitaet/auto/opel-combo-im-test-mehr-kasten-wagen-a-976b97f4-287a-4446-a9f3-c63f5ee66f68#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T05:13:00+00:00"
+    },
+    {
+      "titel": "Steigende Kurse sind nicht selbstverständlich",
+      "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T04:40:55+00:00"
+    },
+    {
+      "titel": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+      "link": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T04:09:14+00:00"
+    },
+    {
+      "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+      "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T04:00:14+00:00"
+    },
+    {
+      "titel": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T03:21:00+00:00"
+    },
+    {
+      "titel": "Bundespolitik: AfD-Verbotsverfahren: SPD mit neuem Vorschlag zum Prozedere",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-bundesrat-dobrindt-eichwede-li.3587609",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T01:50:36+00:00"
     },
     {
       "titel": "Lateinamerika: Wie Kuba auf Trumps Drohungen reagiert",
-      "link": "https://www.sueddeutsche.de/politik/kuba-trump-invasion-li.3599265",
+      "link": "https://www.sueddeutsche.de/politik/kuba-usa-trump-li.3599265",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-20T22:20:28+00:00"
     },
     {
-      "titel": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
-      "link": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T22:12:00+00:00"
-    },
-    {
-      "titel": "Darts-WM 2027: Beau Greaves schlägt Gabriel Clemens und steht in Runde drei",
-      "link": "https://www.spiegel.de/sport/darts-wm-2027-beau-greaves-schlaegt-gabriel-clemens-und-steht-in-runde-drei-a-5847596d-4126-40e1-a8c4-c51e998484a7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T22:00:00+00:00"
-    },
-    {
-      "titel": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
-      "link": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T21:50:00+00:00"
-    },
-    {
-      "titel": "ICE-Unfall bei Potsdam: Bahnverkehr muss tagelang umgeleitet werden",
-      "link": "https://www.spiegel.de/mobilitaet/bus-bahn/ice-unfall-bei-potsdam-bahnverkehr-muss-tagelang-umgeleitet-werden-a-56283f3b-1055-47d0-b412-2d4a4f583969#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T21:37:00+00:00"
-    },
-    {
-      "titel": "Premier League: Manchester United stürzt nach Arsenal-Pleite ans Tabellenende",
-      "link": "https://www.spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-20T21:21:00+00:00"
-    },
-    {
-      "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-      "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T20:43:17+00:00"
-    },
-    {
-      "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T17:56:12+00:00"
-    },
-    {
-      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T17:01:32+00:00"
+      "titel": "Gala in Baden-Baden: Emma Aicher und Alexander Zverev sind Deutschlands Sportler des Jahres",
+      "link": "https://www.sueddeutsche.de/sport/zverev-aicher-sporter-sportlerin-des-jahres-baden-baden-zdf-gala-olympia-hockey-li.3599329",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-20T19:54:48+00:00"
     },
     {
       "titel": "Gespaltene Republikaner: Die Trump-Koalition zerfällt unter Buhrufen",
-      "link": "https://www.sueddeutsche.de/politik/vance-republikaner-turning-point-usa-li.3599137",
+      "link": "https://www.sueddeutsche.de/politik/usa-trump-koalition-jd-vance-auftritt-buhrufe-li.3599137",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-20T15:28:37+00:00"
+    },
+    {
+      "titel": "Emma Aicher: Ihr ist die Wurschtigkeit abhandengekommen",
+      "link": "https://www.sueddeutsche.de/sport/ski-alpin-emma-aicher-sportlerin-des-jahres-li.3597721",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-20T15:03:40+00:00"
     },
     {
       "titel": "Tabellenführer der Fußball-Bundesliga: Im Circus Maximus Leverkusen kämpft jetzt die nächste Generation Gladiatoren",
@@ -113,60 +167,6 @@
       "link": "https://www.sueddeutsche.de/politik/j-d-vance-maga-bewegung-donald-trump-usa-auf-den-punkt-podcast-li.3599115",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-20T14:54:20+00:00"
-    },
-    {
-      "titel": "Zeitgeschichte: Keith Richards goes to war",
-      "link": "https://www.sueddeutsche.de/kultur/keith-richards-tony-blair-irakkrieg-rolling-stones-brief-li.3598934",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T14:31:33+00:00"
-    },
-    {
-      "titel": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T14:15:49+00:00"
-    },
-    {
-      "titel": "Emmanuel Macron: Kassensturz eines Präsidenten",
-      "link": "https://www.sueddeutsche.de/wirtschaft/emmanuel-macron-frankreich-transparenz-finanzen-praesident-li.3599121",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T13:59:51+00:00"
-    },
-    {
-      "titel": "Technologie: Wie Anthropic die Konkurrenz bremst",
-      "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T13:59:32+00:00"
-    },
-    {
-      "titel": "Israel: Rechte Proteste gegen neue Regierung schlagen in Gewalt um",
-      "link": "https://www.sueddeutsche.de/politik/israel-netanjahu-tel-aviv-proteste-eisenkot-li.3599074",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T13:43:41+00:00"
-    },
-    {
-      "titel": "München: Sofortvollzug mit der Kettensäge: Investor lässt kurz nach Gerichtsbeschluss Bäume fällen",
-      "link": "https://www.sueddeutsche.de/muenchen/muenchen-baeume-faellungen-investor-verwaltungsgericht-li.3599118",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-20T13:13:11+00:00"
-    },
-    {
-      "titel": "USA: Schule der Weihnachtsmänner",
-      "link": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T12:38:56+00:00"
-    },
-    {
-      "titel": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T12:21:16+00:00"
-    },
-    {
-      "titel": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-20T11:36:08+00:00"
     }
   ]
 }
