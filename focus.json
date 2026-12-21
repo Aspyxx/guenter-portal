@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-21T03:54:54+00:00",
+  "aktualisiert": "2026-12-21T11:16:26+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Polens TNT-Fabrik im Fokus",
-      "link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
-      "rang": 2,
       "titel": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
       "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
+      "rang": 2,
+      "titel": "Trump attackiert 17 Republikaner heftig",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
       "rang": 3,
-      "titel": "Zwischen Schutzversprechen und \"Schuldkult\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
+      "titel": "Polens TNT-Fabrik im Fokus",
+      "link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
