@@ -1,19 +1,19 @@
 {
-  "aktualisiert": "2026-12-22T17:00:08+00:00",
+  "aktualisiert": "2026-12-22T21:48:53+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Was zu den MERS-Fällen in China bekannt ist",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
       "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
-    },
-    {
-      "rang": 2,
-      "titel": "US-Exportkontrollen sollen auch Europäer treffen",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
-      "quelle": "Tagesschau",
-      "icon": "📈"
     },
     {
       "rang": 3,
