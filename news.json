@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-21T17:56:18+00:00",
+  "aktualisiert": "2026-12-22T00:39:21+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,16 +7,100 @@
   },
   "meldungen": [
     {
-      "titel": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss",
+      "titel": "Nvidia-Skandal: US-Kongress erschwert Export von KI-Chips",
+      "link": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T17:44:00+00:00"
+      "veroeffentlicht": "2026-12-21T23:47:00+00:00"
     },
     {
-      "titel": "Rheinland-Pfalz: AfD-Fraktion verliert Verfahren gegen Ex-Abgeordneten Benjamin Haupt",
-      "link": "https://www.spiegel.de/politik/deutschland/rheinland-pfalz-afd-fraktion-verliert-verfahren-gegen-ex-abgeordneten-benjamin-haupt-a-ddd8f6b8-97e8-433e-b7fe-fe2527f88f4d#ref=rss",
+      "titel": "Kommissarische UN-Generalsekretärin: Sie soll als erste Frau an der Spitze der Vereinten Nationen stehen",
+      "link": "https://www.sueddeutsche.de/politik/catherine-pollard-un-kommissarische-generalsekretaerin-portraet-sicherheitsrat-vereinte-nationen-li.3599756",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T22:55:42+00:00"
+    },
+    {
+      "titel": "Elon Musk: SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf",
+      "link": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T17:37:00+00:00"
+      "veroeffentlicht": "2026-12-21T22:51:00+00:00"
+    },
+    {
+      "titel": "Guterres-Nachfolge: Catherine Pollard soll kommissarische UN-Generalsekretärin werden",
+      "link": "https://www.sueddeutsche.de/politik/un-catherine-pollard-generalsekretaerin-kommissarisch-antonio-guterres-streit-sicherheitsrat-li.3599689",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T22:36:50+00:00"
+    },
+    {
+      "titel": "Bundespolitik: CSU-Landesgruppenchef schlägt Ländern AfD-Prüfung ohne den Bund vor",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-afd-verbot-verfahren-csu-landesgruppenchef-li.3587609",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T22:09:32+00:00"
+    },
+    {
+      "titel": "Uno-Sicherheitsrat nominiert erstmals vorläufige Generalsekretärin",
+      "link": "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T21:56:00+00:00"
+    },
+    {
+      "titel": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T21:55:27+00:00"
+    },
+    {
+      "titel": "Guterres-Nachfolge: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+      "link": "https://www.sueddeutsche.de/politik/un-generalsekretaer-guterres-nachfolge-catherine-pollard-li.3599737",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T21:40:05+00:00"
+    },
+    {
+      "titel": "Aserbaidschan: Journalist in U-Haft gestorben",
+      "link": "https://www.spiegel.de/ausland/aserbaidschan-journalist-in-u-haft-gestorben-a-5da5d315-fec5-4c42-a52e-8c55b22cb9db#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T21:08:00+00:00"
+    },
+    {
+      "titel": "Großbritannien: Ehefrau betäubt und vergewaltigt – Mann muss lebenslang in Haft",
+      "link": "https://www.spiegel.de/ausland/grossbritannien-ehefrau-betaeubt-und-vergewaltigt-mann-muss-lebenslang-in-haft-a-5a8e24e8-d98c-4a42-9add-b1dc72b52ecc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T20:57:00+00:00"
+    },
+    {
+      "titel": "Mühlhausen: Vater überwältigt Messerangreifer - »Held des Jahres«",
+      "link": "https://www.spiegel.de/panorama/muehlhausen-vater-ueberwaeltigt-messerangreifer-held-des-jahres-a-d2a244f1-67ad-4c1f-8970-6ba0b2d16376#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T20:57:00+00:00"
+    },
+    {
+      "titel": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T20:51:23+00:00"
+    },
+    {
+      "titel": "AfD in Sachsen-Anhalt: Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
+      "link": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-ulrich-siegmund-bekommt-keinen-besuch-von-den-sternsingern-a-b223ddad-17d3-4910-b2e5-1715aa0b1d0e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T19:58:00+00:00"
+    },
+    {
+      "titel": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+      "link": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T19:57:00+00:00"
+    },
+    {
+      "titel": "AfD-Verbot: Alexander Dobrindt bewegt sich doch",
+      "link": "https://www.spiegel.de/politik/deutschland/afd-verbot-alexander-dobrindt-bewegt-sich-doch-a-efd15043-15ac-41cf-aae6-850606c73668#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-21T19:56:00+00:00"
+    },
+    {
+      "titel": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "link": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-21T19:20:02+00:00"
     },
     {
       "titel": "Marktbericht: Klares Plus zum Wochenstart",
@@ -25,28 +109,10 @@
       "veroeffentlicht": "2026-12-21T17:33:03+00:00"
     },
     {
-      "titel": "AfD: Was wird jetzt aus der neuen Prüf-AG?",
-      "link": "https://www.spiegel.de/politik/deutschland/afd-was-wird-jetzt-aus-der-neuen-pruef-ag-a-8318a127-f5cc-4e4d-8ee1-655f6f29153d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T17:30:00+00:00"
-    },
-    {
       "titel": "Kosten für Pflegeheime deutlich gestiegen",
       "link": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-21T17:26:02+00:00"
-    },
-    {
-      "titel": "Meyer Werft: Milliardendeal mit MSC Cruises komplett",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/meyer-werft-milliardendeal-mit-msc-cruises-komplett-a-d78c7775-60ff-48eb-84f4-9e24461093d4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T17:24:00+00:00"
-    },
-    {
-      "titel": "Berlin-Hamburg: Zugstrecke wegen Feuer an Bahnhof unterbrochen",
-      "link": "https://www.spiegel.de/panorama/berlin-hamburg-zugstrecke-wegen-feuer-an-bahnhof-unterbrochen-a-7392a47d-fc4f-483f-8d99-183ab349d3d0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T17:07:00+00:00"
     },
     {
       "titel": "USA: US-Konflikt um Grönland: Regierungschef fürchtete Entführung",
@@ -67,30 +133,6 @@
       "veroeffentlicht": "2026-12-21T16:35:32+00:00"
     },
     {
-      "titel": "Lance Henriksen: »Aliens«-Schauspieler ist tot",
-      "link": "https://www.spiegel.de/kultur/kino/lance-henriksen-aliens-schauspieler-ist-tot-a-e15eeffd-088c-42f3-81b1-60e26c3257cf#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T16:15:00+00:00"
-    },
-    {
-      "titel": "Stau auf der Autobahn: Wann es sich lohnt, in einen Stau hineinzufahren – und wann nicht",
-      "link": "https://www.spiegel.de/mobilitaet/auto/stau-auf-der-autobahn-wann-es-sich-lohnt-in-einen-stau-hineinzufahren-und-wann-nicht-a-6bbd809f-7fa6-4acf-a81c-1d7ba8aae018#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T16:07:00+00:00"
-    },
-    {
-      "titel": "Weihnachten: Warum aberwitzige Gift Guides mehr über uns als über Geschenke sagen",
-      "link": "https://www.spiegel.de/kultur/weihnachten-warum-aberwitzige-gift-guides-mehr-ueber-uns-als-ueber-geschenke-sagen-a-8ccb172c-1ffb-43e9-9281-831b1df6314e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "titel": "News des Tages: Streit über AfD-Verbot, Durchsuchung bei »Zeit« war rechtswidrig, Student stellt Epstein-Akten",
-      "link": "https://www.spiegel.de/politik/deutschland/news-des-tages-streit-ueber-afd-verbot-durchsuchung-bei-zeit-war-rechtswidrig-student-stellt-epstein-akten-a-036aea50-d624-4b75-b704-6f20eaddd02f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-21T15:49:00+00:00"
-    },
-    {
       "titel": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
       "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
       "quelle": "Tagesschau",
@@ -103,16 +145,16 @@
       "veroeffentlicht": "2026-12-21T15:29:36+00:00"
     },
     {
-      "titel": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
-      "link": "https://www.tagesschau.de/ausland/europa/mord-dink-ermittlungen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-21T15:01:49+00:00"
+      "titel": "Kanzler Merz: „Die Politik hat die Bürger, die sie verdient“",
+      "link": "https://www.sueddeutsche.de/kultur/interview-friedrich-merz-thorsten-faas-politologe-kommunikation-li.3595679",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T15:06:27+00:00"
     },
     {
-      "titel": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-21T14:53:47+00:00"
+      "titel": "Bayerische Staatsoper: Ein Gespenst mit schlechtem Gewissen",
+      "link": "https://www.sueddeutsche.de/kultur/donizetti-maria-stuarda-bayerische-staatsoper-li.3597270",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-21T15:05:50+00:00"
     },
     {
       "titel": "Gladbachs Niederlage gegen Schalke: Der Spuk nimmt kein Ende",
@@ -121,52 +163,10 @@
       "veroeffentlicht": "2026-12-21T14:50:47+00:00"
     },
     {
-      "titel": "Nach Bundesratsbeschluss: Kanzler sucht Einigung im Streit über AfD",
-      "link": "https://www.sueddeutsche.de/politik/afd-verbotsverfahren-arbeitsgruppe-bundesrat-merz-dobrindt-li.3599466",
+      "titel": "Kerendia: Zu wenig Geld: Bayer zieht Medikament in Deutschland zurück",
+      "link": "https://www.sueddeutsche.de/gesundheit/bayer-kerendia-herzinsuffizienz-medikament-pharma-li.3586512",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T14:17:55+00:00"
-    },
-    {
-      "titel": "Erstmals im Tarifstreit: VW-Beschäftigte beschließen Streiks",
-      "link": "https://www.sueddeutsche.de/wirtschaft/vw-streiks-ig-metall-tarifstreit-volkswagen-groeger-cavallo-china-trump-audi-li.3599624",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T14:14:35+00:00"
-    },
-    {
-      "titel": "BSW: Die Fabel vom Wolf und dem Mädchen, das es besser weiß",
-      "link": "https://www.sueddeutsche.de/meinung/sahra-wagenknecht-bsw-afd-sachsen-anhalt-kommentar-li.3599485",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T14:06:18+00:00"
-    },
-    {
-      "titel": "Deutsche Handballerinnen: Sogar der Kanzler spendet Trost",
-      "link": "https://www.sueddeutsche.de/sport/handball-frauen-em-finale-niederlage-frankreich-trost-entwicklung-li.3599467",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T13:51:12+00:00"
-    },
-    {
-      "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-21T13:45:29+00:00"
-    },
-    {
-      "titel": "Vorfall am Wochenende: Weiterer SEK-Einsatz nach Schüssen in Regensburger Bar",
-      "link": "https://www.sueddeutsche.de/bayern/regensburg-schuesse-bar-sek-nittendorf-li.3599200",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T13:37:15+00:00"
-    },
-    {
-      "titel": "Streit über Übernachtungssteuer: Ein Trick, der München von 100 Millionen Euro träumen lässt",
-      "link": "https://www.sueddeutsche.de/muenchen/muenchen-tourismusabgabe-bayern-bettensteuer-markus-soeder-li.3597739",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T13:13:58+00:00"
-    },
-    {
-      "titel": "Belgien: Was will Bart De Wever? Die Antwort kennt nur sein Kater",
-      "link": "https://www.sueddeutsche.de/politik/belgien-bart-de-wever-regierungskrise-flandern-neuwahlen-li.3599486",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-21T13:09:03+00:00"
+      "veroeffentlicht": "2026-12-21T14:46:32+00:00"
     }
   ]
 }
