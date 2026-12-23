@@ -1,11 +1,59 @@
 {
-  "aktualisiert": "2026-12-22T20:51:54+00:00",
+  "aktualisiert": "2026-12-23T01:25:26+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T01:22:53+00:00"
+    },
+    {
+      "titel": "Ballistische Raketen tauchen Kyjiw in Finsternis",
+      "link": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T01:18:00+00:00"
+    },
+    {
+      "titel": "USA: Trump will Regierungssitz um Rot-Kreuz-Hauptquartier erweitern",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-rotes-kreuz-weisses-haus-guantanamo-kuba-trump-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-23T01:09:46+00:00"
+    },
+    {
+      "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T00:44:05+00:00"
+    },
+    {
+      "titel": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+      "link": "https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-22T23:34:00+00:00"
+    },
+    {
+      "titel": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
+      "link": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-22T22:11:00+00:00"
+    },
+    {
+      "titel": "50 Cent: New York begnadigt Rapper für Drogendelikte von 1994",
+      "link": "https://www.spiegel.de/panorama/leute/50-cent-new-york-begnadigt-rapper-fuer-drogendelikte-von-1994-a-08ebbf29-9226-4f95-807a-381a2d916b79#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-22T21:53:00+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-22T21:19:00+00:00"
+    },
     {
       "titel": "Schweiz: Masern – mehr als 70 Menschen in Quarantäne",
       "link": "https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc#ref=rss",
@@ -25,28 +73,10 @@
       "veroeffentlicht": "2026-12-22T19:44:00+00:00"
     },
     {
-      "titel": "USA: Medien: US-Militärübungen am Stützpunkt Guantánamo auf Kuba",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-guantanamo-kuba-trump-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-22T19:27:15+00:00"
-    },
-    {
-      "titel": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
-      "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T19:25:00+00:00"
-    },
-    {
       "titel": "Österreich: Obdachlosenasyl in Wien - Für viele Arme ist die »Gruft« die letzte Rettung",
       "link": "https://www.spiegel.de/ausland/oesterreich-obdachlosenasyl-in-wien-fuer-viele-arme-ist-die-gruft-die-letzte-rettung-a-53a41750-0a39-463d-aac2-2941ca3f9108#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-22T19:25:00+00:00"
-    },
-    {
-      "titel": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
-      "link": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T19:24:00+00:00"
     },
     {
       "titel": "Kosten für Pflege: Kommunen müssen weiter einspringen",
@@ -65,24 +95,6 @@
       "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-22T18:40:44+00:00"
-    },
-    {
-      "titel": "Ina Scharrenbach in NRW: Wer kontrolliert die Ministerin von Hendrik Wüst?",
-      "link": "https://www.spiegel.de/politik/deutschland/ina-scharrenbach-in-nrw-wer-kontrolliert-die-ministerin-von-hendrik-wuest-a-13c283a3-30e9-42e0-a641-5819ba2af70c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T18:16:00+00:00"
-    },
-    {
-      "titel": "Geneviève Bujold ist tot: Die Frau, die nach zwei Tagen das Raumschiff verließ",
-      "link": "https://www.spiegel.de/kultur/genevieve-bujold-ist-tot-die-frau-die-nach-zwei-tagen-das-raumschiff-verliess-a-b984d997-bab9-4c5f-9810-f2d46ab6fc3b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T18:10:00+00:00"
-    },
-    {
-      "titel": "Diego Maradona: Gericht in Buenos Aires fällt Schuldsprüche im Todesfall",
-      "link": "https://www.spiegel.de/sport/diego-maradona-gericht-in-buenos-aires-faellt-schuldsprueche-im-todesfall-a-334e6831-f5b8-47be-81c4-089d171dfc22#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T17:58:00+00:00"
     },
     {
       "titel": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
@@ -107,18 +119,6 @@
       "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-22T15:34:34+00:00"
-    },
-    {
-      "titel": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
-      "link": "https://www.tagesschau.de/kommentar/merz-bund-laender-gruppe-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T15:17:46+00:00"
-    },
-    {
-      "titel": "US-Zentrale des Roten Kreuzes vor Verkauf an Trump-Stiftung?",
-      "link": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T14:22:53+00:00"
     },
     {
       "titel": "Neue „Harry Potter“-Serie: Diese Neuauflagen des ewig Gleichen sind unfassbar langweilig",
