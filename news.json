@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-23T01:25:26+00:00",
+  "aktualisiert": "2026-12-23T07:53:14+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,130 +7,148 @@
   },
   "meldungen": [
     {
-      "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "titel": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T01:22:53+00:00"
+      "veroeffentlicht": "2026-12-23T07:39:06+00:00"
     },
     {
-      "titel": "Ballistische Raketen tauchen Kyjiw in Finsternis",
-      "link": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0#ref=rss",
+      "titel": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T07:36:12+00:00"
+    },
+    {
+      "titel": "Rachel Entrekin: So schaffte die Ultraläuferin 400 Kilometer fast ohne Schlaf",
+      "link": "https://www.spiegel.de/sport/ultralaeuferin-rachel-entrekin-der-400-kilometer-sieg-fast-ohne-schlaf-a-f2e9a7eb-69b9-4348-a05c-96d67d810602#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T01:18:00+00:00"
+      "veroeffentlicht": "2026-12-23T07:32:00+00:00"
     },
     {
-      "titel": "USA: Trump will Regierungssitz um Rot-Kreuz-Hauptquartier erweitern",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-rotes-kreuz-weisses-haus-guantanamo-kuba-trump-li.3593852",
+      "titel": "Newsblog zu Sachsen-Anhalt: Berichte: Verurteilter Gewalttäter wird Büroleiter des Justizministers",
+      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-bueroleiter-justizminister-li.3591920",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T01:09:46+00:00"
+      "veroeffentlicht": "2026-12-23T07:30:00+00:00"
     },
     {
-      "titel": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T00:44:05+00:00"
-    },
-    {
-      "titel": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
-      "link": "https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9#ref=rss",
+      "titel": "NBA: Neue Franchise in Las Vegas geplant – Start zur Saison 2029/2030",
+      "link": "https://www.spiegel.de/sport/basketball/nba-neue-franchise-in-las-vegas-geplant-start-zur-saison-2029-2030-a-74ecdc48-d9dd-4948-a804-0b523216d054#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T23:34:00+00:00"
+      "veroeffentlicht": "2026-12-23T07:21:00+00:00"
     },
     {
-      "titel": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben",
-      "link": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T22:11:00+00:00"
-    },
-    {
-      "titel": "50 Cent: New York begnadigt Rapper für Drogendelikte von 1994",
-      "link": "https://www.spiegel.de/panorama/leute/50-cent-new-york-begnadigt-rapper-fuer-drogendelikte-von-1994-a-08ebbf29-9226-4f95-807a-381a2d916b79#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T21:53:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T21:19:00+00:00"
-    },
-    {
-      "titel": "Schweiz: Masern – mehr als 70 Menschen in Quarantäne",
-      "link": "https://www.spiegel.de/wissenschaft/medizin/schweiz-masern-mehr-als-70-menschen-in-quarantaene-a-97f61dca-5407-4049-917e-837425cdf3fc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T20:37:00+00:00"
-    },
-    {
-      "titel": "Mexiko: Vampirroman soll Mord inspiriert haben – Autor in Gewahrsam genommen",
-      "link": "https://www.spiegel.de/panorama/justiz/mexiko-vampirroman-soll-mord-inspiriert-haben-autor-in-gewahrsam-genommen-a-1a5902b6-6fd9-4d7f-99a4-944140297dd3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T19:46:00+00:00"
-    },
-    {
-      "titel": "Sam Kerr kehrt nur sechs Monate nach ihrem Abschied zum FC Chelsea zurück",
-      "link": "https://www.spiegel.de/sport/fussball/sam-kerr-kehrt-nur-sechs-monate-nach-ihrem-abschied-zum-fc-chelsea-zurueck-a-c5cc9d34-0f38-464d-8f8e-3f36806fa768#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T19:44:00+00:00"
-    },
-    {
-      "titel": "Österreich: Obdachlosenasyl in Wien - Für viele Arme ist die »Gruft« die letzte Rettung",
-      "link": "https://www.spiegel.de/ausland/oesterreich-obdachlosenasyl-in-wien-fuer-viele-arme-ist-die-gruft-die-letzte-rettung-a-53a41750-0a39-463d-aac2-2941ca3f9108#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-22T19:25:00+00:00"
-    },
-    {
-      "titel": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+      "titel": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+      "link": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T18:54:11+00:00"
+      "veroeffentlicht": "2026-12-23T07:03:37+00:00"
     },
     {
-      "titel": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-      "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T18:40:59+00:00"
+      "titel": "Deutschland: CDU-Politiker Hendrik Streeck rät zu Notfallplan für Ausfälle im Gesundheitswesen",
+      "link": "https://www.spiegel.de/politik/deutschland/deutschland-cdu-politiker-hendrik-streeck-raet-zu-notfallplan-fuer-ausfaelle-im-gesundheitswesen-a-74c961b8-9c4b-4389-9212-865528428d5d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T06:44:00+00:00"
     },
     {
-      "titel": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+      "titel": "Gute Chance auf weitere Kursgewinne",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T18:40:44+00:00"
+      "veroeffentlicht": "2026-12-23T06:41:45+00:00"
     },
     {
-      "titel": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T17:55:17+00:00"
+      "titel": "Clint Eastwood ist tot: Arnold Schwarzenegger und Steven Spielberg trauern",
+      "link": "https://www.spiegel.de/kultur/kino/clint-eastwood-ist-tot-arnold-schwarzenegger-und-steven-spielberg-trauern-a-244c0031-c648-436a-ad82-afc9454cb1ea#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T06:37:00+00:00"
     },
     {
-      "titel": "Marktbericht: Weihnachtsrally am Aktienmarkt",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T17:43:20+00:00"
+      "titel": "Nvidia: Jensen Huang legt Plan für seine Nachfolge vor",
+      "link": "https://www.spiegel.de/wirtschaft/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-03aed883-43a7-4b16-aaf5-83b85d97e9a4#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T06:27:00+00:00"
     },
     {
-      "titel": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T16:39:52+00:00"
+      "titel": "Donald Trump: USA und Israel haben für Iran »keinen unmittelbaren Plan«",
+      "link": "https://www.spiegel.de/ausland/donald-trump-usa-und-israel-haben-fuer-iran-keinen-unmittelbaren-plan-a-e52f0983-26dc-4fa7-a466-2d09bb9cebb8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T06:15:00+00:00"
     },
     {
-      "titel": "Wirtschaftsministerin Reiche: Mit Energie anecken",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
+      "titel": "60 Jahre \"Zwei glorreiche Halunken\": Ein Italowestern schreibt Filmgeschichte",
+      "link": "https://www.tagesschau.de/kultur/60-jahre-glorreiche-halunken-western-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-22T15:34:34+00:00"
+      "veroeffentlicht": "2026-12-23T05:54:17+00:00"
+    },
+    {
+      "titel": "Weihnachten: Eine Plattform will die Einsamkeit an den Feiertagen bekämpfen",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/weihnachten-eine-plattform-will-die-einsamkeit-an-den-feiertagen-bekaempfen-a-24d4e9fb-7d18-47f9-b618-c27f1d2401fd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T05:48:00+00:00"
+    },
+    {
+      "titel": "Wenn Unternehmen für einen guten Zweck spenden",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T05:45:09+00:00"
+    },
+    {
+      "titel": "Augsburg: Polizei verhaftet mutmaßlichen Anlagebetrüger",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/augsburg-polizei-verhaftet-mutmasslichen-anlagebetrueger-a-22e9fce1-988a-47da-8c71-6dd7338bae59#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T05:45:00+00:00"
+    },
+    {
+      "titel": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+      "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T05:43:58+00:00"
+    },
+    {
+      "titel": "»Liebe braucht keine Ferien«: Ist dieser Film der beste Weihnachtsfilm aller Zeiten?",
+      "link": "https://www.spiegel.de/kultur/liebe-braucht-keine-ferien-ist-dieser-film-der-beste-weihnachtsfilm-aller-zeiten-a-b70855ca-03d1-48f4-982f-50cbd4669987#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-23T05:13:00+00:00"
+    },
+    {
+      "titel": "USA: US-Militär unternimmt Übungen bei Kuba",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-guantanamo-kuba-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-23T04:36:27+00:00"
+    },
+    {
+      "titel": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T04:30:46+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Ballistische Raketen tauchen Kiew in Finsternis",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-russland-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-23T04:06:28+00:00"
+    },
+    {
+      "titel": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+      "link": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-23T04:06:05+00:00"
+    },
+    {
+      "titel": "Hollywood-Legende: Clint Eastwood gestorben",
+      "link": "https://www.sueddeutsche.de/panorama/hollywood-li.3600449",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-23T02:21:01+00:00"
+    },
+    {
+      "titel": "Alexander Schweitzer: „Mir geht es um Vermögen, die Normalsterblichen die Zornesröte ins Gesicht treiben“",
+      "link": "https://www.sueddeutsche.de/politik/alexander-schweitzer-rentenreform-erbschaftsteuer-spd-li.3594219",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-22T16:30:54+00:00"
     },
     {
       "titel": "Neue „Harry Potter“-Serie: Diese Neuauflagen des ewig Gleichen sind unfassbar langweilig",
       "link": "https://www.sueddeutsche.de/meinung/harry-potter-serie-hbo-langweilig-kommentar-li.3596770",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-22T13:59:18+00:00"
-    },
-    {
-      "titel": "Newsblog zu Sachsen-Anhalt: AfD-Landesregierung beschließt Kündigung der Medienstaatsverträge",
-      "link": "https://www.sueddeutsche.de/politik/sachsen-anhalt-news-liveblog-afd-siegmund-medienstaatsvertraege-kuendigung-parlament-bsw-li.3591920",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-22T13:56:44+00:00"
     },
     {
       "titel": "Häusliche Gewalt: Die Debatte über Frauenhäuser darf nach der ersten Empörungswelle nicht abebben",
@@ -149,24 +167,6 @@
       "link": "https://www.sueddeutsche.de/muenchen/muenchen-bahnhofsviertel-muellauto-hupe-mandarinen-polizei-li.3600198",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-22T13:20:08+00:00"
-    },
-    {
-      "titel": "Umgang mit der AfD: Merz zeigt, wie man Partei und Koalition maximal brüskiert",
-      "link": "https://www.sueddeutsche.de/meinung/merz-bundesrat-afd-verbotsverfahren-csu-unfrieden-kommentar-li.3600030",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-22T13:15:08+00:00"
-    },
-    {
-      "titel": "Morddrohungen gegen Dartsprofis: Es ist wichtig, die Werte dieses Sports gegen Hass im Netz zu verteidigen",
-      "link": "https://www.sueddeutsche.de/sport/martin-schindler-darts-darts-wm-morddrohungen-li.3600068",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-22T12:29:31+00:00"
-    },
-    {
-      "titel": "Kathleen Krüger beim Hamburger SV: Ihre erste Entlassung",
-      "link": "https://www.sueddeutsche.de/sport/krueger-cardoso-hsv-entlassung-frauen-li.3600060",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-22T12:26:17+00:00"
     }
   ]
 }
