@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-24T14:35:34+00:00",
+  "aktualisiert": "2026-12-24T20:20:39+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Unwetter in Deutschland",
-      "link": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-      "quelle": "Tagesschau",
-      "icon": "⛈️"
-    },
-    {
-      "rang": 2,
-      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-      "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+      "titel": "Oleschky",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
+      "rang": 2,
+      "titel": "Unwetter in Deutschland",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+      "quelle": "Tagesschau",
+      "icon": "⛈️"
+    },
+    {
       "rang": 3,
-      "titel": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html",
+      "titel": "Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
