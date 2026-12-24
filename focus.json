@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-24T00:57:59+00:00",
+  "aktualisiert": "2026-12-24T06:58:03+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "USA und China verlängern Pause im Zollstreit",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
       "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
-      "rang": 2,
+      "rang": 3,
       "titel": "Serbiens Studentenliste nominiert Wirtschaftsprofessor als Premier",
       "link": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
-      "rang": 3,
-      "titel": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
