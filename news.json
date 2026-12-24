@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-24T08:54:23+00:00",
+  "aktualisiert": "2026-12-24T16:32:03+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,34 +7,118 @@
   },
   "meldungen": [
     {
-      "titel": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
-      "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+      "titel": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
+      "link": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T16:18:00+00:00"
+    },
+    {
+      "titel": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T08:48:06+00:00"
+      "veroeffentlicht": "2026-12-24T16:17:52+00:00"
     },
     {
-      "titel": "Carsten Maschmeyer: Geldspritze für den kriselnden TSV Havelse",
-      "link": "https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss",
+      "titel": "Parentifizierung: Wie man sich mit der eigenen Kindheit versöhnen kann",
+      "link": "https://www.spiegel.de/psychologie/parentifizierung-wie-man-sich-mit-der-eigenen-kindheit-versoehnen-kann-a-67286b74-ec94-4ca8-aad1-791a7f4a58ae#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T08:42:00+00:00"
+      "veroeffentlicht": "2026-12-24T16:05:00+00:00"
     },
     {
-      "titel": "USA schließen kanadisches Militär von zwei Übungen aus",
-      "link": "https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T08:32:00+00:00"
-    },
-    {
-      "titel": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
-      "link": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T08:19:00+00:00"
-    },
-    {
-      "titel": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+      "titel": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T08:03:46+00:00"
+      "veroeffentlicht": "2026-12-24T15:05:39+00:00"
+    },
+    {
+      "titel": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
+      "link": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T14:46:07+00:00"
+    },
+    {
+      "titel": "Jacky Liang: Der Koch, die Teenager und die 15 Sekunden, die New York erschüttern",
+      "link": "https://www.spiegel.de/ausland/jacky-liang-der-koch-die-teenager-und-die-15-sekunden-die-new-york-erschuettern-a-aade8fad-3e28-4db9-8acc-30b427601bd0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T14:46:00+00:00"
+    },
+    {
+      "titel": "Wetter an Weihnachten: Regen in Deutschland, Unwetter am Alpenrand möglich",
+      "link": "https://www.spiegel.de/panorama/wetter-an-weihnachten-regen-in-deutschland-unwetter-am-alpenrand-moeglich-a-27c1425d-5ca2-4621-8558-c637a46c6f39#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T14:34:00+00:00"
+    },
+    {
+      "titel": "Griechenland: Archäologen legen riesiges Mosaik aus Zeit Alexanders frei",
+      "link": "https://www.spiegel.de/wissenschaft/griechenland-archaeologen-legen-riesiges-mosaik-aus-zeit-alexanders-frei-a-97e615b9-6ae4-4754-8ea8-391a56fa0a0f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T14:21:00+00:00"
+    },
+    {
+      "titel": "»Kreative« KI-Agenten schreiben selbstständig Gedichte, eine Fabel und komponieren Musik",
+      "link": "https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T14:17:00+00:00"
+    },
+    {
+      "titel": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T14:16:26+00:00"
+    },
+    {
+      "titel": "Großbritannien: Zwölfjährige entdeckt Zahn von Steppenmammut am Strand",
+      "link": "https://www.spiegel.de/wissenschaft/grossbritannien-zwoelfjaehrige-findet-zahn-von-steppenmammut-am-strand-a-ed3615df-3305-4e45-b929-8cb4e5f0f827#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T14:09:00+00:00"
+    },
+    {
+      "titel": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
+      "link": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T14:01:08+00:00"
+    },
+    {
+      "titel": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T13:02:08+00:00"
+    },
+    {
+      "titel": "Santa Tracker: Das US-Militär hat den Weihnachtsmann auf dem Radar",
+      "link": "https://www.spiegel.de/panorama/santa-tracker-das-us-militaer-hat-den-weihnachtsmann-auf-dem-radar-a-53067efb-64cc-4b29-a582-3d2e3b91f844#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T13:02:00+00:00"
+    },
+    {
+      "titel": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
+      "link": "https://www.sueddeutsche.de/muenchen/muenchen-transit-mutter-tochter-syrien-li.3601016",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T12:51:21+00:00"
+    },
+    {
+      "titel": "Frankreich: Mann wirft Zwillinge seiner Ex-Partnerin aus drittem Stock",
+      "link": "https://www.spiegel.de/panorama/justiz/frankreich-mann-wirft-zwillinge-seiner-ex-partnerin-aus-drittem-stock-a-01caa90e-1d4b-4109-8b8e-d95bb42493bb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T12:50:00+00:00"
+    },
+    {
+      "titel": "Hisbollah kündigt Protestpause über Weihnachten an",
+      "link": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T12:20:31+00:00"
+    },
+    {
+      "titel": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
+      "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T11:51:01+00:00"
+    },
+    {
+      "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T11:35:39+00:00"
     },
     {
       "titel": "Streaming: Emily kommt, um zu zerstören",
@@ -43,58 +127,10 @@
       "veroeffentlicht": "2026-12-24T08:01:36+00:00"
     },
     {
-      "titel": "Warum Weihnachten kein Dickmacher sein muss",
-      "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T07:56:53+00:00"
-    },
-    {
-      "titel": "Cristiano Ronaldo: Supercup-Sieg in Saudi-Arabien, Jagd auf 1000-Tore-Rekord",
-      "link": "https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T07:54:00+00:00"
-    },
-    {
-      "titel": "SUV: Kraftfahrt-Bundesamt registriert 2026 mehr als eine Million Neuwagen",
-      "link": "https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T07:38:00+00:00"
-    },
-    {
-      "titel": "Spanien: Hardlinerin Cayetana Álvarez de Toledo eröffnet neues Parlament",
-      "link": "https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T07:34:00+00:00"
-    },
-    {
-      "titel": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-      "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T07:31:18+00:00"
-    },
-    {
-      "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T07:24:37+00:00"
-    },
-    {
-      "titel": "Russland ehrt Soldaten aus Nordkorea mit Denkmal",
-      "link": "https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal-a-cce713d5-c860-430e-a3de-0c58c91767f2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T07:19:00+00:00"
-    },
-    {
-      "titel": "Horst Seehofer ist enttäuscht von Friedrich Merz",
-      "link": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T06:47:00+00:00"
-    },
-    {
-      "titel": "USA: Schneesturm erschwert Reisen zu Weihnachten",
-      "link": "https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-a-9627d6d7-fd5b-4342-a105-c0ab17878034#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T06:43:00+00:00"
+      "titel": "SZ-Podcast „Deutsch-Amerikanische Freundschaft“: „Dieses Amerika wird verschwinden - und das andere wird bleiben“",
+      "link": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-dieses-amerika-wird-verschwinden-und-das-andere-wird-bleiben-li.3600437",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T06:40:00+00:00"
     },
     {
       "titel": "USA: USA und China verlängern Pause im Zollstreit um sechs Monate",
@@ -103,34 +139,16 @@
       "veroeffentlicht": "2026-12-24T06:09:50+00:00"
     },
     {
-      "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T05:26:01+00:00"
-    },
-    {
-      "titel": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T04:05:52+00:00"
-    },
-    {
       "titel": "Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft",
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-23T23:59:02+00:00"
     },
     {
-      "titel": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T23:01:20+00:00"
-    },
-    {
-      "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T22:45:50+00:00"
+      "titel": "Frank-Walter Steinmeier: „Unsere Demokratie ist stärker, als manche glauben“",
+      "link": "https://www.sueddeutsche.de/politik/bundespraesident-steinmeier-weihnachtsansprache-li.3600550",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-23T23:01:00+00:00"
     },
     {
       "titel": "Wie lässt sich der Familienkrach an Weihnachten verhindern?: „Konflikte, die wir zu lange vermeiden, können plötzlich hochploppen“",
@@ -149,24 +167,6 @@
       "link": "https://www.sueddeutsche.de/sport/klopp-bundestrainer-nationalelf-kommentar-li.3599340",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-23T14:11:12+00:00"
-    },
-    {
-      "titel": "EU-Beitrittskandidat Serbien: Dejan Šoškić soll Serbiens neuer Regierungschef werden",
-      "link": "https://www.sueddeutsche.de/politik/serbien-dejan-soskic-regierungschef-studentenliste-parlamentswahl-li.3600553",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T14:08:34+00:00"
-    },
-    {
-      "titel": "Lindt: „Es tut mir weh, unsere Produkte im Ausverkauf zu sehen“",
-      "link": "https://www.sueddeutsche.de/wirtschaft/lindt-schokolade-goldhase-preiserhoehung-ernst-tanner-li.3597912",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T13:13:48+00:00"
-    },
-    {
-      "titel": "Dieser eine Satz: Das ZDF sollte sich bei Jan Böhmermann entschuldigen",
-      "link": "https://www.sueddeutsche.de/meinung/streit-zdf-schuldet-jan-boehmermann-entschuldigung-li.3600201",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T13:06:24+00:00"
     }
   ]
 }
