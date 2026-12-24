@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-24T01:57:22+00:00",
+  "aktualisiert": "2026-12-24T08:54:23+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,34 +7,118 @@
   },
   "meldungen": [
     {
-      "titel": "Anrufe von Krankenkassen: Hausärzte kritisieren wachsenden Druck auf kranke Patienten",
-      "link": "https://www.spiegel.de/wirtschaft/anrufe-von-krankenkassen-hausaerzte-kritisieren-wachsenden-druck-auf-kranke-patienten-a-3619ce0b-c60f-487c-be91-8e5c9e5500c1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T01:38:00+00:00"
-    },
-    {
-      "titel": "USA kündigen weitere Pause im Handelsstreit mit China an",
-      "link": "https://www.tagesschau.de/ausland/usa-china-handelsstreit-122.html",
+      "titel": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+      "link": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-24T00:57:06+00:00"
+      "veroeffentlicht": "2026-12-24T08:48:06+00:00"
     },
     {
-      "titel": "SpaceX hebt Tempolimit für Starlink in Ukraine teilweise auf",
-      "link": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2#ref=rss",
+      "titel": "Carsten Maschmeyer: Geldspritze für den kriselnden TSV Havelse",
+      "link": "https://www.spiegel.de/sport/fussball/carsten-maschmeyer-geldspritze-fuer-den-kriselnden-tsv-havelse-a-7c03800c-cc4b-4882-b074-1240c8cea9eb#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-24T00:19:00+00:00"
+      "veroeffentlicht": "2026-12-24T08:42:00+00:00"
     },
     {
-      "titel": "Krieg in der Ukraine: Erste Weihnachts-Waffenruhe in Kraft",
+      "titel": "USA schließen kanadisches Militär von zwei Übungen aus",
+      "link": "https://www.spiegel.de/ausland/usa-schliessen-kanadisches-militaer-von-zwei-uebungen-aus-a-a616e2bb-daf6-4496-831c-f155267e53a8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T08:32:00+00:00"
+    },
+    {
+      "titel": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
+      "link": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T08:19:00+00:00"
+    },
+    {
+      "titel": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+      "link": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T08:03:46+00:00"
+    },
+    {
+      "titel": "Streaming: Emily kommt, um zu zerstören",
+      "link": "https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T08:01:36+00:00"
+    },
+    {
+      "titel": "Warum Weihnachten kein Dickmacher sein muss",
+      "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T07:56:53+00:00"
+    },
+    {
+      "titel": "Cristiano Ronaldo: Supercup-Sieg in Saudi-Arabien, Jagd auf 1000-Tore-Rekord",
+      "link": "https://www.spiegel.de/sport/fussball/cristiano-ronaldo-supercup-sieg-in-saudi-arabien-jagd-auf-1000-tore-rekord-a-d7525c2f-4b42-4ca1-90fe-b5c894a1a335#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T07:54:00+00:00"
+    },
+    {
+      "titel": "SUV: Kraftfahrt-Bundesamt registriert 2026 mehr als eine Million Neuwagen",
+      "link": "https://www.spiegel.de/mobilitaet/auto/suv-kraftfahrt-bundesamt-registriert-2026-mehr-als-eine-million-neuwagen-a-ad6077f3-b6c4-40f0-b02e-67e67685ee2c#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T07:38:00+00:00"
+    },
+    {
+      "titel": "Spanien: Hardlinerin Cayetana Álvarez de Toledo eröffnet neues Parlament",
+      "link": "https://www.spiegel.de/ausland/spanien-hardlinerin-cayetana-alvarez-de-toledo-eroeffnet-neues-parlament-a-b7209ee2-0ed3-4d6f-8dd7-566ba2ed3bfc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T07:34:00+00:00"
+    },
+    {
+      "titel": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
+      "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T07:31:18+00:00"
+    },
+    {
+      "titel": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T07:24:37+00:00"
+    },
+    {
+      "titel": "Russland ehrt Soldaten aus Nordkorea mit Denkmal",
+      "link": "https://www.spiegel.de/ausland/russland-ehrt-soldaten-aus-nordkorea-mit-denkmal-a-cce713d5-c860-430e-a3de-0c58c91767f2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T07:19:00+00:00"
+    },
+    {
+      "titel": "Horst Seehofer ist enttäuscht von Friedrich Merz",
+      "link": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T06:47:00+00:00"
+    },
+    {
+      "titel": "USA: Schneesturm erschwert Reisen zu Weihnachten",
+      "link": "https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-a-9627d6d7-fd5b-4342-a105-c0ab17878034#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-24T06:43:00+00:00"
+    },
+    {
+      "titel": "USA: USA und China verlängern Pause im Zollstreit um sechs Monate",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-zoelle-pause-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T06:09:50+00:00"
+    },
+    {
+      "titel": "Außenhandel: USA und China verlängern Pause im Zollstreit",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T05:26:01+00:00"
+    },
+    {
+      "titel": "Vereinte Nationen: Catherine Pollard als Interims-UN-Generalsekretärin bestätigt",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-24T04:05:52+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Weihnachtliche Waffenruhe in Kraft",
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-starlink-ukraine-drohnen-waffenruhe-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-23T23:59:02+00:00"
-    },
-    {
-      "titel": "Bamf zieht »Spickzettel« für Migrationsdiskussionen zurück",
-      "link": "https://www.spiegel.de/politik/bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck-a-3fcda4d0-0ed8-472c-b20e-b7d7b4dc640e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T23:32:00+00:00"
     },
     {
       "titel": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
@@ -43,82 +127,10 @@
       "veroeffentlicht": "2026-12-23T23:01:20+00:00"
     },
     {
-      "titel": "Zollstreit: USA pausieren Strafzölle gegen China für weitere sechs Monate",
-      "link": "https://www.spiegel.de/ausland/zollstreit-usa-pausieren-strafzoelle-gegen-china-fuer-weitere-sechs-monate-a-f3179b32-17cb-4f8f-a18d-1e4be373c680#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T22:49:00+00:00"
-    },
-    {
       "titel": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
       "link": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-23T22:45:50+00:00"
-    },
-    {
-      "titel": "Rheinland-Pfalz: Polizei hebt vier illegale Cannabis-Plantagen aus",
-      "link": "https://www.spiegel.de/panorama/justiz/rheinland-pfalz-polizei-hebt-vier-illegale-cannabis-plantagen-aus-a-7e8aac88-6831-4f2f-b3b1-fef936e177c5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T22:30:00+00:00"
-    },
-    {
-      "titel": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt",
-      "link": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T22:21:00+00:00"
-    },
-    {
-      "titel": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
-      "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T21:11:00+00:00"
-    },
-    {
-      "titel": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
-      "link": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T20:53:25+00:00"
-    },
-    {
-      "titel": "Donald Trump: Er will schon wieder ein neues Haus",
-      "link": "https://www.spiegel.de/ausland/donald-trump-er-will-schon-wieder-ein-neues-haus-a-49bbf3b5-2c86-4818-a7a3-e7ed3d49f70f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T20:12:00+00:00"
-    },
-    {
-      "titel": "Extremwetter in Südamerika: El Niño fordert immer mehr Tote",
-      "link": "https://www.spiegel.de/ausland/extremwetter-in-suedamerika-el-nino-fordert-immer-mehr-tote-a-b6a0afa9-ffb2-4c8a-87e5-3736800c761d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-23T20:10:00+00:00"
-    },
-    {
-      "titel": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T18:24:44+00:00"
-    },
-    {
-      "titel": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-      "link": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T17:38:26+00:00"
-    },
-    {
-      "titel": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T17:11:52+00:00"
-    },
-    {
-      "titel": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T16:42:35+00:00"
-    },
-    {
-      "titel": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
-      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-23T16:33:28+00:00"
     },
     {
       "titel": "Wie lässt sich der Familienkrach an Weihnachten verhindern?: „Konflikte, die wir zu lange vermeiden, können plötzlich hochploppen“",
@@ -155,18 +167,6 @@
       "link": "https://www.sueddeutsche.de/meinung/streit-zdf-schuldet-jan-boehmermann-entschuldigung-li.3600201",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-23T13:06:24+00:00"
-    },
-    {
-      "titel": "Film: „Ich erinnere mich genau an den Tag, an dem Clint seine erste Szene spielte“",
-      "link": "https://www.sueddeutsche.de/kultur/marianne-koch-clint-eastwood-interview-li.3600714",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T13:05:27+00:00"
-    },
-    {
-      "titel": "Gestrandet am Münchner Flughafen: Ein vierjähriges Mädchen, seit Wochen hinter Stacheldraht",
-      "link": "https://www.sueddeutsche.de/muenchen/muenchen-mutter-und-kind-flughafen-transiteinrichtung-familie-gestrandet-li.3600335",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T12:53:23+00:00"
     }
   ]
 }
