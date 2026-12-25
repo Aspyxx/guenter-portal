@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-25T09:03:06+00:00",
+  "aktualisiert": "2026-12-25T16:37:09+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,28 +7,112 @@
   },
   "meldungen": [
     {
-      "titel": "»Harry Potter«: Das ist die Pilotfolge der neuen Serie",
-      "link": "https://www.spiegel.de/kultur/tv/harry-potter-das-ist-die-pilotfolge-der-neuen-serie-a-b99ac26e-98a9-4fbe-88e2-3a516ac227fa#ref=rss",
+      "titel": "Johann Lafer kämpft gegen den Krebs – und gegen sich selbst",
+      "link": "https://www.spiegel.de/wirtschaft/johann-lafer-kaempft-gegen-den-krebs-und-gegen-sich-selbst-a-d02aaa4c-eb4b-4343-9f8b-8c40ceb0cb9c#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:55:00+00:00"
+      "veroeffentlicht": "2026-12-25T16:34:00+00:00"
     },
     {
-      "titel": "Krieg in der Ukraine: Ukrainisches Militär meldet viele Gefechte trotz Waffenruhe",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-li.3597521",
+      "titel": "Corona-Masken: Hersteller geben auf – Vorwürfe gegen Branchenpionier",
+      "link": "https://www.spiegel.de/panorama/corona-masken-hersteller-geben-auf-vorwuerfe-gegen-branchenpionier-a-4f36b84a-7025-451d-9011-72d9aafa04a0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T16:31:00+00:00"
+    },
+    {
+      "titel": "Kolumbien: 59-jähriger Deutscher mit Kokain im Koffer erwischt",
+      "link": "https://www.spiegel.de/ausland/kolumbien-59-jaehriger-deutscher-mit-kokain-im-koffer-erwischt-a-5f2eaecf-ecd0-46ec-bcc5-d08479b1b2b9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T16:27:00+00:00"
+    },
+    {
+      "titel": "Ehrenamt: In diesen Jobs helfen Sie Menschen – mit attraktiven Benefits",
+      "link": "https://www.spiegel.de/start/ehrenamt-in-diesen-jobs-helfen-sie-menschen-mit-attraktiven-benefits-a-77065891-4a1f-4058-9b43-808b68b1c28d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T16:25:00+00:00"
+    },
+    {
+      "titel": "Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe",
+      "link": "https://www.spiegel.de/politik/deutschland/gerhard-schroeder-ex-bundeskanzler-ruft-in-weihnachtsansprache-zu-frieden-auf-aber-erwaehnt-wladimir-putin-mit-keiner-silbe-a-2e1837e3-0759-4e9f-bcae-cdfbda28ade9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T16:19:00+00:00"
+    },
+    {
+      "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T16:11:00+00:00"
+    },
+    {
+      "titel": "»Mad Men«: Die beste Serie des 21. Jahrhunderts über strauchelnde Männeregos",
+      "link": "https://www.spiegel.de/kultur/tv/mad-men-die-beste-serie-des-21-jahrhunderts-ueber-strauchelnde-maenneregos-a-7a17cc83-4e2a-414c-9061-4105d9d24f30#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T16:08:00+00:00"
+    },
+    {
+      "titel": "Kirchen rufen zu mehr Mitgefühl auf",
+      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T16:02:39+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: Die 50 besten Spieler der Saison im SPIEGEL-Ranking",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-die-50-besten-spieler-der-saison-im-spiegel-ranking-a-6e275e55-c455-46fd-9b30-3d790eaf3469#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T15:33:00+00:00"
+    },
+    {
+      "titel": "Fußball-Bundesliga: Wählen Sie Ihre Elf aus der SPIEGEL-Top-50",
+      "link": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-waehlen-sie-ihre-elf-aus-der-spiegel-top-50-a-852dbdd0-1354-4569-9a21-43084bfb510a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T15:33:00+00:00"
+    },
+    {
+      "titel": "19 Tote bei Gedränge in Nigeria",
+      "link": "https://www.spiegel.de/ausland/19-tote-bei-gedraenge-in-nigeria-a-3bbed608-3b1d-4579-ab40-e76bc9a1d658#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T15:17:00+00:00"
+    },
+    {
+      "titel": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T14:57:35+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-finnland-marschflugkoerper-li.3597521",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-25T08:50:00+00:00"
+      "veroeffentlicht": "2026-12-25T14:49:07+00:00"
     },
     {
-      "titel": "Laatzen bei Hannover: Mann auf offener Straße erschossen – Täter flüchtig",
-      "link": "https://www.spiegel.de/panorama/laatzen-bei-hannover-mann-auf-offener-strasse-erschossen-taeter-fluechtig-a-75c520c9-fa1c-4036-ab33-e97280fa4220#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:48:00+00:00"
+      "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T14:09:48+00:00"
     },
     {
-      "titel": "China: KfW-Chefvolkswirt fordert Importquoten und Zölle für die Volksrepublik",
-      "link": "https://www.spiegel.de/wirtschaft/china-kfw-chefvolkswirt-fordert-importquoten-und-zoelle-fuer-die-volksrepublik-a-88903e57-5ccb-4240-a076-26126db52233#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:44:00+00:00"
+      "titel": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
+      "link": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-25T14:04:21+00:00"
+    },
+    {
+      "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T12:16:07+00:00"
+    },
+    {
+      "titel": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T11:45:40+00:00"
+    },
+    {
+      "titel": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+      "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T11:30:37+00:00"
     },
     {
       "titel": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
@@ -43,84 +127,6 @@
       "veroeffentlicht": "2026-12-25T08:23:47+00:00"
     },
     {
-      "titel": "iPhone neu einrichten: Elf Tipps für Neulinge",
-      "link": "https://www.spiegel.de/netzwelt/gadgets/iphone-neu-einrichten-elf-tipps-fuer-neulinge-a-bd4db982-e9e8-4456-942d-7136399585f7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:18:00+00:00"
-    },
-    {
-      "titel": "Android-Handy einrichten: Zehn Tipps für das neue Smartphone",
-      "link": "https://www.spiegel.de/netzwelt/gadgets/android-handy-einrichten-zehn-tipps-fuer-das-neue-smartphone-a-32c12cc1-cc01-4ec2-a657-2ab273884b50#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:18:00+00:00"
-    },
-    {
-      "titel": "Kuba: Donald Trump macht Druck - doch das Regime bricht nicht",
-      "link": "https://www.spiegel.de/ausland/kuba-warum-donald-trumps-druck-das-regime-trotz-krise-nicht-bricht-a-9387659f-20a8-4045-a8dc-a5b4e92d8c14#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T08:15:00+00:00"
-    },
-    {
-      "titel": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T08:10:08+00:00"
-    },
-    {
-      "titel": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T08:05:40+00:00"
-    },
-    {
-      "titel": "Serbien: Donald Trump kündigt Enthüllungen zu Ursachen der Explosion in Barič an",
-      "link": "https://www.spiegel.de/ausland/serbien-donald-trump-kuendigt-enthuellungen-zu-ursachen-der-explosion-in-baric-an-a-2141b4c4-cc81-427f-a188-4db66819c80c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T07:53:00+00:00"
-    },
-    {
-      "titel": "Astronauten absolvieren Außeneinsatz an der ISS an Heiligabend",
-      "link": "https://www.spiegel.de/wissenschaft/weltall/astronauten-absolvieren-ausseneinsatz-an-der-iss-an-heiligabend-a-0c785b02-daa8-423c-9f42-a8fd2a06049b#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T07:43:00+00:00"
-    },
-    {
-      "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T07:40:55+00:00"
-    },
-    {
-      "titel": "Harry Potter kehrt zurück - diesmal als Serie",
-      "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T07:17:33+00:00"
-    },
-    {
-      "titel": "USA: Schneesturm sorgt an Ostküste für Reisechaos und Stromausfälle",
-      "link": "https://www.spiegel.de/panorama/usa-schneesturm-sorgt-an-ostkueste-fuer-reisechaos-und-stromausfaelle-a-3ba478af-6980-46c7-bf7f-970029323387#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T07:07:00+00:00"
-    },
-    {
-      "titel": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-      "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T06:40:54+00:00"
-    },
-    {
-      "titel": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T06:12:52+00:00"
-    },
-    {
-      "titel": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
-      "link": "https://www.tagesschau.de/kultur/george-michael-214.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T05:49:01+00:00"
-    },
-    {
       "titel": "USA: USA erhöhen den Druck auf Kuba",
       "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852",
       "quelle": "Süddeutsche",
@@ -131,6 +137,12 @@
       "link": "https://www.sueddeutsche.de/politik/papst-frieden-krieg-rom-weihnachten-botschaft-li.3601078",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-24T23:35:37+00:00"
+    },
+    {
+      "titel": "Klassische Antike: Mosaik aus der Zeit von Alexander dem Großen in Griechenland entdeckt",
+      "link": "https://www.sueddeutsche.de/wissen/mosaik-alexander-der-grosse-griechenland-aristoteles-archaeologie-li.3601052",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T15:14:24+00:00"
     },
     {
       "titel": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
@@ -155,18 +167,6 @@
       "link": "https://www.sueddeutsche.de/politik/bundespraesident-steinmeier-weihnachtsansprache-li.3600550",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-23T23:01:00+00:00"
-    },
-    {
-      "titel": "Wie lässt sich der Familienkrach an Weihnachten verhindern?: „Konflikte, die wir zu lange vermeiden, können plötzlich hochploppen“",
-      "link": "https://www.sueddeutsche.de/bayern/weihnachten-streit-familie-reizthemen-wissenschaftler-interview-li.3585964",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T16:17:00+00:00"
-    },
-    {
-      "titel": "Mers-Virus in China: Desinfektionsmittel brauchen wir derzeit nicht – aber Antworten",
-      "link": "https://www.sueddeutsche.de/wissen/mers-virus-china-pandemie-virologe-christian-drosten-kamele-li.3600115",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T14:11:30+00:00"
     }
   ]
 }
