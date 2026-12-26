@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-26T16:41:27+00:00",
+  "aktualisiert": "2026-12-26T20:32:00+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Erneut Proteste gegen Eisenkots Regierung erwartet",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+      "quelle": "Tagesschau",
+      "icon": "🏛️"
+    },
+    {
+      "rang": 2,
       "titel": "Selenskyj warnt vor neuen russischen Angriffen",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
-      "rang": 2,
+      "rang": 3,
       "titel": "Unwetter in Deutschland",
       "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
       "quelle": "Tagesschau",
       "icon": "⛈️"
-    },
-    {
-      "rang": 3,
-      "titel": "Finnland meldet Luftraumverletzung durch Russland",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🌍"
     }
   ]
 }
