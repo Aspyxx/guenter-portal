@@ -1,11 +1,35 @@
 {
-  "aktualisiert": "2026-12-25T21:38:18+00:00",
+  "aktualisiert": "2026-12-26T01:48:41+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T23:53:00+00:00"
+    },
+    {
+      "titel": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T23:05:00+00:00"
+    },
+    {
+      "titel": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+      "link": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-25T22:40:00+00:00"
+    },
+    {
+      "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-25T21:40:36+00:00"
+    },
     {
       "titel": "Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52",
       "link": "https://www.spiegel.de/panorama/leute/hilary-swank-oscarpreistraegerin-ist-wieder-mutter-geworden-mit-52-a-4812cf7f-864b-42cb-a4f8-db812a9b74a8#ref=rss",
@@ -61,22 +85,10 @@
       "veroeffentlicht": "2026-12-25T18:37:00+00:00"
     },
     {
-      "titel": "Hünfeld in Hessen: Unfall mit Flixtrain – Frau verliert beide Unterschenkel",
-      "link": "https://www.spiegel.de/panorama/gesellschaft/huenfeld-in-hessen-unfall-mit-flixtrain-frau-verliert-beide-unterschenkel-a-b95cd963-014f-4612-be47-e28035aef1a5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T18:23:00+00:00"
-    },
-    {
       "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
       "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-25T18:09:04+00:00"
-    },
-    {
-      "titel": "Berufseinstieg als Intendantin: Wie Greta Călinescu ein Theater in Ulm leitet",
-      "link": "https://www.spiegel.de/start/berufseinstieg-als-intendantin-wie-greta-calinescu-ein-theater-in-ulm-leitet-a-3ce75e72-246f-4b9b-ae7c-dfc5e7e72e25#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T18:07:00+00:00"
     },
     {
       "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
@@ -113,18 +125,6 @@
       "link": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-25T14:04:21+00:00"
-    },
-    {
-      "titel": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T12:16:07+00:00"
-    },
-    {
-      "titel": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T11:45:40+00:00"
     },
     {
       "titel": "USA: USA erhöhen den Druck auf Kuba",
