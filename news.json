@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-26T19:44:07+00:00",
+  "aktualisiert": "2026-12-26T23:06:34+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,58 +7,88 @@
   },
   "meldungen": [
     {
+      "titel": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
+      "link": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T22:03:00+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-26T21:57:52+00:00"
+    },
+    {
+      "titel": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
+      "link": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T21:07:00+00:00"
+    },
+    {
+      "titel": "Erneut Proteste gegen Regierung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T21:00:34+00:00"
+    },
+    {
+      "titel": "Marokko: Rapper Maes festgenommen – Verwicklung in Auftragsmorde in Frankreich?",
+      "link": "https://www.spiegel.de/panorama/justiz/marokko-rapper-maes-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T20:43:00+00:00"
+    },
+    {
+      "titel": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+      "link": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T20:31:00+00:00"
+    },
+    {
+      "titel": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
+      "link": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T20:12:00+00:00"
+    },
+    {
+      "titel": "Berlin: Räuber zwingen Autofahrer mit Pistole aus seinem Wagen",
+      "link": "https://www.spiegel.de/panorama/justiz/berlin-raeuber-zwingen-autofahrer-mit-pistole-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T20:05:00+00:00"
+    },
+    {
+      "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T19:56:00+00:00"
+    },
+    {
+      "titel": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T19:45:20+00:00"
+    },
+    {
+      "titel": "Gaza: Mindestens zehn Menschen bei israelischen Angriffen getötet",
+      "link": "https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T19:44:00+00:00"
+    },
+    {
       "titel": "Selenskyj warnt vor neuen russischen Angriffen",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-26T19:15:12+00:00"
     },
     {
-      "titel": "Mexiko: 1,2 Tonnen Kokain im Pazifik entdeckt – Wert 15 Millionen Euro",
-      "link": "https://www.spiegel.de/ausland/mexiko-1-2-tonnen-kokain-im-pazifik-entdeckt-wert-15-millionen-euro-a-db6a3a90-80f6-4c48-9bdc-541b7e359fd7#ref=rss",
+      "titel": "Mexiko: 1,2 Tonnen Kokain im Pazifik sichergestellt – Wert 15 Millionen Euro",
+      "link": "https://www.spiegel.de/ausland/mexiko-1-2-tonnen-kokain-im-pazifik-sichergestellt-wert-15-millionen-euro-a-db6a3a90-80f6-4c48-9bdc-541b7e359fd7#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-26T19:01:00+00:00"
     },
     {
-      "titel": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber im Südsudan",
-      "link": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-im-suedsudan-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
+      "titel": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber",
+      "link": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-26T18:59:00+00:00"
-    },
-    {
-      "titel": "Finnland: Nahm Russland gezielt ein Munitionsdepot ins Visier?",
-      "link": "https://www.spiegel.de/ausland/finnland-nahm-russland-gezielt-ein-munitionsdepot-ins-visier-a-8f47c84b-7140-431d-a116-9d7ee573d111#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T18:37:00+00:00"
-    },
-    {
-      "titel": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe",
-      "link": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T17:44:00+00:00"
-    },
-    {
-      "titel": "Sachsen-Anhalt nach Siegmund-Wahl: Tote Bäume, geschlossene Fabriken, wachsende Angst",
-      "link": "https://www.spiegel.de/panorama/gesellschaft/sachsen-anhalt-nach-siegmund-wahl-tote-baeume-geschlossene-fabriken-wachsende-angst-a-47c26068-4c60-4d65-9f5b-0eebd61be42e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T17:36:00+00:00"
-    },
-    {
-      "titel": "Jahresrückblick SPIEGEL TV: Das Beben von Magdeburg, Kinder als Killer und die ukrainischen Drohnenjäger",
-      "link": "https://www.spiegel.de/panorama/jahresrueckblick-spiegel-tv-das-beben-von-magdeburg-kinder-als-killer-und-die-ukrainischen-drohnenjaeger-a-3cba2156-503c-451b-8206-8c5cc20284c3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T17:29:00+00:00"
-    },
-    {
-      "titel": "Polen fängt russischen Aufklärungsflieger über der Ostsee ab",
-      "link": "https://www.spiegel.de/ausland/polen-faengt-russischen-aufklaerungsflieger-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T17:18:00+00:00"
-    },
-    {
-      "titel": "Kuba-Krise: US-Militär verlegt offenbar Tankflugzeuge nach Florida",
-      "link": "https://www.spiegel.de/ausland/kuba-krise-us-militaer-verlegt-offenbar-tankflugzeuge-nach-florida-a-58001b51-fdbc-4731-b2e9-c299f063a4d2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T17:11:00+00:00"
     },
     {
       "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
@@ -67,22 +97,10 @@
       "veroeffentlicht": "2026-12-26T17:01:02+00:00"
     },
     {
-      "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T16:53:00+00:00"
-    },
-    {
       "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
       "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-26T16:43:58+00:00"
-    },
-    {
-      "titel": "Malediven: Inselstaat wollte Weihnachtsfeiern verbieten",
-      "link": "https://www.spiegel.de/ausland/malediven-inselstaat-wollte-weihnachtsfeiern-verbieten-a-a34ba3a2-0a14-4e14-bf6a-e1d9d5b8f061#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T16:36:00+00:00"
     },
     {
       "titel": "Diese Änderungen kommen 2027 auf Versicherte zu",
@@ -113,24 +131,6 @@
       "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-26T13:34:54+00:00"
-    },
-    {
-      "titel": "Islamistischer Gefährder in Berlin wieder frei",
-      "link": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T13:26:46+00:00"
-    },
-    {
-      "titel": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T12:10:16+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-26T08:55:00+00:00"
     },
     {
       "titel": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
