@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-26T01:48:41+00:00",
+  "aktualisiert": "2026-12-26T08:42:02+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,118 +7,118 @@
   },
   "meldungen": [
     {
+      "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T08:38:19+00:00"
+    },
+    {
+      "titel": "Österreich: Starker Schneefall und Lawinengefahr – mehrere Regionen sperren Straßen",
+      "link": "https://www.spiegel.de/ausland/oesterreich-starker-schneefall-und-lawinengefahr-mehrere-regionen-sperren-strassen-a-97574f26-3281-425c-bc50-0e406558a0f6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T08:35:00+00:00"
+    },
+    {
+      "titel": "Lebensmittel retten: Wie Foodsharing gegen die Verschwendung im Einzelhandel hilft",
+      "link": "https://www.spiegel.de/panorama/lebensmittel-retten-wie-foodsharing-gegen-die-verschwendung-im-einzelhandel-hilft-a-7a484183-ac54-4939-aca4-d03606efffcb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T08:19:00+00:00"
+    },
+    {
+      "titel": "Eine rätselhafte Patientin: Woher kommen die Lähmungen?",
+      "link": "https://www.spiegel.de/gesundheit/diagnose/eine-raetselhafte-patientin-woher-kommen-die-laehmungen-a-30d418f8-9eb6-440b-ae40-6f92aa0d4442#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T08:14:00+00:00"
+    },
+    {
+      "titel": "Neue Routinen entwickeln: Wie wir Gewohnheiten wirklich verändern können",
+      "link": "https://www.spiegel.de/gesundheit/neue-routinen-entwickeln-wie-wir-gewohnheiten-wirklich-veraendern-koennen-a-3bbb0310-fd9e-4c19-8837-c0da94620678#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T08:13:00+00:00"
+    },
+    {
+      "titel": "Rheinberg: Einbrecher scheitern an Sparkasse in Rheinberg",
+      "link": "https://www.spiegel.de/panorama/rheinberg-einbrecher-scheitern-an-sparkasse-in-rheinberg-a-df223ac0-9db5-4528-8efb-364fe6179a4a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T08:07:00+00:00"
+    },
+    {
+      "titel": "News beim SPIEGEL: Diese Eilmeldungen haben Sie 2026 am meisten interessiert",
+      "link": "https://www.spiegel.de/panorama/news-beim-spiegel-diese-eilmeldungen-haben-sie-2026-am-meisten-interessiert-a-66942fd7-ca50-4cf6-ae2a-ddf14b049e3f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T07:55:00+00:00"
+    },
+    {
+      "titel": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T07:49:44+00:00"
+    },
+    {
+      "titel": "Boko Haram: Terrormiliz tötet im Tschad Dutzende Soldaten",
+      "link": "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T07:47:00+00:00"
+    },
+    {
+      "titel": "Kim Jong Un zeigt sich mit seiner Tochter in Skiresort",
+      "link": "https://www.spiegel.de/ausland/kim-jong-un-zeigt-sich-mit-seiner-tochter-in-ski-resort-a-5d4ad4a4-8a86-493c-a52d-df47d67acc43#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T07:47:00+00:00"
+    },
+    {
+      "titel": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T07:31:31+00:00"
+    },
+    {
       "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
       "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T23:53:00+00:00"
+      "veroeffentlicht": "2026-12-26T07:21:56+00:00"
     },
     {
-      "titel": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss",
+      "titel": "Österreich: Wie der frühere Parlamentschef die Wähler gegen sich aufbringt",
+      "link": "https://www.spiegel.de/ausland/oesterreich-wie-der-fruehere-parlamentschef-die-waehler-gegen-sich-aufbringt-a-eea669e3-0139-4b18-a76b-d91546a8304a#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T23:05:00+00:00"
+      "veroeffentlicht": "2026-12-26T07:08:00+00:00"
     },
     {
-      "titel": "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
-      "link": "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T22:40:00+00:00"
+      "titel": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T06:21:22+00:00"
+    },
+    {
+      "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T02:51:34+00:00"
+    },
+    {
+      "titel": "Finnland meldet Luftraumverletzung durch Russland",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T02:51:00+00:00"
+    },
+    {
+      "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T02:50:56+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Kiew nach Weihnachtswaffenruhe wieder unter Beschuss",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-weihnachten-kiew-russland-beschuss-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-26T02:44:01+00:00"
     },
     {
       "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-25T21:40:36+00:00"
-    },
-    {
-      "titel": "Hilary Swank: Oscarpreisträgerin ist wieder Mutter geworden – mit 52",
-      "link": "https://www.spiegel.de/panorama/leute/hilary-swank-oscarpreistraegerin-ist-wieder-mutter-geworden-mit-52-a-4812cf7f-864b-42cb-a4f8-db812a9b74a8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T21:11:00+00:00"
-    },
-    {
-      "titel": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland",
-      "link": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T20:51:00+00:00"
-    },
-    {
-      "titel": "Ozempic verändert Ernährungsgewohnheiten - mit wirtschaftlichen und sozialen Folgen",
-      "link": "https://www.spiegel.de/gesundheit/ernaehrung/ozempic-veraendert-ernaehrungsgewohnheiten-mit-wirtschaftlichen-und-sozialen-folgen-a-4e62d0af-1c4b-421a-841b-f933b913897f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T20:25:00+00:00"
-    },
-    {
-      "titel": "Geiseltalsee: Auto landet im See – ein Toter, zwei Verletzte in Sachsen-Anhalt",
-      "link": "https://www.spiegel.de/panorama/justiz/geiseltalsee-auto-landet-im-see-ein-toter-zwei-verletzte-in-sachsen-anhalt-a-3a32b21d-09ab-4325-83c9-b34e5eb647e3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T19:42:00+00:00"
-    },
-    {
-      "titel": "EU: Sorgenvoller Blick auf viele Wahlen",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T19:21:23+00:00"
-    },
-    {
-      "titel": "Rutger Bregman: »Wir sollten moralisch gierig sein. Und dabei wie Banker und Berater vorgehen«",
-      "link": "https://www.spiegel.de/wirtschaft/rutger-bregman-wir-sollten-moralisch-gierig-sein-und-dabei-wie-banker-und-berater-vorgehen-a-b8bc2095-d7d1-43a0-9def-e4be8148950c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T19:05:00+00:00"
-    },
-    {
-      "titel": "Israel: Gadi Eisenkot trifft Benjamin Netanyahu – regelmäßige Gespräche angekündigt",
-      "link": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T19:04:00+00:00"
-    },
-    {
-      "titel": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-      "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T18:41:30+00:00"
-    },
-    {
-      "titel": "Gender und Serien: Gucken Männer wirklich anderes Fernsehen als Frauen?",
-      "link": "https://www.spiegel.de/kultur/tv/gender-und-serien-gucken-maenner-wirklich-anderes-fernsehen-als-frauen-a-0db56402-75c9-44e3-a06c-213b44bdac29#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-25T18:37:00+00:00"
-    },
-    {
-      "titel": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T18:09:04+00:00"
-    },
-    {
-      "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T16:11:00+00:00"
-    },
-    {
-      "titel": "Kirchen rufen zu mehr Mitgefühl auf",
-      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T16:02:39+00:00"
-    },
-    {
-      "titel": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T14:57:35+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Finnland identifiziert abgeschossenes Flugobjekt als höchstwahrscheinlich russischen Marschflugkörper",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-verstoss-weihnachten-kiew-russland-finnland-marschflugkoerper-li.3597521",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-25T14:49:07+00:00"
-    },
-    {
-      "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T14:09:48+00:00"
     },
     {
       "titel": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
