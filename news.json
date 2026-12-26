@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-26T08:42:02+00:00",
+  "aktualisiert": "2026-12-26T15:19:53+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,118 +7,124 @@
   },
   "meldungen": [
     {
+      "titel": "Premier League: Nicolas Jackson führt Aston Villa zum Sieg gegen Leeds United",
+      "link": "https://www.spiegel.de/sport/fussball/premier-league-nicolas-jackson-fuehrt-aston-villa-zum-sieg-gegen-leeds-united-a-1d43aa60-a3a8-4e39-b8ed-1dc4a71ae21b#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T15:09:00+00:00"
+    },
+    {
+      "titel": "Journalismus im Wandel: »Ich werde mir von meinem Gehalt vermutlich kein Haus leisten können, das nervt« – »In deinem Alter hat bei uns allerdings niemand davon geträumt, ein Haus zu kaufen«",
+      "link": "https://www.spiegel.de/kultur/journalismus-im-wandel-ich-werde-mir-von-meinem-gehalt-vermutlich-kein-haus-leisten-koennen-das-nervt-in-deinem-alter-hat-bei-uns-allerdings-niemand-davon-getraeumt-ein-haus-zu-kaufen-a-6bd1316e-1314-46d5-ad3e-d118937b3f23#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T15:08:00+00:00"
+    },
+    {
+      "titel": "Israel: Mit wüsten Ausschreitungen seiner Anhänger versucht Netanyahu, die neue Regierung in Misskredit zu bringen",
+      "link": "https://www.spiegel.de/ausland/israel-mit-wuesten-ausschreitungen-seiner-anhaenger-versucht-netanyahu-die-neue-regierung-in-misskredit-zu-bringen-a-e5cb9818-9d7d-4c9d-bc07-5f79d721bd65#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T14:40:00+00:00"
+    },
+    {
+      "titel": "Donald Trump und Grönland: Dänisches Staatsgebiet verteidigen, notfalls mit Waffen",
+      "link": "https://www.spiegel.de/ausland/donald-trumps-uebernahmeplaene-fuer-groenland-jetzt-reicht-es-a-c4061b89-9a51-48c8-a8d1-9e0a669e939f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T14:38:00+00:00"
+    },
+    {
+      "titel": "»Borgen« im SPIEGEL-Serienkanon: Diese Serie macht Bock auf Demokratie",
+      "link": "https://www.spiegel.de/kultur/tv/borgen-im-spiegel-serienkanon-diese-serie-macht-bock-auf-demokratie-a-75fb6c36-ce13-422f-b8b3-190e7f099819#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T14:36:00+00:00"
+    },
+    {
+      "titel": "Serienfinale: Sollte man das Ende einer Serie besser meiden?",
+      "link": "https://www.spiegel.de/kultur/tv/serienfinale-sollte-man-das-ende-einer-serie-besser-meiden-a-6a5cbc02-3d57-4e09-9fd2-2f3ee8091ea5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T14:35:00+00:00"
+    },
+    {
+      "titel": "»Tatort« heute aus Köln: »Die guten Leute« im Schnellcheck",
+      "link": "https://www.spiegel.de/kultur/tv/tatort-heute-aus-koeln-die-guten-leute-im-schnellcheck-a-0068f038-2141-49c2-b852-744b178d4140#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T14:12:00+00:00"
+    },
+    {
+      "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T14:06:57+00:00"
+    },
+    {
+      "titel": "Rückführung an Weihnachten: Mutter und vierjährige Tochter wieder in Syrien",
+      "link": "https://www.sueddeutsche.de/muenchen/bundespolizei-syrien-abschiebung-un-kinderrechtsausschuss-muenchen-li.3601336",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-26T13:59:00+00:00"
+    },
+    {
+      "titel": "Proiranische Miliz droht mit Angriff auf US-Botschaft in Bagdad",
+      "link": "https://www.spiegel.de/ausland/pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-a-f32393e3-4aae-495c-aa49-3b105c12b147#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T13:46:00+00:00"
+    },
+    {
+      "titel": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T13:34:54+00:00"
+    },
+    {
+      "titel": "Islamistischer Gefährder in Berlin wieder frei",
+      "link": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T13:26:46+00:00"
+    },
+    {
+      "titel": "Hendrik Wüst: Wer dem Schattenkanzler aus NRW den Weg nach oben ebnet",
+      "link": "https://www.spiegel.de/politik/deutschland/hendrik-wuest-wer-dem-schattenkanzler-aus-nrw-den-weg-nach-oben-ebnet-a-48e3625e-55bf-44de-aeb7-15fd07971598#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-26T13:21:00+00:00"
+    },
+    {
+      "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T12:30:00+00:00"
+    },
+    {
+      "titel": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T12:10:16+00:00"
+    },
+    {
+      "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T11:27:32+00:00"
+    },
+    {
+      "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T09:18:59+00:00"
+    },
+    {
+      "titel": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T09:03:27+00:00"
+    },
+    {
+      "titel": "Krieg in der Ukraine: Nach Ende der Waffenruhe: Russische Luftangriffe auf die Ukraine, Kiew meldet Opfer",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-angriffe-russland-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-26T08:55:00+00:00"
+    },
+    {
       "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
       "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-26T08:38:19+00:00"
-    },
-    {
-      "titel": "Österreich: Starker Schneefall und Lawinengefahr – mehrere Regionen sperren Straßen",
-      "link": "https://www.spiegel.de/ausland/oesterreich-starker-schneefall-und-lawinengefahr-mehrere-regionen-sperren-strassen-a-97574f26-3281-425c-bc50-0e406558a0f6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T08:35:00+00:00"
-    },
-    {
-      "titel": "Lebensmittel retten: Wie Foodsharing gegen die Verschwendung im Einzelhandel hilft",
-      "link": "https://www.spiegel.de/panorama/lebensmittel-retten-wie-foodsharing-gegen-die-verschwendung-im-einzelhandel-hilft-a-7a484183-ac54-4939-aca4-d03606efffcb#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T08:19:00+00:00"
-    },
-    {
-      "titel": "Eine rätselhafte Patientin: Woher kommen die Lähmungen?",
-      "link": "https://www.spiegel.de/gesundheit/diagnose/eine-raetselhafte-patientin-woher-kommen-die-laehmungen-a-30d418f8-9eb6-440b-ae40-6f92aa0d4442#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T08:14:00+00:00"
-    },
-    {
-      "titel": "Neue Routinen entwickeln: Wie wir Gewohnheiten wirklich verändern können",
-      "link": "https://www.spiegel.de/gesundheit/neue-routinen-entwickeln-wie-wir-gewohnheiten-wirklich-veraendern-koennen-a-3bbb0310-fd9e-4c19-8837-c0da94620678#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T08:13:00+00:00"
-    },
-    {
-      "titel": "Rheinberg: Einbrecher scheitern an Sparkasse in Rheinberg",
-      "link": "https://www.spiegel.de/panorama/rheinberg-einbrecher-scheitern-an-sparkasse-in-rheinberg-a-df223ac0-9db5-4528-8efb-364fe6179a4a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T08:07:00+00:00"
-    },
-    {
-      "titel": "News beim SPIEGEL: Diese Eilmeldungen haben Sie 2026 am meisten interessiert",
-      "link": "https://www.spiegel.de/panorama/news-beim-spiegel-diese-eilmeldungen-haben-sie-2026-am-meisten-interessiert-a-66942fd7-ca50-4cf6-ae2a-ddf14b049e3f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T07:55:00+00:00"
-    },
-    {
-      "titel": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-      "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T07:49:44+00:00"
-    },
-    {
-      "titel": "Boko Haram: Terrormiliz tötet im Tschad Dutzende Soldaten",
-      "link": "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T07:47:00+00:00"
-    },
-    {
-      "titel": "Kim Jong Un zeigt sich mit seiner Tochter in Skiresort",
-      "link": "https://www.spiegel.de/ausland/kim-jong-un-zeigt-sich-mit-seiner-tochter-in-ski-resort-a-5d4ad4a4-8a86-493c-a52d-df47d67acc43#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T07:47:00+00:00"
-    },
-    {
-      "titel": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T07:31:31+00:00"
-    },
-    {
-      "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-      "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T07:21:56+00:00"
-    },
-    {
-      "titel": "Österreich: Wie der frühere Parlamentschef die Wähler gegen sich aufbringt",
-      "link": "https://www.spiegel.de/ausland/oesterreich-wie-der-fruehere-parlamentschef-die-waehler-gegen-sich-aufbringt-a-eea669e3-0139-4b18-a76b-d91546a8304a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T07:08:00+00:00"
-    },
-    {
-      "titel": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T06:21:22+00:00"
-    },
-    {
-      "titel": "Chile schließt Kupfermine wegen Umweltzerstörung",
-      "link": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T02:51:34+00:00"
-    },
-    {
-      "titel": "Finnland meldet Luftraumverletzung durch Russland",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T02:51:00+00:00"
-    },
-    {
-      "titel": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T02:50:56+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Kiew nach Weihnachtswaffenruhe wieder unter Beschuss",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-weihnachten-kiew-russland-beschuss-li.3597521",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-26T02:44:01+00:00"
-    },
-    {
-      "titel": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-25T21:40:36+00:00"
     },
     {
       "titel": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
@@ -151,22 +157,16 @@
       "veroeffentlicht": "2026-12-24T12:51:21+00:00"
     },
     {
+      "titel": "Migranten in Deutschland: „Vieles ist alltäglich geworden“",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-gefluechtete-kommunen-integration-li.3592051",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-24T11:22:06+00:00"
+    },
+    {
       "titel": "Streaming: Emily kommt, um zu zerstören",
       "link": "https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-24T08:01:36+00:00"
-    },
-    {
-      "titel": "SZ-Podcast „Deutsch-Amerikanische Freundschaft“: „Dieses Amerika wird verschwinden - und das andere wird bleiben“",
-      "link": "https://www.sueddeutsche.de/politik/sz-podcast-deutsch-amerikanische-freundschaft-dieses-amerika-wird-verschwinden-und-das-andere-wird-bleiben-li.3600437",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-24T06:40:00+00:00"
-    },
-    {
-      "titel": "Frank-Walter Steinmeier: „Unsere Demokratie ist stärker, als manche glauben“",
-      "link": "https://www.sueddeutsche.de/politik/bundespraesident-steinmeier-weihnachtsansprache-li.3600550",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-23T23:01:00+00:00"
     }
   ]
 }
