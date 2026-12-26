@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-26T10:40:27+00:00",
+  "aktualisiert": "2026-12-26T16:41:27+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
       "titel": "Unwetter in Deutschland",
-      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+      "link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
       "quelle": "Tagesschau",
       "icon": "⛈️"
     },
     {
-      "rang": 2,
-      "titel": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
       "rang": 3,
-      "titel": "Japans Winzer wollen klimaresistente Weine produzieren",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "titel": "Finnland meldet Luftraumverletzung durch Russland",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
       "quelle": "Tagesschau",
-      "icon": "🔎"
+      "icon": "🌍"
     }
   ]
 }
