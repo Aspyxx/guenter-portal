@@ -1,11 +1,107 @@
 {
-  "aktualisiert": "2026-12-27T02:36:45+00:00",
+  "aktualisiert": "2026-12-27T09:28:46+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Markus Söder: Geldstrafe für Tomatenwurf auf CSU-Chef",
+      "link": "https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef-a-1c84ee3f-bb43-45ac-8b74-8fe05b3015cd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T09:18:00+00:00"
+    },
+    {
+      "titel": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T09:13:39+00:00"
+    },
+    {
+      "titel": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T08:56:13+00:00"
+    },
+    {
+      "titel": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T08:30:00+00:00"
+    },
+    {
+      "titel": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
+      "link": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T07:50:00+00:00"
+    },
+    {
+      "titel": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T07:45:16+00:00"
+    },
+    {
+      "titel": "ARD-Doku über Uli Hoeneß: Menschenfreund und Steuerhinterzieher, Wüterich und Charmeur",
+      "link": "https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T07:25:00+00:00"
+    },
+    {
+      "titel": "Geldanlage: »Von einer Blase zu sprechen wäre absurd. Die Ausgangslage für ETF-Investoren ist gut«",
+      "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T07:16:00+00:00"
+    },
+    {
+      "titel": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+      "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T07:16:00+00:00"
+    },
+    {
+      "titel": "Saint Petersburg in Florida: Drei Kinder und eine Frau erstochen",
+      "link": "https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T07:11:00+00:00"
+    },
+    {
+      "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T06:58:19+00:00"
+    },
+    {
+      "titel": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
+      "link": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T06:39:00+00:00"
+    },
+    {
+      "titel": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
+      "link": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T06:18:00+00:00"
+    },
+    {
+      "titel": "USA: Demokraten warnen Trump vor Angriff auf Kuba",
+      "link": "https://www.sueddeutsche.de/politik/militaer-drohungen-kriegsschiffe-rhetorik-demokraten-krieg-havanna-kongress-li.3601479",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-27T05:15:16+00:00"
+    },
+    {
+      "titel": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T04:03:54+00:00"
+    },
+    {
+      "titel": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T03:51:34+00:00"
+    },
     {
       "titel": "Erneut Proteste gegen Regierung in Israel",
       "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
@@ -25,106 +121,16 @@
       "veroeffentlicht": "2026-12-27T01:19:18+00:00"
     },
     {
-      "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T23:53:19+00:00"
-    },
-    {
-      "titel": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
-      "link": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T22:03:00+00:00"
-    },
-    {
       "titel": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-26T21:57:52+00:00"
     },
     {
-      "titel": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
-      "link": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T21:07:00+00:00"
-    },
-    {
-      "titel": "Marokko: Rapper Maes festgenommen – Verwicklung in Auftragsmorde in Frankreich?",
-      "link": "https://www.spiegel.de/panorama/justiz/marokko-rapper-maes-festgenommen-verwicklung-in-auftragsmorde-in-frankreich-a-7e82bab5-db03-4a6b-91c9-0916c95cf562#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T20:43:00+00:00"
-    },
-    {
-      "titel": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
-      "link": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T20:31:00+00:00"
-    },
-    {
-      "titel": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
-      "link": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T20:12:00+00:00"
-    },
-    {
-      "titel": "Berlin: Räuber zwingen Autofahrer mit Pistole aus seinem Wagen",
-      "link": "https://www.spiegel.de/panorama/justiz/berlin-raeuber-zwingen-autofahrer-mit-pistole-aus-seinem-wagen-a-b6310c49-8e9b-4718-bf85-2cf83780b73e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T20:05:00+00:00"
-    },
-    {
       "titel": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-26T19:56:00+00:00"
-    },
-    {
-      "titel": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
-      "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T19:45:20+00:00"
-    },
-    {
-      "titel": "Gaza: Mindestens zehn Menschen bei israelischen Angriffen getötet",
-      "link": "https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T19:44:00+00:00"
-    },
-    {
-      "titel": "Selenskyj warnt vor neuen russischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T19:15:12+00:00"
-    },
-    {
-      "titel": "Mexiko: 1,2 Tonnen Kokain im Pazifik sichergestellt – Wert 15 Millionen Euro",
-      "link": "https://www.spiegel.de/ausland/mexiko-1-2-tonnen-kokain-im-pazifik-sichergestellt-wert-15-millionen-euro-a-db6a3a90-80f6-4c48-9bdc-541b7e359fd7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T19:01:00+00:00"
-    },
-    {
-      "titel": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber",
-      "link": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-26T18:59:00+00:00"
-    },
-    {
-      "titel": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-      "link": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T17:01:02+00:00"
-    },
-    {
-      "titel": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T16:43:58+00:00"
-    },
-    {
-      "titel": "Diese Änderungen kommen 2027 auf Versicherte zu",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T16:33:47+00:00"
     },
     {
       "titel": "Rückführung von syrischer Mutter und Tochter: Das ist an Zynismus kaum zu überbieten",
@@ -161,12 +167,6 @@
       "link": "https://www.sueddeutsche.de/bayern/ilse-aigner-weihnachtsansprache-bundespraesidentin-csu-2026-li.3600607",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-24T15:00:29+00:00"
-    },
-    {
-      "titel": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
-      "link": "https://www.sueddeutsche.de/muenchen/muenchen-transit-mutter-tochter-syrien-li.3601016",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-24T12:51:21+00:00"
     }
   ]
 }
