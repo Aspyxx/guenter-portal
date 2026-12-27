@@ -1,11 +1,95 @@
 {
-  "aktualisiert": "2026-12-27T16:39:35+00:00",
+  "aktualisiert": "2026-12-27T21:03:59+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "China: Star-Podcasterin Zhuge Yiyang über den Westen, die Gen Z und KI",
+      "link": "https://www.spiegel.de/ausland/china-star-podcasterin-zhuge-yiyang-ueber-den-westen-die-gen-z-und-ki-a-b8e67c10-9448-4d3d-adc4-77aa49535b23#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T20:25:00+00:00"
+    },
+    {
+      "titel": "Reichenbach in Sachsen: Junger Mann steigt betrunken bei Seniorin ein und schläft auf ihrem Sofa",
+      "link": "https://www.spiegel.de/panorama/reichenbach-in-sachsen-junger-mann-steigt-betrunken-bei-seniorin-ein-und-schlaeft-auf-ihrem-sofa-a-f79e275c-1c14-4806-b5a1-d4e3d31140e5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T20:21:00+00:00"
+    },
+    {
+      "titel": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T20:12:12+00:00"
+    },
+    {
+      "titel": "Frankreich: Sechsjährige stirbt nach Sturz aus Karussell",
+      "link": "https://www.spiegel.de/panorama/frankreich-sechsjaehrige-stirbt-nach-sturz-aus-karussell-a-da8b4c6b-381b-4e0c-8b9d-b9764abdc4b1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T19:54:00+00:00"
+    },
+    {
+      "titel": "Mosambik: 34 Menschen von Islamisten enthauptet",
+      "link": "https://www.spiegel.de/ausland/mosambik-34-menschen-von-islamisten-enthauptet-a-79ac866a-e756-498f-90fb-dfe35602bc39#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T19:52:00+00:00"
+    },
+    {
+      "titel": "Frank Ocean veröffentlicht neuen Weihnachtssong »Sorry I'm always late«",
+      "link": "https://www.spiegel.de/kultur/musik/frank-ocean-veroeffentlicht-neuen-weihnachtssong-sorry-im-always-late-a-f335c9ea-27d3-49b1-8c50-0cb809989134#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T19:24:00+00:00"
+    },
+    {
+      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T19:19:57+00:00"
+    },
+    {
+      "titel": "USA: Eine Demokratin und eine Republikanerin kämpfen gegen KI-Datenzentren",
+      "link": "https://www.spiegel.de/ausland/usa-eine-demokratin-und-eine-republikanerin-kaempfen-gegen-ki-datenzentren-a-bc6e814c-216d-43db-b7c8-1ed0e12fb05f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T19:03:00+00:00"
+    },
+    {
+      "titel": "Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?",
+      "link": "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T18:59:00+00:00"
+    },
+    {
+      "titel": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T18:56:23+00:00"
+    },
+    {
+      "titel": "Iran-Krieg offenbart Schwächen des US-Militärs – die China ausnutzen könnte",
+      "link": "https://www.spiegel.de/ausland/iran-krieg-offenbart-schwaechen-des-us-militaers-die-china-ausnutzen-koennte-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T18:48:00+00:00"
+    },
+    {
+      "titel": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T18:14:03+00:00"
+    },
+    {
+      "titel": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T18:13:00+00:00"
+    },
+    {
+      "titel": "Kuba: US-Politiker warnen vor möglichem Militäreinsatz",
+      "link": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T18:07:00+00:00"
+    },
     {
       "titel": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
       "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
@@ -17,18 +101,6 @@
       "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-27T16:10:27+00:00"
-    },
-    {
-      "titel": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
-      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T16:03:38+00:00"
-    },
-    {
-      "titel": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
-      "link": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T16:00:00+00:00"
     },
     {
       "titel": "Krieg in der Ukraine: Selenskij: Ukraine greift Russland erstmals nur mit eigenen Raketen an",
@@ -43,76 +115,16 @@
       "veroeffentlicht": "2026-12-27T15:52:15+00:00"
     },
     {
-      "titel": "»Tatort«-Finale heute aus Wien: »Dann sind wir Helden« im Schnellcheck",
-      "link": "https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck-a-da02852b-4a79-4e62-8f76-e791559d9c79#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T15:49:00+00:00"
-    },
-    {
-      "titel": "Karin Hanczewski fürchtet, dass Rollenbilder im TV wieder enger werden",
-      "link": "https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T15:44:00+00:00"
-    },
-    {
-      "titel": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
-      "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T15:40:00+00:00"
-    },
-    {
-      "titel": "Friedrich Merz: Meinungsforscher sieht Kurs des Kanzlers als Treiber für AfD-Aufstieg",
-      "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T15:34:00+00:00"
-    },
-    {
-      "titel": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T15:19:49+00:00"
-    },
-    {
       "titel": "Noch schnell tanken vor dem Jahreswechsel?",
       "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-27T14:45:22+00:00"
     },
     {
-      "titel": "Wolfram Weimer: Ärger um Kulturpolitik und die Frage nach Kunst und Freiheit",
-      "link": "https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T14:31:00+00:00"
-    },
-    {
-      "titel": "Jeffrey Epstein: Bill Gates, Bill Clinton, Donald Trump - alle wollten zu ihm",
-      "link": "https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T14:27:00+00:00"
-    },
-    {
-      "titel": "Frühgeburt – zwischen Leben und Tod: »Das Herz des Jungen hat einfach weitergeschlagen«",
-      "link": "https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T14:24:00+00:00"
-    },
-    {
-      "titel": "Eiskunstlauf: Tatjana Tarassowa – russische Trainerin mit 79 Jahren tot",
-      "link": "https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T14:23:00+00:00"
-    },
-    {
       "titel": "Ukraine: Unfriedliche Weihnachten in Kiew und Charkiw",
       "link": "https://www.sueddeutsche.de/politik/ukraine-russland-weihnachten-gebrochene-waffenruhe-li.3601558",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-27T14:11:12+00:00"
-    },
-    {
-      "titel": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T13:59:27+00:00"
     },
     {
       "titel": "Doku-Serie über Uli Hoeneß: Was alles in ein Leben passt",
@@ -127,12 +139,6 @@
       "veroeffentlicht": "2026-12-27T13:19:20+00:00"
     },
     {
-      "titel": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T13:09:00+00:00"
-    },
-    {
       "titel": "Sicherheitspolitik in Europa: Der OSZE gelingt ein spektakulärer Durchbruch",
       "link": "https://www.sueddeutsche.de/politik/osze-ukraine-russland-trump-sicherheit-europa-li.3586919",
       "quelle": "Süddeutsche",
@@ -145,10 +151,10 @@
       "veroeffentlicht": "2026-12-27T12:49:15+00:00"
     },
     {
-      "titel": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T12:38:43+00:00"
+      "titel": "Kino: Regenbogen, Glitzer … geil!",
+      "link": "https://www.sueddeutsche.de/kultur/rezension-tipp-kino-kinder-empfehlung-marc-uwe-kling-li.3585929",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-27T12:34:49+00:00"
     },
     {
       "titel": "USA: Trump will den Regime Change auf Kuba erzwingen",
@@ -161,12 +167,6 @@
       "link": "https://www.sueddeutsche.de/panorama/promi-news-chelsea-clinton-hillary-clinton-kreml-koenig-charles-aaron-taylor-johnson-li.3601525",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-27T11:20:16+00:00"
-    },
-    {
-      "titel": "London: Es stinkt und bröselt am Big Ben",
-      "link": "https://www.sueddeutsche.de/wirtschaft/palace-of-westminster-renovierung-grossbritannien-london-big-ben-li.3596076",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-27T11:02:26+00:00"
     }
   ]
 }
