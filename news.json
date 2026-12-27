@@ -1,11 +1,35 @@
 {
-  "aktualisiert": "2026-12-26T23:06:34+00:00",
+  "aktualisiert": "2026-12-27T02:36:45+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Erneut Proteste gegen Regierung in Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T01:54:06+00:00"
+    },
+    {
+      "titel": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T01:45:48+00:00"
+    },
+    {
+      "titel": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-handelsstreit-kuba-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-27T01:19:18+00:00"
+    },
+    {
+      "titel": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-26T23:53:19+00:00"
+    },
     {
       "titel": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
       "link": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
@@ -23,12 +47,6 @@
       "link": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-26T21:07:00+00:00"
-    },
-    {
-      "titel": "Erneut Proteste gegen Regierung in Israel",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T21:00:34+00:00"
     },
     {
       "titel": "Marokko: Rapper Maes festgenommen – Verwicklung in Auftragsmorde in Frankreich?",
@@ -109,12 +127,6 @@
       "veroeffentlicht": "2026-12-26T16:33:47+00:00"
     },
     {
-      "titel": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T15:45:43+00:00"
-    },
-    {
       "titel": "Rückführung von syrischer Mutter und Tochter: Das ist an Zynismus kaum zu überbieten",
       "link": "https://www.sueddeutsche.de/meinung/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-bundesregierung-zynismus-kommentar-li.3601303",
       "quelle": "Süddeutsche",
@@ -127,22 +139,10 @@
       "veroeffentlicht": "2026-12-26T13:59:00+00:00"
     },
     {
-      "titel": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-26T13:34:54+00:00"
-    },
-    {
       "titel": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
       "link": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-25T14:04:21+00:00"
-    },
-    {
-      "titel": "USA: USA erhöhen den Druck auf Kuba",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-xi-jinping-handelsstreit-kuba-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-25T03:30:16+00:00"
     },
     {
       "titel": "Kirche: Papst: Friede von Weihnachten soll sich in der Welt ausbreiten",
