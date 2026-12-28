@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-28T02:28:08+00:00",
+  "aktualisiert": "2026-12-28T10:05:44+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Polizei Gelsenkirchen",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
-      "rang": 2,
-      "titel": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "titel": "Mehr Produktion erwartet - mit weniger Jobs",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
-      "rang": 3,
-      "titel": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
-      "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "rang": 2,
+      "titel": "++ Havanna kritisiert \"Verstoß gegen Völkerrecht\" ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
       "quelle": "Tagesschau",
-      "icon": "📈"
+      "icon": "🌍"
+    },
+    {
+      "rang": 3,
+      "titel": "US-Militär hat laut Trump Ziele in Kuba angegriffen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🌍"
     }
   ]
 }
