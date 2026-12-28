@@ -1,11 +1,35 @@
 {
-  "aktualisiert": "2026-12-27T21:03:59+00:00",
+  "aktualisiert": "2026-12-28T01:10:28+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+      "link": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-28T00:29:00+00:00"
+    },
+    {
+      "titel": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-27T23:36:34+00:00"
+    },
+    {
+      "titel": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft",
+      "link": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T23:24:00+00:00"
+    },
+    {
+      "titel": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn",
+      "link": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-27T21:18:00+00:00"
+    },
     {
       "titel": "China: Star-Podcasterin Zhuge Yiyang über den Westen, die Gen Z und KI",
       "link": "https://www.spiegel.de/ausland/china-star-podcasterin-zhuge-yiyang-ueber-den-westen-die-gen-z-und-ki-a-b8e67c10-9448-4d3d-adc4-77aa49535b23#ref=rss",
@@ -31,7 +55,7 @@
       "veroeffentlicht": "2026-12-27T19:54:00+00:00"
     },
     {
-      "titel": "Mosambik: 34 Menschen von Islamisten enthauptet",
+      "titel": "Mosambik: 34 Christen von Islamisten enthauptet",
       "link": "https://www.spiegel.de/ausland/mosambik-34-menschen-von-islamisten-enthauptet-a-79ac866a-e756-498f-90fb-dfe35602bc39#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-27T19:52:00+00:00"
@@ -55,22 +79,10 @@
       "veroeffentlicht": "2026-12-27T19:03:00+00:00"
     },
     {
-      "titel": "Sam Altman: Baut der OpenAI-Chef seine Ranch in Kalifornien zu einer Doomsday-Festung um?",
-      "link": "https://www.spiegel.de/wirtschaft/sam-altman-baut-der-openai-chef-seine-ranch-in-kalifornien-zu-einer-doomsday-festung-um-a-9219d756-b1e1-473a-9519-5705702c5fa6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T18:59:00+00:00"
-    },
-    {
       "titel": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
       "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-27T18:56:23+00:00"
-    },
-    {
-      "titel": "Iran-Krieg offenbart Schwächen des US-Militärs – die China ausnutzen könnte",
-      "link": "https://www.spiegel.de/ausland/iran-krieg-offenbart-schwaechen-des-us-militaers-die-china-ausnutzen-koennte-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T18:48:00+00:00"
     },
     {
       "titel": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
@@ -83,12 +95,6 @@
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-27T18:13:00+00:00"
-    },
-    {
-      "titel": "Kuba: US-Politiker warnen vor möglichem Militäreinsatz",
-      "link": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-27T18:07:00+00:00"
     },
     {
       "titel": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
@@ -113,12 +119,6 @@
       "link": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-27T15:52:15+00:00"
-    },
-    {
-      "titel": "Noch schnell tanken vor dem Jahreswechsel?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-27T14:45:22+00:00"
     },
     {
       "titel": "Ukraine: Unfriedliche Weihnachten in Kiew und Charkiw",
