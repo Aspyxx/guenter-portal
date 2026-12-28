@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-27T22:41:24+00:00",
+  "aktualisiert": "2026-12-28T02:28:08+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+      "titel": "Polizei Gelsenkirchen",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🔎"
+    },
+    {
+      "rang": 2,
+      "titel": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
       "quelle": "Tagesschau",
       "icon": "🏛️"
     },
     {
-      "rang": 2,
-      "titel": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
       "rang": 3,
-      "titel": "Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+      "titel": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+      "link": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
       "quelle": "Tagesschau",
-      "icon": "🔎"
+      "icon": "📈"
     }
   ]
 }
