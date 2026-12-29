@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2026-12-29T11:22:42+00:00",
+  "aktualisiert": "2026-12-29T18:57:27+00:00",
   "themen": [
     {
       "rang": 1,
+      "titel": "++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🌍"
+    },
+    {
+      "rang": 2,
+      "titel": "Was läuft bei der Rente falsch?",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+      "quelle": "Tagesschau",
+      "icon": "📈"
+    },
+    {
+      "rang": 3,
       "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
       "link": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
-    },
-    {
-      "rang": 2,
-      "titel": "++ Grüne fordern klare Position von Kanzler Merz ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🏛️"
-    },
-    {
-      "rang": 3,
-      "titel": "Deutsche Aktien trotzen den Unsicherheiten",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-      "quelle": "Tagesschau",
-      "icon": "📈"
     }
   ]
 }
