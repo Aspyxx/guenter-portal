@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-29T02:28:23+00:00",
+  "aktualisiert": "2026-12-29T10:02:45+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,52 +7,130 @@
   },
   "meldungen": [
     {
-      "titel": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
-      "link": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss",
+      "titel": "Andrea Nahles fordert Wohnheimplätze, um schlechte Ausbildungsquote zu verbessern",
+      "link": "https://www.spiegel.de/start/andrea-nahles-fordert-wohnheimplaetze-um-schlechte-ausbildungsquote-zu-verbessern-a-b10ff5c4-c8cf-4f47-a74e-bafd22c69505#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T02:17:00+00:00"
+      "veroeffentlicht": "2026-12-29T09:50:00+00:00"
     },
     {
-      "titel": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T02:13:04+00:00"
-    },
-    {
-      "titel": "Kein leichtes Jahr für die britische Königsfamilie",
-      "link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T01:52:48+00:00"
-    },
-    {
-      "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
-      "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T01:33:06+00:00"
-    },
-    {
-      "titel": "Klimakatastrophen sollen 2026 mindestens 136 Milliarden Dollar gekostet haben",
-      "link": "https://www.spiegel.de/wissenschaft/klimakatastrophen-sollen-2026-mindestens-136-milliarden-dollar-gekostet-haben-a-4a64d158-2143-47ab-9c00-fb0304d309e9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T01:03:00+00:00"
-    },
-    {
-      "titel": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+      "titel": "Liveblog: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T00:59:00+00:00"
+      "veroeffentlicht": "2026-12-29T09:48:08+00:00"
     },
     {
-      "titel": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
-      "link": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss",
+      "titel": "Humanoide Roboter: Wie Rossmann mit einem teuren Testroboter experimentiert",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/humanoide-roboter-wie-rossmann-mit-einem-teuren-testroboter-experimentiert-a-9cbd9da3-5c4b-4cb3-b73b-9324428b8a81#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T23:19:00+00:00"
+      "veroeffentlicht": "2026-12-29T09:46:00+00:00"
     },
     {
-      "titel": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-28T22:12:21+00:00"
+      "veroeffentlicht": "2026-12-29T09:33:37+00:00"
+    },
+    {
+      "titel": "Liveblog zu US-Angriff: ++ USA verschärfen Reisewarnung für Kuba ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T09:29:43+00:00"
+    },
+    {
+      "titel": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T09:23:29+00:00"
+    },
+    {
+      "titel": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
+      "link": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T09:23:00+00:00"
+    },
+    {
+      "titel": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T09:20:23+00:00"
+    },
+    {
+      "titel": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T09:16:03+00:00"
+    },
+    {
+      "titel": "Handelsbilanz: Deutschlands Defizit mit China erreicht Rekordwert",
+      "link": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T09:12:00+00:00"
+    },
+    {
+      "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T09:04:04+00:00"
+    },
+    {
+      "titel": "Schnellschach-WM: Magnus Carlsen verpasst Titel – Pranav Venkatesh trumphiert",
+      "link": "https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T09:04:00+00:00"
+    },
+    {
+      "titel": "Elizabeth Debicki: Warum die Schauspielerin Angst hatte, Brad Pitt zu ohrfeigen",
+      "link": "https://www.spiegel.de/panorama/leute/elizabeth-debicki-warum-die-schauspielerin-angst-hatte-brad-pitt-zu-ohrfeigen-a-ed68fc90-60f1-4915-af4c-57d074db5faf#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T08:56:00+00:00"
+    },
+    {
+      "titel": "Serbien: Politologe erklärt, wie Präsident Radomir Saičić tickt",
+      "link": "https://www.spiegel.de/ausland/serbien-politologe-erklaert-wie-praesident-radomir-saicic-tickt-a-cfa531e9-100e-49a1-86ea-5ce395d4b569#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T08:44:00+00:00"
+    },
+    {
+      "titel": "Schottland: Desaster von Eyemouth 1881 - Der Sturm machte 73 Frauen zu Witwen",
+      "link": "https://www.spiegel.de/geschichte/schottland-desaster-von-eyemouth-1881-der-sturm-machte-73-frauen-zu-witwen-a-6cc6da55-0672-4deb-89f0-56ca32f518bb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T08:23:00+00:00"
+    },
+    {
+      "titel": "Mobilität: Was sich 2027 für Autofahrer und Reisende ändert",
+      "link": "https://www.sueddeutsche.de/auto/auto-reisen-aenderungen-2027-spritpreisdeckel-deutschlandticket-fuehrerschein-li.3579710",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-29T08:13:05+00:00"
+    },
+    {
+      "titel": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T07:58:31+00:00"
+    },
+    {
+      "titel": "Kuba: Nach dem Angriff der Amerikaner wächst der Druck auf Verhandlungen",
+      "link": "https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-29T07:54:00+00:00"
+    },
+    {
+      "titel": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-spd-kanzlerwahl-geheime-abstimmung-li.3600890",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-29T06:37:46+00:00"
+    },
+    {
+      "titel": "In welchen Ländern privates Böllern an Silvester verboten ist",
+      "link": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-29T06:36:44+00:00"
+    },
+    {
+      "titel": "Angriff auf Kuba: Kongress lädt Rubio nach Kuba-Angriff vor",
+      "link": "https://www.sueddeutsche.de/politik/kuba-angriff-usa-trump-kongress-rubio-hegseth-li.3602161",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-29T02:33:37+00:00"
     },
     {
       "titel": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
@@ -61,52 +139,16 @@
       "veroeffentlicht": "2026-12-28T21:32:54+00:00"
     },
     {
-      "titel": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
-      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T21:24:00+00:00"
+      "titel": "Weltmeistertrainer Luis de la Fuente: „Ich dachte: Wie gut wir das gemacht haben, verdammt!“",
+      "link": "https://www.sueddeutsche.de/sport/luis-de-la-fuente-spanische-nationalmannschaft-wm-wetmeister-interview-li.3592362",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-28T21:24:48+00:00"
     },
     {
-      "titel": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
-      "link": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T21:14:00+00:00"
-    },
-    {
-      "titel": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
-      "link": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T20:30:00+00:00"
-    },
-    {
-      "titel": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht",
-      "link": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T19:32:00+00:00"
-    },
-    {
-      "titel": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
-      "link": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T19:25:00+00:00"
-    },
-    {
-      "titel": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
-      "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-28T19:02:28+00:00"
-    },
-    {
-      "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-      "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-28T18:57:36+00:00"
-    },
-    {
-      "titel": "Libyen: Khalifa Haftar lässt Sohn Saddam als neuen Oberbefehlshaber im Osten des Landes vereidigen",
-      "link": "https://www.spiegel.de/ausland/libyen-khalifa-haftar-laesst-sohn-saddam-als-neuen-oberbefehlshaber-im-osten-des-landes-vereidigen-a-93cf89fa-2ba5-471f-b66c-9800eeb1cc29#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-28T18:53:00+00:00"
+      "titel": "US-Angriff: „Kuba war nie eine Gefahr für die USA und kann auch keine sein“",
+      "link": "https://www.sueddeutsche.de/kultur/kuba-interview-rainer-schultz-trump-li.3602117",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-28T20:25:59+00:00"
     },
     {
       "titel": "Kuba: „Wir brauchen nicht noch eine internationale Krise“: Reaktionen auf Trumps Militärschlag",
@@ -125,48 +167,6 @@
       "link": "https://www.sueddeutsche.de/kultur/havana-lyceum-orchestra-kuba-usa-angriff-li.3602191",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-28T17:26:47+00:00"
-    },
-    {
-      "titel": "Kommission soll sich mit Krawallen in Israel befassen",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-28T17:22:16+00:00"
-    },
-    {
-      "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-28T17:15:45+00:00"
-    },
-    {
-      "titel": "Attacke auf Militäranlagen: Die USA greifen Kuba an",
-      "link": "https://www.sueddeutsche.de/politik/usa-angriff-havanna-kuba-li.3601827",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-28T16:10:00+00:00"
-    },
-    {
-      "titel": "Krieg in der Ukraine: Finnland: Putin räumt Eindringen russischer Rakete in Luftraum ein",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-luftraum-rakete-russland-putin-li.3597521",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-28T15:56:15+00:00"
-    },
-    {
-      "titel": "Podcast: „Auf den Punkt“: US-Militärschlag gegen Kuba: Eskalation mit Ankündigung",
-      "link": "https://www.sueddeutsche.de/politik/podcast-nachrichten-auf-den-punkt-kuba-usa-angriff-trump-li.3601845",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-28T15:37:14+00:00"
-    },
-    {
-      "titel": "Europa: Serbien steht nun auf der richtigen Seite? Von wegen",
-      "link": "https://www.sueddeutsche.de/meinung/serbien-saicic-regierungsbildung-soskic-russland-eu-kommentar-li.3600083",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-28T14:54:41+00:00"
-    },
-    {
-      "titel": "Kulturpolitik: Gauckeltasche, im Ernst?",
-      "link": "https://www.sueddeutsche.de/kultur/wolfram-weimer-literatur-grimmelshausen-li.3602125",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-28T14:36:48+00:00"
     }
   ]
 }
