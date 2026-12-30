@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-30T03:46:01+00:00",
+  "aktualisiert": "2026-12-30T11:55:17+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,124 +7,142 @@
   },
   "meldungen": [
     {
-      "titel": "Liveblog: ++ Fünfte Person tot geborgen ++",
+      "titel": "Hans Sigl hat keine Probleme mit dem Altern, die Branche vielleicht schon",
+      "link": "https://www.spiegel.de/panorama/leute/hans-sigl-hat-keine-probleme-mit-dem-altern-die-branche-vielleicht-schon-a-35315866-0402-49c8-abd3-3c09276925c5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:54:00+00:00"
+    },
+    {
+      "titel": "Luca de Meo: Gucci-Konzernchef zieht über seine besten Kunden her",
+      "link": "https://www.spiegel.de/wirtschaft/luca-de-meo-gucci-konzernchef-zieht-ueber-seine-besten-kunden-her-a-bbacbf14-7315-4498-bcdb-92969fabb47a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:52:00+00:00"
+    },
+    {
+      "titel": "Liveblog zu US-Angriff: ++ Papst ruft zu Gesprächen zwischen USA und Kuba auf ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T11:45:51+00:00"
+    },
+    {
+      "titel": "Weltbevölkerung: Auf der Erde leben jetzt geschätzt 8,34 Milliarden Menschen",
+      "link": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:40:00+00:00"
+    },
+    {
+      "titel": "Kalifornien: US-Wetterdienst warnt vor Unwettern zum Jahreswechsel",
+      "link": "https://www.spiegel.de/panorama/kalifornien-us-wetterdienst-warnt-vor-unwettern-zum-jahreswechsel-a-ea314b0f-66de-4eb7-a293-84000757a25e#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:38:00+00:00"
+    },
+    {
+      "titel": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
+      "link": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T11:35:41+00:00"
+    },
+    {
+      "titel": "Feuerwerk: Experten rechnen mit Feinstaub-Rekord in der Silvesternacht",
+      "link": "https://www.spiegel.de/wissenschaft/medizin/feuerwerk-experten-rechnen-mit-feinstaub-rekord-in-der-silvesternacht-a-92e2b159-03e4-4cde-af20-d602f9516f86#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:34:00+00:00"
+    },
+    {
+      "titel": "Liveblog zu Leverkusen: ++ Letzte vermisste Person tot geborgen ++",
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T03:12:00+00:00"
+      "veroeffentlicht": "2026-12-30T11:27:00+00:00"
     },
     {
-      "titel": "USA: Kritik im UN-Sicherheitsrat an USA wegen des Angriffs auf Kuba",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852",
+      "titel": "Wien: Michael Ludwig verurteilt mutmaßlichen Brandanschlag auf SPÖ-Parteizentrale",
+      "link": "https://www.spiegel.de/panorama/wien-michael-ludwig-verurteilt-mutmasslichen-brandanschlag-auf-spoe-parteizentrale-a-47b3b17c-de36-4f64-b54c-295456072bde#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:26:00+00:00"
+    },
+    {
+      "titel": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T11:18:37+00:00"
+    },
+    {
+      "titel": "Calw: Einkaufszentrum wegen verdächtigen Geruchs geräumt",
+      "link": "https://www.spiegel.de/panorama/calw-einkaufszentrum-wegen-verdaechtigen-geruchs-geraeumt-a-25817f76-1850-46ac-8911-619d9c9e9f32#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:14:00+00:00"
+    },
+    {
+      "titel": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+      "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T11:08:00+00:00"
+    },
+    {
+      "titel": "Noriaki Kasai will »für immer Skispringer bleiben«",
+      "link": "https://www.spiegel.de/sport/noriaki-kasai-will-fuer-immer-skispringer-bleiben-a-b19b631b-a78b-4cab-bd4d-4a5d9bcfb033#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:07:00+00:00"
+    },
+    {
+      "titel": "Sachsen-Anhalt: Boris Pistorius brachte geheimen Militärplan vor Regierungsübernahme der AfD in Sicherheit",
+      "link": "https://www.spiegel.de/politik/sachsen-anhalt-pistorius-brachte-geheimen-militaerplan-vor-regierungsuebernahme-der-afd-in-sicherheit-a-2e8c66b0-8080-4da6-bbf2-19a70120be12#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T11:03:00+00:00"
+    },
+    {
+      "titel": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T10:37:48+00:00"
+    },
+    {
+      "titel": "Terrorverdacht: Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden",
+      "link": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-30T03:09:29+00:00"
+      "veroeffentlicht": "2026-12-30T10:01:18+00:00"
     },
     {
-      "titel": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
-      "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "titel": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T02:49:12+00:00"
+      "veroeffentlicht": "2026-12-30T09:23:36+00:00"
     },
     {
-      "titel": "Marco Rubio verhandelt – und will Kuba wählen lassen",
-      "link": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T02:44:00+00:00"
-    },
-    {
-      "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "titel": "Marktbericht: DAX startet kleinen Endspurt",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T01:23:57+00:00"
+      "veroeffentlicht": "2026-12-30T08:58:05+00:00"
     },
     {
-      "titel": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "titel": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+      "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T00:39:41+00:00"
+      "veroeffentlicht": "2026-12-30T08:20:38+00:00"
     },
     {
-      "titel": "Kim Jong Un verurteilt US-Angriff auf Kuba und spricht über »gute Gefühle« für Donald Trump",
-      "link": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T00:39:00+00:00"
+      "titel": "US-Angriff auf Havanna: Für „little Marco“ könnte in Kuba ein Traum wahr werden",
+      "link": "https://www.sueddeutsche.de/politik/usa-rubio-trump-kuba-li.3602468",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-30T08:20:00+00:00"
     },
     {
-      "titel": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
-      "link": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T23:35:00+00:00"
+      "titel": "Krieg in der Ukraine: Kurz vor Feuerpause: Toter und Verletzte bei Angriffen auf die Ukraine",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-30T08:06:21+00:00"
     },
     {
-      "titel": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
-      "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T23:05:20+00:00"
+      "titel": "USA: Rubio: Wollen keine Herrschaft über Kuba",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-30T06:01:39+00:00"
     },
     {
-      "titel": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-      "link": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T20:58:00+00:00"
-    },
-    {
-      "titel": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T20:35:10+00:00"
-    },
-    {
-      "titel": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T20:24:21+00:00"
-    },
-    {
-      "titel": "Wetter an Silvester: Regen, Sturm und Gewitter im Norden prognostiziert",
-      "link": "https://www.spiegel.de/panorama/wetter-an-silvester-regen-sturm-und-gewitter-im-norden-prognostiziert-a-8d309cf0-233c-48f1-b4a5-e1b7e8a78d8f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T20:22:00+00:00"
-    },
-    {
-      "titel": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
-      "link": "https://www.spiegel.de/ausland/unicef-2027-werden-rund-200-millionen-kinder-humanitaere-hilfe-brauchen-a-0dd010f2-e9e5-4ba4-a578-1a312ff631ff#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:53:00+00:00"
-    },
-    {
-      "titel": "Kuba-News: Umfrage in den USA – Mehrheit lehnt Angriff auf Kuba ab",
-      "link": "https://www.spiegel.de/ausland/kuba-news-donald-trump-ueberlegte-offenbar-raul-castro-von-spezialkommando-entfuehren-zu-lassen-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:39:00+00:00"
-    },
-    {
-      "titel": "Kuba: Was Donald Trump mit dem Angriff bezweckt und was er für Havanna bedeutet - Podcast",
-      "link": "https://www.spiegel.de/ausland/kuba-was-donald-trump-mit-dem-angriff-bezweckt-und-was-er-fuer-havanna-bedeutet-podcast-a-40f56697-28ec-4a25-ad1f-f1574c0e5010#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:35:00+00:00"
-    },
-    {
-      "titel": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?",
-      "link": "https://www.spiegel.de/ausland/kuba-donald-trump-will-havanna-gefuegig-machen-aber-wer-regiert-dort-ueberhaupt-a-2827eeea-725c-4eae-a786-feb9bbd7f1b3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:33:00+00:00"
-    },
-    {
-      "titel": "Hauseinsturz: Ermittlungen gegen 56-jährigen Bewohner in Leverkusen",
+      "titel": "Unglück in Leverkusen: Weitere Tote aus eingestürztem Haus geborgen",
       "link": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T19:19:17+00:00"
-    },
-    {
-      "titel": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T18:25:24+00:00"
-    },
-    {
-      "titel": "Unbekannte stehlen Gedenktafel für zerstörte Synagoge in Cottbus",
-      "link": "https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T18:18:50+00:00"
+      "veroeffentlicht": "2026-12-30T04:19:44+00:00"
     },
     {
       "titel": "Landkreis Augsburg: Erster Vogelgrippe-Verdacht der Saison in Legehennenbetrieb",
@@ -145,28 +163,10 @@
       "veroeffentlicht": "2026-12-29T14:18:46+00:00"
     },
     {
-      "titel": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
-      "link": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-frauen-kommentar-li.3602452",
+      "titel": "Premier League: Klopps Erben",
+      "link": "https://www.sueddeutsche.de/sport/premier-league-fussball-deutsche-trainer-klopp-farke-jaissle-huerzeler-rose-li.3602147",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T14:11:48+00:00"
-    },
-    {
-      "titel": "Ladies & Gentlemen: Stilhelden des Jahres 2026",
-      "link": "https://www.sueddeutsche.de/leben/celine-dion-david-sedaris-mode-stil-2026-li.3600381",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "titel": "US-Angriff: Trump kann den Hafen von Havanna zerstören. Aber nicht das Völkerrecht",
-      "link": "https://www.sueddeutsche.de/meinung/kommentar-trump-kuba-voelkerrecht-usa-li.3602225",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T13:43:07+00:00"
-    },
-    {
-      "titel": "Flusswärmepumpen: Wie man mit einem Fluss ganze Städte heizen kann",
-      "link": "https://www.sueddeutsche.de/wissen/flusswaermepumpe-waermewende-li.3602582",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T13:21:23+00:00"
+      "veroeffentlicht": "2026-12-29T14:14:37+00:00"
     }
   ]
 }
