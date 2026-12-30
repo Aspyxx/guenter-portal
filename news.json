@@ -1,11 +1,53 @@
 {
-  "aktualisiert": "2026-12-29T23:41:35+00:00",
+  "aktualisiert": "2026-12-30T03:46:01+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
     "Süddeutsche": 9
   },
   "meldungen": [
+    {
+      "titel": "Liveblog: ++ Fünfte Person tot geborgen ++",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T03:12:00+00:00"
+    },
+    {
+      "titel": "USA: Kritik im UN-Sicherheitsrat an USA wegen des Angriffs auf Kuba",
+      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-30T03:09:29+00:00"
+    },
+    {
+      "titel": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T02:49:12+00:00"
+    },
+    {
+      "titel": "Marco Rubio verhandelt – und will Kuba wählen lassen",
+      "link": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T02:44:00+00:00"
+    },
+    {
+      "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T01:23:57+00:00"
+    },
+    {
+      "titel": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-30T00:39:41+00:00"
+    },
+    {
+      "titel": "Kim Jong Un verurteilt US-Angriff auf Kuba und spricht über »gute Gefühle« für Donald Trump",
+      "link": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-30T00:39:00+00:00"
+    },
     {
       "titel": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
       "link": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
@@ -17,18 +59,6 @@
       "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-29T23:05:20+00:00"
-    },
-    {
-      "titel": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T22:05:00+00:00"
-    },
-    {
-      "titel": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T21:59:03+00:00"
     },
     {
       "titel": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
@@ -79,18 +109,6 @@
       "veroeffentlicht": "2026-12-29T19:33:00+00:00"
     },
     {
-      "titel": "Spanien: 2026 mehr als 5700 Migranten auf dem Weg in das EU-Land gestorben",
-      "link": "https://www.spiegel.de/ausland/spanien-2026-mehr-als-5700-migranten-auf-dem-weg-in-das-eu-land-gestorben-a-5dc80fc4-1016-4471-b96b-8cd5ee857ed9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:21:00+00:00"
-    },
-    {
-      "titel": "Eventim: Linke fordert Verbot dynamischer Ticketpreise",
-      "link": "https://www.spiegel.de/politik/deutschland/eventim-linke-fordert-verbot-dynamischer-ticketpreise-a-f291b18d-235b-411f-982c-029ff7db61cf#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-29T19:20:00+00:00"
-    },
-    {
       "titel": "Hauseinsturz: Ermittlungen gegen 56-jährigen Bewohner in Leverkusen",
       "link": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
       "quelle": "Süddeutsche",
@@ -113,24 +131,6 @@
       "link": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-29T17:56:02+00:00"
-    },
-    {
-      "titel": "Marktbericht: Jahresendrally im DAX geht langsamer weiter",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T17:43:26+00:00"
-    },
-    {
-      "titel": "Wie Weidel und Höcke sich annäherten",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-29T16:04:43+00:00"
-    },
-    {
-      "titel": "USA: UN-Sicherheitsrat berät nach Angriff der USA auf Kuba",
-      "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-29T15:57:18+00:00"
     },
     {
       "titel": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
