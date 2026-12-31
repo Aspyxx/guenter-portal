@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2026-12-31T01:26:21+00:00",
+  "aktualisiert": "2026-12-31T08:09:28+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Ölpreise und KI geben die Richtung vor",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🌍"
-    },
-    {
-      "rang": 2,
-      "titel": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+      "titel": "Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
       "quelle": "Tagesschau",
       "icon": "📈"
     },
     {
+      "rang": 2,
+      "titel": "Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+      "quelle": "Tagesschau",
+      "icon": "🌍"
+    },
+    {
       "rang": 3,
-      "titel": "Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-      "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+      "titel": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
+      "link": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
