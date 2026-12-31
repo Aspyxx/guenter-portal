@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-31T00:40:24+00:00",
+  "aktualisiert": "2026-12-31T07:26:20+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,22 +7,88 @@
   },
   "meldungen": [
     {
-      "titel": "Nick Park: Macher von »Wallace und Gromit« wird zum Ritter geschlagen",
-      "link": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss",
+      "titel": "Sport-Quiz 2026: Wer gewann sechsmal Olympiagold, welche deutschen Fußballer scheiterten vom Punkt?",
+      "link": "https://www.spiegel.de/sport/fussball/sport-quiz-2026-wer-gewann-sechsmal-olympiagold-welche-deutschen-fussballer-scheiterten-vom-punkt-a-1ea41cee-4224-4f01-a0e6-cc130c7519cc#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T00:06:00+00:00"
+      "veroeffentlicht": "2026-12-31T07:19:00+00:00"
+    },
+    {
+      "titel": "Rüstung: Start-up Uforce sucht Partner in der Autoindustrie",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/ruestung-start-up-uforce-sucht-partner-in-der-autoindustrie-a-c47f6771-db45-4656-807a-35b95af7b81a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T06:09:00+00:00"
+    },
+    {
+      "titel": "Flughafen Paderborn: Silvester für 350 Hunde ohne Feuerwerk und Böller",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/flughafen-paderborn-silvester-fuer-350-hunde-ohne-feuerwerk-und-boeller-a-29ac9882-8ba5-4790-86c8-ec5b3a6b03a9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T06:03:00+00:00"
+    },
+    {
+      "titel": "Schlafstörung: Kann ich meine Einschlafprobleme im Schlafretreat lösen?",
+      "link": "https://www.spiegel.de/gesundheit/schlafstoerung-kann-ich-meine-einschlafprobleme-im-schlafretreat-loesen-a-8c6b8adc-b1e1-4fb6-9b8d-2ea1e2923185#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T06:01:00+00:00"
+    },
+    {
+      "titel": "Mode-Trends: Warum Windelhose und Kittelschürze die Gemüter spalteten",
+      "link": "https://www.spiegel.de/stil/mode-trends-warum-windelhose-und-kittelschuerze-die-gemueter-spalteten-a-fd1cd41b-7bf6-49b7-a6e2-61800d43e053#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T05:21:00+00:00"
+    },
+    {
+      "titel": "US-Angriff auf Havanna: Warum ein freies Kuba für Außenminister Marco Rubio so wichtig ist",
+      "link": "https://www.spiegel.de/ausland/us-angriff-auf-havanna-warum-ein-freies-kuba-fuer-aussenminister-marco-rubio-so-wichtig-ist-a-ce5f8a83-e43e-461a-a5b6-75099cc683d6#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T05:15:00+00:00"
+    },
+    {
+      "titel": "Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
+      "link": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T05:11:00+00:00"
+    },
+    {
+      "titel": "Lebenszufriedenheit: Sind Sie glücklicher als andere Deutsche?",
+      "link": "https://www.spiegel.de/gesundheit/lebenszufriedenheit-sind-sie-gluecklicher-als-andere-deutsche-a-15f458d7-81e0-4ce9-9bf2-7d4b785ba9b8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T04:30:00+00:00"
+    },
+    {
+      "titel": "Optimismus: Strategien, wie wir glücklicher und gesünder werden",
+      "link": "https://www.spiegel.de/gesundheit/optimismus-strategien-wie-wir-gluecklicher-und-gesuender-werden-a-14ebb624-76e9-4560-9df1-0e39b944fc86#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T04:30:00+00:00"
+    },
+    {
+      "titel": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
+      "link": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-31T04:25:46+00:00"
+    },
+    {
+      "titel": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-31T04:10:29+00:00"
+    },
+    {
+      "titel": "AfD-Ministerpräsident: Siegmund bittet um eine „faire Chance“ und wirbt für mehr Kinder",
+      "link": "https://www.sueddeutsche.de/politik/ulrich-siegmund-neujahrsansprache-sachsen-anhalt-afd-ministerpraesident-li.3602846",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-31T03:19:01+00:00"
+    },
+    {
+      "titel": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2026-12-31T02:44:43+00:00"
     },
     {
       "titel": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
       "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-31T00:03:17+00:00"
-    },
-    {
-      "titel": "Brasilien: Keine Haftverkürzung für Ex-Präsident Jair Bolsonaro",
-      "link": "https://www.spiegel.de/ausland/brasilien-keine-haftverkuerzung-fuer-ex-praesident-jair-bolsonaro-a-d4500705-964b-4148-9197-a4d7eaeea78a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T23:22:00+00:00"
     },
     {
       "titel": "Jahreswechsel: Beim Joggen und beim Regieren: Die Ziele sollten realistisch sein",
@@ -37,28 +103,10 @@
       "veroeffentlicht": "2026-12-30T23:11:01+00:00"
     },
     {
-      "titel": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
-      "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T23:07:00+00:00"
-    },
-    {
       "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
       "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-30T23:00:35+00:00"
-    },
-    {
-      "titel": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
-      "link": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T22:26:00+00:00"
-    },
-    {
-      "titel": "Kuba: Verbleib von Regierungskritiker Manuel Cuesta Morúa unklar - Papst mahnt Dialog an",
-      "link": "https://www.spiegel.de/ausland/kuba-verbleib-von-regierungskritiker-manuel-cuesta-morua-unklar-papst-mahnt-dialog-an-a-8671c035-c4dc-419e-bd84-b48d9e73cec9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T22:09:00+00:00"
     },
     {
       "titel": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
@@ -67,14 +115,8 @@
       "veroeffentlicht": "2026-12-30T21:38:30+00:00"
     },
     {
-      "titel": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
-      "link": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T21:35:00+00:00"
-    },
-    {
       "titel": "Krieg in der Ukraine: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-feuerpause-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-30T21:33:58+00:00"
     },
@@ -83,24 +125,6 @@
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-30T21:17:57+00:00"
-    },
-    {
-      "titel": "Uno: Mehr als 4400 Tote und Vermisste bei Bootsfluchten",
-      "link": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T21:16:00+00:00"
-    },
-    {
-      "titel": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion",
-      "link": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T20:58:00+00:00"
-    },
-    {
-      "titel": "Crans-Montana: Wie Arthurs Mutter ein Jahr nach der Katastrophe trauert",
-      "link": "https://www.spiegel.de/ausland/crans-montana-wie-arthurs-mutter-ein-jahr-nach-der-katastrophe-trauert-a-a855c91a-1d7f-468e-a14b-c609a3a9a486#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-30T19:59:00+00:00"
     },
     {
       "titel": "Garmisch-Partenkirchen: Falsche Ausrüstung: Jugendliche von der Zugspitze gerettet",
@@ -121,24 +145,6 @@
       "veroeffentlicht": "2026-12-30T18:35:56+00:00"
     },
     {
-      "titel": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-      "link": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T18:32:46+00:00"
-    },
-    {
-      "titel": "Gucci-Chefs sprechen abfällig über Kundschaft",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T18:21:58+00:00"
-    },
-    {
-      "titel": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-30T18:09:00+00:00"
-    },
-    {
       "titel": "Streit um den Deutschlandtakt: München – Ingolstadt: Woran der Bahnausbau scheitern könnte",
       "link": "https://www.sueddeutsche.de/muenchen/muenchen-ingolstadt-flughafen-deutsche-bahn-fernverkehr-li.3602875",
       "quelle": "Süddeutsche",
@@ -151,22 +157,16 @@
       "veroeffentlicht": "2026-12-30T14:57:06+00:00"
     },
     {
+      "titel": "ARD und ZDF: Diese Programme fallen jetzt weg",
+      "link": "https://www.sueddeutsche.de/medien/jahreswechsel-diese-programme-fallen-weg-bei-ard-zdf-li.3602906",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2026-12-30T14:41:01+00:00"
+    },
+    {
       "titel": "Benzinpreis: „Unterm Strich bleiben uns im Kraftstoffgeschäft wenige Cent pro Liter“",
       "link": "https://www.sueddeutsche.de/muenchen/fuerstenfeldbruck/spritpreisdeckel-tankstellen-allguth-energiekosten-interview-li.3597293",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-30T14:30:00+00:00"
-    },
-    {
-      "titel": "Vierschanzentournee: Die Deutschen springen nur noch um die goldene Bockwurst",
-      "link": "https://www.sueddeutsche.de/sport/vierschanzentournee-obsterstdorf-auftakt-skispringen-krise-deutsche-trainer-kritik-li.3602893",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-30T14:19:40+00:00"
-    },
-    {
-      "titel": "Ski alpin: Emma Aicher hat Probleme, die sich nicht mit Kantendruck beheben lassen",
-      "link": "https://www.sueddeutsche.de/sport/emma-aicher-ausgeschieden-ski-krise-weltcup-li.3602877",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-30T14:13:51+00:00"
     }
   ]
 }
