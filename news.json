@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-01T02:45:38+00:00",
+  "aktualisiert": "2027-01-01T11:10:00+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,130 +7,142 @@
   },
   "meldungen": [
     {
+      "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T11:00:49+00:00"
+    },
+    {
+      "titel": "USA: Kaliforniens höchstes Gericht blockiert Umwandlung von 382 Todesurteilen",
+      "link": "https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen-a-0f59caaa-65e8-4616-8e7c-402b981e898d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T10:59:00+00:00"
+    },
+    {
+      "titel": "Einsatzgeschehen an Silvester: 31-Jähriger stirbt durch eigene Kugelbombe",
+      "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T10:58:00+00:00"
+    },
+    {
       "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
       "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T02:38:49+00:00"
+      "veroeffentlicht": "2027-01-01T10:52:49+00:00"
     },
     {
-      "titel": "Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027",
-      "link": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss",
+      "titel": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+      "link": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T02:26:00+00:00"
+      "veroeffentlicht": "2027-01-01T10:40:00+00:00"
     },
     {
-      "titel": "Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
-      "link": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+      "titel": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
+      "link": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T02:25:00+00:00"
+      "veroeffentlicht": "2027-01-01T10:29:00+00:00"
     },
     {
-      "titel": "Einsatzgeschehen an Silvester: Deutschland feiert überwiegend friedlich ins neue Jahr – mehrere Festnahmen",
-      "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+      "titel": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+      "link": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T10:20:00+00:00"
+    },
+    {
+      "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+      "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T09:10:58+00:00"
+    },
+    {
+      "titel": "Großbritannien: Wer heute noch nicht 18 Jahre alt ist, wird in Großbritannien niemals Zigaretten kaufen dürfen",
+      "link": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T09:09:00+00:00"
+    },
+    {
+      "titel": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+      "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T08:49:42+00:00"
+    },
+    {
+      "titel": "Bundespolitik: Tankrabatt vorbei – Preissprung an den Zapfsäulen",
+      "link": "https://www.sueddeutsche.de/politik/bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T01:12:57+00:00"
+      "veroeffentlicht": "2027-01-01T08:48:07+00:00"
     },
     {
-      "titel": "7 Fragen, die 2027 über unsere Welt entscheiden",
-      "link": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss",
+      "titel": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
+      "link": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T23:02:00+00:00"
+      "veroeffentlicht": "2027-01-01T08:43:00+00:00"
     },
     {
-      "titel": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
-      "link": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T22:49:00+00:00"
+      "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T08:26:28+00:00"
     },
     {
-      "titel": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu Boobie Ike",
-      "link": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
+      "titel": "Kalifornien: Heftige Unwetter – Neujahrsparade verschoben",
+      "link": "https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T22:45:00+00:00"
+      "veroeffentlicht": "2027-01-01T08:12:00+00:00"
+    },
+    {
+      "titel": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+      "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T08:01:21+00:00"
+    },
+    {
+      "titel": "Vorsätze 2027: Mehr Sport, gesünder essen – welche Ziele lassen sich wirklich umsetzen?",
+      "link": "https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T07:52:00+00:00"
+    },
+    {
+      "titel": "Donald Trump: US-Präsident erwartet Ausreise der Castro-Familie aus Kuba",
+      "link": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T07:46:00+00:00"
+    },
+    {
+      "titel": "tagesschau live: So finden Sie unsere Live-Nachrichten",
+      "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T07:14:52+00:00"
+    },
+    {
+      "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T06:59:00+00:00"
+    },
+    {
+      "titel": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T06:42:01+00:00"
     },
     {
       "titel": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
       "link": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T22:40:40+00:00"
+      "veroeffentlicht": "2027-01-01T05:50:26+00:00"
     },
     {
-      "titel": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
-      "link": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T21:58:00+00:00"
-    },
-    {
-      "titel": "Pakistan: Dutzende Tote bei Kämpfen in Belutschistan und Khyber Pakhtunkhwa",
-      "link": "https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T20:48:00+00:00"
-    },
-    {
-      "titel": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
-      "link": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T20:14:00+00:00"
-    },
-    {
-      "titel": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
-      "link": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T19:58:00+00:00"
+      "titel": "Lawine in Kaschmir: Das verschüttete Dorf",
+      "link": "https://www.sueddeutsche.de/panorama/schnee-lawine-katastrophe-kaschmir-pakistan-armee-li.3603371",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T03:06:59+00:00"
     },
     {
       "titel": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-31T19:27:21+00:00"
-    },
-    {
-      "titel": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T19:18:26+00:00"
-    },
-    {
-      "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T17:07:55+00:00"
-    },
-    {
-      "titel": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-      "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T17:03:11+00:00"
-    },
-    {
-      "titel": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T16:49:39+00:00"
-    },
-    {
-      "titel": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T16:26:13+00:00"
-    },
-    {
-      "titel": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T15:47:30+00:00"
-    },
-    {
-      "titel": "Diese positiven Trends brachte 2026",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T15:29:34+00:00"
-    },
-    {
-      "titel": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T15:01:00+00:00"
     },
     {
       "titel": "Ein letztes Mal High Noon an der Zapfsäule: Deutschland jagt den Tankrabatt",
@@ -155,18 +167,6 @@
       "link": "https://www.sueddeutsche.de/bayern/kommunalwahlen-bayern-csu-soeder-freie-waehler-aiwanger-quiz-2026-stichwahl-li.3603156",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-31T11:09:22+00:00"
-    },
-    {
-      "titel": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
-      "link": "https://www.sueddeutsche.de/panorama/indien-kaschmir-lawine-tote-vermisste-li.3603314",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T11:05:02+00:00"
-    },
-    {
-      "titel": "Nachruf: Die Schauspielerin Gudrun Ritter ist tot",
-      "link": "https://www.sueddeutsche.de/kultur/monika-ritter-tot-schauspielerin-film-theater-ddr-li.3603266",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T09:18:11+00:00"
     }
   ]
 }
