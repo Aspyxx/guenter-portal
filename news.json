@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-01T11:10:00+00:00",
+  "aktualisiert": "2027-01-01T18:52:47+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,166 +7,166 @@
   },
   "meldungen": [
     {
-      "titel": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+      "titel": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:41:00+00:00"
+    },
+    {
+      "titel": "Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
+      "link": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T18:40:01+00:00"
+    },
+    {
+      "titel": "Silvester in Deutschland: Tote bei Böllerunfällen und Angriffe auf Einsatzkräfte",
+      "link": "https://www.spiegel.de/panorama/silvester-in-deutschland-tote-bei-boellerunfaellen-und-angriffe-auf-einsatzkraefte-a-9b018bfb-0078-41bd-b693-c1fcc457f10a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:31:00+00:00"
+    },
+    {
+      "titel": "Skispringen: Windchaos beim Neujahrsspringen – Wellinger setzt Hoffnungszeichen",
+      "link": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:23:00+00:00"
+    },
+    {
+      "titel": "Brandenburg: Dienstleister des Landtags offenbar Ziel von Cyberangriff",
+      "link": "https://www.spiegel.de/panorama/brandenburg-dienstleister-des-landtags-offenbar-ziel-von-cyberangriff-a-a666e139-8c78-435c-a2d7-c946de14d663#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:21:00+00:00"
+    },
+    {
+      "titel": "Leberzirrhose: Was schützt die Leber vor Alkoholschäden?",
+      "link": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:14:00+00:00"
+    },
+    {
+      "titel": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
+      "link": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T18:02:00+00:00"
+    },
+    {
+      "titel": "Neujahrsschwimmen: Fotos aus der ganzen Welt",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/neujahrsschwimmen-fotos-aus-der-ganzen-welt-a-a0be2355-9cde-4d7c-a006-d288fbdc04f1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T17:52:00+00:00"
+    },
+    {
+      "titel": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T17:45:53+00:00"
+    },
+    {
+      "titel": "Debatte über Böllerverbot auch zu Neujahr",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T17:38:20+00:00"
+    },
+    {
+      "titel": "Beziehung: Amira Aly kann sich bei ihrem Partner nicht entschuldigen",
+      "link": "https://www.spiegel.de/panorama/leute/beziehung-amira-aly-kann-sich-bei-ihrem-partner-nicht-entschuldigen-a-4192104c-214f-468a-b28f-ff3ba2fe8161#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T16:58:00+00:00"
+    },
+    {
+      "titel": "Portugals Könige im Mittelalter: Die verhängnisvolle Liebe von Prinz Pedro zu Inês",
+      "link": "https://www.spiegel.de/geschichte/portugals-koenige-im-mittelalter-die-verhaengnisvolle-liebe-von-prinz-pedro-zu-ines-a-6cb11e33-50ad-44ac-84df-8a1924d7fe3d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T16:42:00+00:00"
+    },
+    {
+      "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+      "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T16:09:13+00:00"
+    },
+    {
+      "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
       "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T11:00:49+00:00"
+      "veroeffentlicht": "2027-01-01T15:46:07+00:00"
     },
     {
-      "titel": "USA: Kaliforniens höchstes Gericht blockiert Umwandlung von 382 Todesurteilen",
-      "link": "https://www.spiegel.de/ausland/usa-kaliforniens-hoechstes-gericht-blockiert-umwandlung-von-382-todesurteilen-a-0f59caaa-65e8-4616-8e7c-402b981e898d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T10:59:00+00:00"
+      "titel": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T15:20:02+00:00"
     },
     {
-      "titel": "Einsatzgeschehen an Silvester: 31-Jähriger stirbt durch eigene Kugelbombe",
-      "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+      "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+      "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T14:54:06+00:00"
+    },
+    {
+      "titel": "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T10:58:00+00:00"
+      "veroeffentlicht": "2027-01-01T14:48:40+00:00"
     },
     {
       "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
       "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T10:52:49+00:00"
+      "veroeffentlicht": "2027-01-01T14:06:00+00:00"
     },
     {
-      "titel": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
-      "link": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T10:40:00+00:00"
-    },
-    {
-      "titel": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
-      "link": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T10:29:00+00:00"
-    },
-    {
-      "titel": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
-      "link": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T10:20:00+00:00"
-    },
-    {
-      "titel": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
-      "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T09:10:58+00:00"
-    },
-    {
-      "titel": "Großbritannien: Wer heute noch nicht 18 Jahre alt ist, wird in Großbritannien niemals Zigaretten kaufen dürfen",
-      "link": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T09:09:00+00:00"
-    },
-    {
-      "titel": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
-      "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T08:49:42+00:00"
-    },
-    {
-      "titel": "Bundespolitik: Tankrabatt vorbei – Preissprung an den Zapfsäulen",
-      "link": "https://www.sueddeutsche.de/politik/bundesregierung-tankrabatt-spritpreise-preissprung-li.3600890",
+      "titel": "Leverkusen: Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
+      "link": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T08:48:07+00:00"
-    },
-    {
-      "titel": "Wirtschaft fordert Jahr der Reformen von Merz-Regierung",
-      "link": "https://www.spiegel.de/wirtschaft/wirtschaft-fordert-jahr-der-reformen-von-merz-regierung-a-9aa410d3-605a-42cc-92a1-94edf269aea6#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T08:43:00+00:00"
-    },
-    {
-      "titel": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
-      "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T08:26:28+00:00"
-    },
-    {
-      "titel": "Kalifornien: Heftige Unwetter – Neujahrsparade verschoben",
-      "link": "https://www.spiegel.de/panorama/kalifornien-heftige-unwetter-neujahrsparade-verschoben-a-2e846507-de81-4c08-9260-29f923c28bbc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T08:12:00+00:00"
-    },
-    {
-      "titel": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T08:01:21+00:00"
-    },
-    {
-      "titel": "Vorsätze 2027: Mehr Sport, gesünder essen – welche Ziele lassen sich wirklich umsetzen?",
-      "link": "https://www.spiegel.de/psychologie/vorsaetze-2027-mehr-sport-gesuender-essen-welche-ziele-lassen-sich-wirklich-umsetzen-a-35103607-be0d-4b5a-bced-1458374528b8#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T07:52:00+00:00"
-    },
-    {
-      "titel": "Donald Trump: US-Präsident erwartet Ausreise der Castro-Familie aus Kuba",
-      "link": "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T07:46:00+00:00"
+      "veroeffentlicht": "2027-01-01T13:55:45+00:00"
     },
     {
       "titel": "tagesschau live: So finden Sie unsere Live-Nachrichten",
       "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T07:14:52+00:00"
+      "veroeffentlicht": "2027-01-01T13:44:51+00:00"
     },
     {
-      "titel": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+      "titel": "Explosion in Leverkusen: „Ein Wahnsinn, alles“",
+      "link": "https://www.sueddeutsche.de/panorama/leverkusen-alkenrath-explosion-beziehungstat-ermittlungen-li.3603394",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T13:36:52+00:00"
+    },
+    {
+      "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T06:59:00+00:00"
+      "veroeffentlicht": "2027-01-01T13:35:37+00:00"
     },
     {
-      "titel": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T06:42:01+00:00"
-    },
-    {
-      "titel": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
-      "link": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
+      "titel": "Anna-Fay Scharfenberg: Sie schenkt den deutschen Skispringern neue Hoffnung",
+      "link": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T05:50:26+00:00"
+      "veroeffentlicht": "2027-01-01T13:13:08+00:00"
     },
     {
-      "titel": "Lawine in Kaschmir: Das verschüttete Dorf",
-      "link": "https://www.sueddeutsche.de/panorama/schnee-lawine-katastrophe-kaschmir-pakistan-armee-li.3603371",
+      "titel": "Deutsche Bahn: Ein neues Zeitalter im deutschen Fernverkehr",
+      "link": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-italo-flixtrain-fernverkehr-ice-li.3596045",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T03:06:59+00:00"
+      "veroeffentlicht": "2027-01-01T12:47:37+00:00"
     },
     {
-      "titel": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
-      "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
+      "titel": "Deutsche Bahn: „Ich würde den Job immer wieder antreten“",
+      "link": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-probleme-ziele-2027-li.3589867",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T19:27:21+00:00"
+      "veroeffentlicht": "2027-01-01T12:47:13+00:00"
     },
     {
-      "titel": "Ein letztes Mal High Noon an der Zapfsäule: Deutschland jagt den Tankrabatt",
-      "link": "https://www.sueddeutsche.de/muenchen/landkreismuenchen/tankrabatt-tankstellen-benzinpreis-spritpreis-muenchen-li.3603050",
+      "titel": "Glosse: Das Streiflicht: Stellen wir 2027 doch einfach den Ton ab",
+      "link": "https://www.sueddeutsche.de/politik/streiflicht-berti-vogts-moenchengladbach-fernsehen-ton-aus-li.3603274",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T13:57:39+00:00"
+      "veroeffentlicht": "2027-01-01T12:03:18+00:00"
     },
     {
-      "titel": "Israel: „Ihr könnt weinen, so viel ihr wollt. Ihr seid Kinder von Arabern“",
-      "link": "https://www.sueddeutsche.de/politik/israel-gewalt-arabische-buerger-gadi-eisenkot-benjamin-netanjahu-li.3601652",
+      "titel": "Künstliche Intelligenz: Ist da drin jemand?",
+      "link": "https://www.sueddeutsche.de/kultur/bewusstsein-risiken-david-chalmers-daniel-dennett-openai-claude-li.3593207",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T12:58:44+00:00"
-    },
-    {
-      "titel": "Gesundheit: Erkältungswelle zum Jahreswechel – was Ärzte raten",
-      "link": "https://www.sueddeutsche.de/muenchen/erkaeltungswelle-muenchen-influenza-corona-atemwegserkrankungen-li.3603136",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T11:28:51+00:00"
-    },
-    {
-      "titel": "Quiz zu den Kommunalwahlen in Bayern: Wer gewann mit nur einer Stimme Vorsprung?",
-      "link": "https://www.sueddeutsche.de/bayern/kommunalwahlen-bayern-csu-soeder-freie-waehler-aiwanger-quiz-2026-stichwahl-li.3603156",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T11:09:22+00:00"
+      "veroeffentlicht": "2027-01-01T11:58:50+00:00"
     }
   ]
 }
