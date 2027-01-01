@@ -1,24 +1,24 @@
 {
-  "aktualisiert": "2027-01-01T10:28:46+00:00",
+  "aktualisiert": "2027-01-01T18:23:19+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "EU verbietet Importe von russischem Flüssiggas",
-      "link": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+      "titel": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+      "quelle": "Tagesschau",
+      "icon": "🌍"
+    },
+    {
+      "rang": 2,
+      "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     },
     {
-      "rang": 2,
-      "titel": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
-      "quelle": "Tagesschau",
-      "icon": "🔥"
-    },
-    {
       "rang": 3,
-      "titel": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
-      "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+      "titel": "Mindestlohn auf 14,60 Euro gestiegen",
+      "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
     }
