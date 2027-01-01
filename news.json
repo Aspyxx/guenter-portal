@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2026-12-31T21:52:37+00:00",
+  "aktualisiert": "2027-01-01T02:45:38+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,22 +7,64 @@
   },
   "meldungen": [
     {
+      "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T02:38:49+00:00"
+    },
+    {
+      "titel": "Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027",
+      "link": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T02:26:00+00:00"
+    },
+    {
+      "titel": "Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
+      "link": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T02:25:00+00:00"
+    },
+    {
+      "titel": "Einsatzgeschehen an Silvester: Deutschland feiert überwiegend friedlich ins neue Jahr – mehrere Festnahmen",
+      "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T01:12:57+00:00"
+    },
+    {
+      "titel": "7 Fragen, die 2027 über unsere Welt entscheiden",
+      "link": "https://www.spiegel.de/ausland/7-fragen-die-2027-ueber-unsere-welt-entscheiden-a-a1e37d21-7335-4ae3-acae-08a4426602b1#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T23:02:00+00:00"
+    },
+    {
+      "titel": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
+      "link": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T22:49:00+00:00"
+    },
+    {
+      "titel": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu Boobie Ike",
+      "link": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T22:45:00+00:00"
+    },
+    {
       "titel": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
       "link": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T21:34:36+00:00"
+      "veroeffentlicht": "2026-12-31T22:40:40+00:00"
+    },
+    {
+      "titel": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
+      "link": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2026-12-31T21:58:00+00:00"
     },
     {
       "titel": "Pakistan: Dutzende Tote bei Kämpfen in Belutschistan und Khyber Pakhtunkhwa",
       "link": "https://www.spiegel.de/ausland/pakistan-dutzende-tote-bei-kaempfen-in-belutschistan-und-khyber-pakhtunkhwa-a-de261487-ceb5-4b00-bbc3-81ea5c6812f7#ref=rss",
       "quelle": "SPIEGEL",
       "veroeffentlicht": "2026-12-31T20:48:00+00:00"
-    },
-    {
-      "titel": "Einsatzgeschehen an Silvester: Spritprobleme bei Feuerwehr – Engpässe an Tankstellen",
-      "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-tankstellen-2027-li.3603424",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2026-12-31T20:17:14+00:00"
     },
     {
       "titel": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
@@ -37,7 +79,7 @@
       "veroeffentlicht": "2026-12-31T19:58:00+00:00"
     },
     {
-      "titel": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause",
+      "titel": "Krieg in der Ukraine: Kiew meldet viele Verstöße gegen Feuerpause und drei Tote",
       "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-angriffe-feuerpause-bruch-russland-li.3597521",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2026-12-31T19:27:21+00:00"
@@ -47,42 +89,6 @@
       "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-31T19:18:26+00:00"
-    },
-    {
-      "titel": "Drohnenshowpilot werden: Jonas Kern erzählt, wie aus einer Silvesteridee ein Unternehmen entstand",
-      "link": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T19:06:00+00:00"
-    },
-    {
-      "titel": "António Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
-      "link": "https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T18:36:00+00:00"
-    },
-    {
-      "titel": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
-      "link": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T18:12:00+00:00"
-    },
-    {
-      "titel": "Vierschanzentournee: Newcomerin Anna-Fay Scharfenberg begeistert mit Rang drei",
-      "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T18:02:00+00:00"
-    },
-    {
-      "titel": "Frankreich: Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert",
-      "link": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T17:38:00+00:00"
-    },
-    {
-      "titel": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos«",
-      "link": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2026-12-31T17:10:00+00:00"
     },
     {
       "titel": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
@@ -125,12 +131,6 @@
       "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2026-12-31T15:01:00+00:00"
-    },
-    {
-      "titel": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2026-12-31T14:25:33+00:00"
     },
     {
       "titel": "Ein letztes Mal High Noon an der Zapfsäule: Deutschland jagt den Tankrabatt",
