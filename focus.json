@@ -1,26 +1,26 @@
 {
-  "aktualisiert": "2027-01-02T10:55:49+00:00",
+  "aktualisiert": "2027-01-02T17:12:05+00:00",
   "themen": [
     {
       "rang": 1,
-      "titel": "Deutsche fußballnationalmannschaft",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
-      "quelle": "Tagesschau",
-      "icon": "🔎"
-    },
-    {
-      "rang": 2,
-      "titel": "Aktuelle Informationen und Hintergründe zu den Angriffen",
-      "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+      "titel": "++ Zypern bittet um Hilfe bei Flugabwehr ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
       "quelle": "Tagesschau",
       "icon": "🌍"
     },
     {
-      "rang": 3,
-      "titel": "Starke Vorbehalte gegen Deutschland und die EU",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+      "rang": 2,
+      "titel": "CSU will härtere Strafen und ein Kopftuchverbot",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
       "quelle": "Tagesschau",
       "icon": "🔎"
+    },
+    {
+      "rang": 3,
+      "titel": "Trump will vollständigen Sieg über Teheran",
+      "link": "https://www.tagesschau.de/ausland/usa-iran-reaktionen-102.html",
+      "quelle": "Tagesschau",
+      "icon": "🌍"
     }
   ]
 }
