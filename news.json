@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-01T18:52:47+00:00",
+  "aktualisiert": "2027-01-02T00:44:31+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,52 +7,100 @@
   },
   "meldungen": [
     {
-      "titel": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-sechs-tote-trotz-silvesterwaffenruhe-a-c37793bb-ecd6-4c32-a588-b45df14fc9df#ref=rss",
+      "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T00:37:17+00:00"
+    },
+    {
+      "titel": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
+      "link": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:41:00+00:00"
+      "veroeffentlicht": "2027-01-02T00:26:00+00:00"
+    },
+    {
+      "titel": "Krieg in Nahost: USA und Israel greifen Iran an",
+      "link": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T00:21:53+00:00"
+    },
+    {
+      "titel": "USA und Israel greifen Iran an",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T00:02:49+00:00"
+    },
+    {
+      "titel": "USA und Israel greifen Iran an: Liveticker zum Krieg in Nahost",
+      "link": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T00:00:00+00:00"
+    },
+    {
+      "titel": "Krieg in Nahost: Explosionen in Maschhad und Teheran",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-01T23:21:33+00:00"
+    },
+    {
+      "titel": "Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale",
+      "link": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T22:44:00+00:00"
+    },
+    {
+      "titel": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+      "link": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T22:37:00+00:00"
+    },
+    {
+      "titel": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten",
+      "link": "https://www.spiegel.de/ausland/nahost-donald-trump-will-wohl-erneut-mit-sicherheitsteam-zu-iran-beraten-a-867a5e41-7b66-4d28-8be9-5fa14605ceca#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T22:00:00+00:00"
+    },
+    {
+      "titel": "Dänemark/Rostock: Fähre läuft nach Maschinenausfall vor Küste auf Grund",
+      "link": "https://www.spiegel.de/panorama/daenemark-rostock-faehre-laeuft-nach-maschinenausfall-vor-kueste-auf-grund-a-93addcbc-f30c-4fd4-91b4-1cdd359d38b5#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T21:27:00+00:00"
+    },
+    {
+      "titel": "Louie Pérez: »La Bamba«-Star ist tot",
+      "link": "https://www.spiegel.de/panorama/leute/louie-perez-la-bamba-star-ist-tot-a-f57e8fa8-c66d-4201-806c-4cb49c398187#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T21:09:00+00:00"
+    },
+    {
+      "titel": "The Who: Gitarrist Pete Townshend plant erstes Album nach sieben Jahren Pause",
+      "link": "https://www.spiegel.de/panorama/leute/the-who-gitarrist-pete-townshend-plant-erstes-album-nach-sieben-jahren-pause-a-a873af39-318a-424f-8456-59ccaf077531#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T20:40:00+00:00"
+    },
+    {
+      "titel": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
+      "link": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-01T20:28:00+00:00"
+    },
+    {
+      "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T19:52:14+00:00"
+    },
+    {
+      "titel": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-01T19:41:36+00:00"
     },
     {
       "titel": "Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
       "link": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T18:40:01+00:00"
-    },
-    {
-      "titel": "Silvester in Deutschland: Tote bei Böllerunfällen und Angriffe auf Einsatzkräfte",
-      "link": "https://www.spiegel.de/panorama/silvester-in-deutschland-tote-bei-boellerunfaellen-und-angriffe-auf-einsatzkraefte-a-9b018bfb-0078-41bd-b693-c1fcc457f10a#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:31:00+00:00"
-    },
-    {
-      "titel": "Skispringen: Windchaos beim Neujahrsspringen – Wellinger setzt Hoffnungszeichen",
-      "link": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:23:00+00:00"
-    },
-    {
-      "titel": "Brandenburg: Dienstleister des Landtags offenbar Ziel von Cyberangriff",
-      "link": "https://www.spiegel.de/panorama/brandenburg-dienstleister-des-landtags-offenbar-ziel-von-cyberangriff-a-a666e139-8c78-435c-a2d7-c946de14d663#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:21:00+00:00"
-    },
-    {
-      "titel": "Leberzirrhose: Was schützt die Leber vor Alkoholschäden?",
-      "link": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:14:00+00:00"
-    },
-    {
-      "titel": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
-      "link": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T18:02:00+00:00"
-    },
-    {
-      "titel": "Neujahrsschwimmen: Fotos aus der ganzen Welt",
-      "link": "https://www.spiegel.de/panorama/gesellschaft/neujahrsschwimmen-fotos-aus-der-ganzen-welt-a-a0be2355-9cde-4d7c-a006-d288fbdc04f1#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T17:52:00+00:00"
     },
     {
       "titel": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
@@ -65,18 +113,6 @@
       "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
       "quelle": "Tagesschau",
       "veroeffentlicht": "2027-01-01T17:38:20+00:00"
-    },
-    {
-      "titel": "Beziehung: Amira Aly kann sich bei ihrem Partner nicht entschuldigen",
-      "link": "https://www.spiegel.de/panorama/leute/beziehung-amira-aly-kann-sich-bei-ihrem-partner-nicht-entschuldigen-a-4192104c-214f-468a-b28f-ff3ba2fe8161#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T16:58:00+00:00"
-    },
-    {
-      "titel": "Portugals Könige im Mittelalter: Die verhängnisvolle Liebe von Prinz Pedro zu Inês",
-      "link": "https://www.spiegel.de/geschichte/portugals-koenige-im-mittelalter-die-verhaengnisvolle-liebe-von-prinz-pedro-zu-ines-a-6cb11e33-50ad-44ac-84df-8a1924d7fe3d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T16:42:00+00:00"
     },
     {
       "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
@@ -97,46 +133,16 @@
       "veroeffentlicht": "2027-01-01T15:20:02+00:00"
     },
     {
-      "titel": "Mindestlohn auf 14,60 Euro gestiegen",
-      "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T14:54:06+00:00"
-    },
-    {
-      "titel": "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
-      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T14:48:40+00:00"
-    },
-    {
-      "titel": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T14:06:00+00:00"
-    },
-    {
       "titel": "Leverkusen: Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
       "link": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T13:55:45+00:00"
     },
     {
-      "titel": "tagesschau live: So finden Sie unsere Live-Nachrichten",
-      "link": "https://www.tagesschau.de/mehr/tagesschau-live-nachrichten-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T13:44:51+00:00"
-    },
-    {
       "titel": "Explosion in Leverkusen: „Ein Wahnsinn, alles“",
       "link": "https://www.sueddeutsche.de/panorama/leverkusen-alkenrath-explosion-beziehungstat-ermittlungen-li.3603394",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T13:36:52+00:00"
-    },
-    {
-      "titel": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T13:35:37+00:00"
     },
     {
       "titel": "Anna-Fay Scharfenberg: Sie schenkt den deutschen Skispringern neue Hoffnung",
@@ -157,16 +163,10 @@
       "veroeffentlicht": "2027-01-01T12:47:13+00:00"
     },
     {
-      "titel": "Glosse: Das Streiflicht: Stellen wir 2027 doch einfach den Ton ab",
-      "link": "https://www.sueddeutsche.de/politik/streiflicht-berti-vogts-moenchengladbach-fernsehen-ton-aus-li.3603274",
+      "titel": "USA: Auffällig, wie laut J. D. Vance zu Kuba schweigt",
+      "link": "https://www.sueddeutsche.de/politik/j-d-vance-kuba-donald-trump-marco-rubio-pete-hegseth-li.3603089",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T12:03:18+00:00"
-    },
-    {
-      "titel": "Künstliche Intelligenz: Ist da drin jemand?",
-      "link": "https://www.sueddeutsche.de/kultur/bewusstsein-risiken-david-chalmers-daniel-dennett-openai-claude-li.3593207",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T11:58:50+00:00"
+      "veroeffentlicht": "2027-01-01T12:27:30+00:00"
     }
   ]
 }
