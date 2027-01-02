@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-02T00:44:31+00:00",
+  "aktualisiert": "2027-01-02T07:15:52+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,82 +7,118 @@
   },
   "meldungen": [
     {
-      "titel": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T00:37:17+00:00"
-    },
-    {
-      "titel": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
-      "link": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T00:26:00+00:00"
-    },
-    {
-      "titel": "Krieg in Nahost: USA und Israel greifen Iran an",
-      "link": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+      "titel": "Krieg in Nahost: Angriff auf Iran – USA setzen größte konventionelle Bombe ein",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-teheran-gbu-43-li.3600447",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-02T00:21:53+00:00"
+      "veroeffentlicht": "2027-01-02T07:09:00+00:00"
+    },
+    {
+      "titel": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T07:02:27+00:00"
+    },
+    {
+      "titel": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+      "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T07:00:19+00:00"
+    },
+    {
+      "titel": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T06:49:47+00:00"
     },
     {
       "titel": "USA und Israel greifen Iran an",
       "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T00:02:49+00:00"
+      "veroeffentlicht": "2027-01-02T06:49:03+00:00"
     },
     {
-      "titel": "USA und Israel greifen Iran an: Liveticker zum Krieg in Nahost",
+      "titel": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T06:19:38+00:00"
+    },
+    {
+      "titel": "Iran-Krieg: Für Trump ist Krieg offenbar die einzige Lösung",
       "link": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T00:00:00+00:00"
+      "veroeffentlicht": "2027-01-02T06:17:00+00:00"
     },
     {
-      "titel": "Krieg in Nahost: Explosionen in Maschhad und Teheran",
-      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
+      "titel": "Das ändert sich 2027 in der Klimapolitik",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T06:15:52+00:00"
+    },
+    {
+      "titel": "Fitness trotz wenig Zeit: Sanfter Einstieg mit Sportsnacks (SPIEGEL-Coaching, Folge 1)",
+      "link": "https://www.spiegel.de/fitness/fitness-trotz-wenig-zeit-sanfter-einstieg-mit-sportsnacks-spiegel-coaching-folge-1-a-f9721e71-5c52-41ad-86c3-e478cd0851b2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T06:15:00+00:00"
+    },
+    {
+      "titel": "Wie Königshäuser immer wieder neue Kniffe finden, um ihre Macht zu legitimieren",
+      "link": "https://www.spiegel.de/geschichte/wie-koenigshaeuser-immer-wieder-neue-kniffe-finden-um-ihre-macht-zu-legimitieren-a-afa3654a-478d-4fb4-bae1-681da4cbd9dd#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T06:08:00+00:00"
+    },
+    {
+      "titel": "»Tatort«-Vote: Wie gefiel Ihnen »Schützenfest« mit Maria Furtwängler?",
+      "link": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-schuetzenfest-mit-maria-furtwaengler-a-a7542ce9-b2c7-4ef2-9594-571ba6687fe9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T06:01:00+00:00"
+    },
+    {
+      "titel": "Bag Charms: Wie Anhänger für mehr Ordnung in der Handtasche sorgen",
+      "link": "https://www.spiegel.de/stil/bag-charms-wie-anhaenger-fuer-mehr-ordnung-in-der-handtasche-sorgen-a-1c6098c7-03fa-4ff3-8e1f-c08686034a6d#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T05:54:00+00:00"
+    },
+    {
+      "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T05:47:44+00:00"
+    },
+    {
+      "titel": "Friedrich Merz: Grünenchefin Dröge wirft dem Kanzler Gestümper vor",
+      "link": "https://www.spiegel.de/politik/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T05:27:00+00:00"
+    },
+    {
+      "titel": "News: Angriff auf Iran, Neuer US-Kongress, Laura Dahlmeier",
+      "link": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T05:21:00+00:00"
+    },
+    {
+      "titel": "Kalifornien: Wintersturm bringt Überschwemmungen und Schlammlawinen",
+      "link": "https://www.spiegel.de/panorama/ueberschwemmungen-und-schlammlawinen-in-kalifornien-a-53988739-59fc-48d1-9b24-5b1188a51092#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T04:55:00+00:00"
+    },
+    {
+      "titel": "Skihalle Alpincenter Hamburg-Wittenburg: Mein Selbstversuch als Outdoor-Fahrer",
+      "link": "https://www.spiegel.de/reise/deutschland/skihalle-alpincenter-hamburg-wittenburg-mein-selbstversuch-als-outdoor-fahrer-a-a10bd450-af0a-4c95-b864-15a3baa59deb#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T04:30:00+00:00"
+    },
+    {
+      "titel": "USA: Kriegsherr Trump – in den USA wird jetzt der Ruf nach einem Impeachment laut",
+      "link": "https://www.sueddeutsche.de/politik/trump-angriff-iran-bomben-teheran-israel-kongress-li.3603831",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T23:21:33+00:00"
+      "veroeffentlicht": "2027-01-02T04:28:07+00:00"
     },
     {
-      "titel": "Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale",
-      "link": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T22:44:00+00:00"
-    },
-    {
-      "titel": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
-      "link": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T22:37:00+00:00"
-    },
-    {
-      "titel": "Nahost: Donald Trump will wohl erneut mit Sicherheitsteam zu Iran beraten",
-      "link": "https://www.spiegel.de/ausland/nahost-donald-trump-will-wohl-erneut-mit-sicherheitsteam-zu-iran-beraten-a-867a5e41-7b66-4d28-8be9-5fa14605ceca#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T22:00:00+00:00"
-    },
-    {
-      "titel": "Dänemark/Rostock: Fähre läuft nach Maschinenausfall vor Küste auf Grund",
-      "link": "https://www.spiegel.de/panorama/daenemark-rostock-faehre-laeuft-nach-maschinenausfall-vor-kueste-auf-grund-a-93addcbc-f30c-4fd4-91b4-1cdd359d38b5#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T21:27:00+00:00"
-    },
-    {
-      "titel": "Louie Pérez: »La Bamba«-Star ist tot",
-      "link": "https://www.spiegel.de/panorama/leute/louie-perez-la-bamba-star-ist-tot-a-f57e8fa8-c66d-4201-806c-4cb49c398187#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T21:09:00+00:00"
-    },
-    {
-      "titel": "The Who: Gitarrist Pete Townshend plant erstes Album nach sieben Jahren Pause",
-      "link": "https://www.spiegel.de/panorama/leute/the-who-gitarrist-pete-townshend-plant-erstes-album-nach-sieben-jahren-pause-a-a873af39-318a-424f-8456-59ccaf077531#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T20:40:00+00:00"
-    },
-    {
-      "titel": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
-      "link": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-01T20:28:00+00:00"
+      "titel": "Gemeinsamer Militäreinsatz: USA und Israel greifen Iran an",
+      "link": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T00:21:53+00:00"
     },
     {
       "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
@@ -101,36 +137,6 @@
       "link": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T18:40:01+00:00"
-    },
-    {
-      "titel": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T17:45:53+00:00"
-    },
-    {
-      "titel": "Debatte über Böllerverbot auch zu Neujahr",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T17:38:20+00:00"
-    },
-    {
-      "titel": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
-      "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T16:09:13+00:00"
-    },
-    {
-      "titel": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
-      "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T15:46:07+00:00"
-    },
-    {
-      "titel": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T15:20:02+00:00"
     },
     {
       "titel": "Leverkusen: Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
@@ -161,12 +167,6 @@
       "link": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-probleme-ziele-2027-li.3589867",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T12:47:13+00:00"
-    },
-    {
-      "titel": "USA: Auffällig, wie laut J. D. Vance zu Kuba schweigt",
-      "link": "https://www.sueddeutsche.de/politik/j-d-vance-kuba-donald-trump-marco-rubio-pete-hegseth-li.3603089",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T12:27:30+00:00"
     }
   ]
 }
