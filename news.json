@@ -1,5 +1,5 @@
 {
-  "aktualisiert": "2027-01-02T07:15:52+00:00",
+  "aktualisiert": "2027-01-02T14:50:24+00:00",
   "anzahlProQuelle": {
     "Tagesschau": 9,
     "SPIEGEL": 9,
@@ -7,106 +7,136 @@
   },
   "meldungen": [
     {
-      "titel": "Krieg in Nahost: Angriff auf Iran – USA setzen größte konventionelle Bombe ein",
-      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-teheran-gbu-43-li.3600447",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-02T07:09:00+00:00"
-    },
-    {
-      "titel": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
-      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T07:02:27+00:00"
-    },
-    {
-      "titel": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
-      "link": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T07:00:19+00:00"
-    },
-    {
-      "titel": "Liveblog: ++ Israel startet neue Angriffswelle in Iran ++",
+      "titel": "Liveblog: ++ Trump spricht von \"Narco-Regime\" in Iran ++",
       "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T06:49:47+00:00"
+      "veroeffentlicht": "2027-01-02T14:46:09+00:00"
     },
     {
-      "titel": "USA und Israel greifen Iran an",
-      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "titel": "Oberfranken: Vermisster Autofahrer überlebt zwei Tage schwer verletzt im Freien",
+      "link": "https://www.spiegel.de/panorama/oberfranken-vermisster-autofahrer-ueberlebt-zwei-tage-schwer-verletzt-im-freien-a-be0ca8dc-42ae-4294-bd96-a2f9e5513ae8#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T14:37:00+00:00"
+    },
+    {
+      "titel": "Iran: Internationale Pressekommentare zu den Angriffen von US-Präsident Donald Trump",
+      "link": "https://www.spiegel.de/ausland/iran-internationale-pressekommentare-zu-den-angriffen-von-us-praesident-donald-trump-a-1d457a52-476f-4e60-8bcb-2c9fa25473b9#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T14:35:00+00:00"
+    },
+    {
+      "titel": "Krieg in Nahost: US-Präsident Trump äußert sich zu Angriffen auf Iran",
+      "link": "https://www.sueddeutsche.de/politik/liveblog-nahost-tote-iran-usa-israel-luftangriffe-teheran-atomanlagen-li.3600447",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T14:24:11+00:00"
+    },
+    {
+      "titel": "Iran-Krieg Live-Ticker: Das sagt Donald Trump zu den neuen Angriffen auf Iran",
+      "link": "https://www.spiegel.de/ausland/iran-krieg-live-ticker-das-sagt-donald-trump-zu-den-neuen-angriffen-auf-iran-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T14:24:00+00:00"
+    },
+    {
+      "titel": "Großbritannien: Statistik zeigt mehr Verkehrsverstöße bei Adeligen",
+      "link": "https://www.spiegel.de/mobilitaet/grossbritannien-statistik-zeigt-mehr-verkehrsverstoesse-bei-adeligen-a-3e967c72-1e6b-4a41-b2cb-27231225fb46#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T14:10:00+00:00"
+    },
+    {
+      "titel": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+      "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T06:49:03+00:00"
+      "veroeffentlicht": "2027-01-02T13:56:17+00:00"
     },
     {
-      "titel": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+      "titel": "Reaktionen auf Angriffe in Iran: „Illegal, völlig irrsinnig und sicherheitspolitisch kontraproduktiv“",
+      "link": "https://www.sueddeutsche.de/politik/nahost-angriffe-auf-iran-usa-israel-reaktionen-li.3603947",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T13:37:06+00:00"
+    },
+    {
+      "titel": "Donald Trump und Iran: Instagram-Fotos verwischen Grenzen zwischen Krieg und Show",
+      "link": "https://www.spiegel.de/kultur/donald-trump-und-iran-instagram-fotos-verwischen-grenzen-zwischen-krieg-und-show-a-477a2f8c-bda6-4432-9107-3bf4e3c23511#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T13:35:00+00:00"
+    },
+    {
+      "titel": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T06:19:38+00:00"
+      "veroeffentlicht": "2027-01-02T13:28:35+00:00"
     },
     {
-      "titel": "Iran-Krieg: Für Trump ist Krieg offenbar die einzige Lösung",
-      "link": "https://www.spiegel.de/ausland/usa-iran-iranische-staatsmedien-melden-explosionen-in-mehreren-staedten-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+      "titel": "KitschKrieg: »Gut genug ist ein Welthit. Fucking perfekt für uns.«",
+      "link": "https://www.spiegel.de/panorama/kitschkrieg-gut-genug-ist-ein-welthit-fucking-perfekt-fuer-uns-a-74a167ec-1c97-43e4-a66c-f70eea390a0d#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T06:17:00+00:00"
+      "veroeffentlicht": "2027-01-02T13:24:00+00:00"
     },
     {
-      "titel": "Das ändert sich 2027 in der Klimapolitik",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+      "titel": "Mojtaba Khamenei: Hat Israel einen bereits Toten abermals getötet?",
+      "link": "https://www.spiegel.de/ausland/mojtaba-khamenei-hat-israel-einen-bereits-toten-abermals-getoetet-a-cdf28a03-7149-437f-83f6-b65cdf180fec#ref=rss",
+      "quelle": "SPIEGEL",
+      "veroeffentlicht": "2027-01-02T13:09:00+00:00"
+    },
+    {
+      "titel": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T06:15:52+00:00"
+      "veroeffentlicht": "2027-01-02T12:46:43+00:00"
     },
     {
-      "titel": "Fitness trotz wenig Zeit: Sanfter Einstieg mit Sportsnacks (SPIEGEL-Coaching, Folge 1)",
-      "link": "https://www.spiegel.de/fitness/fitness-trotz-wenig-zeit-sanfter-einstieg-mit-sportsnacks-spiegel-coaching-folge-1-a-f9721e71-5c52-41ad-86c3-e478cd0851b2#ref=rss",
+      "titel": "Adidas-Chef Bjørn Gulden kritisiert DFB-Vorgehen beim Wechsel zu Nike",
+      "link": "https://www.spiegel.de/sport/fussball/adidas-chef-bjorn-gulden-kritisiert-dfb-vorgehen-beim-wechsel-zu-nike-a-b9225d57-6d89-4a99-ba8d-091d5627eeba#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T06:15:00+00:00"
+      "veroeffentlicht": "2027-01-02T12:46:00+00:00"
     },
     {
-      "titel": "Wie Königshäuser immer wieder neue Kniffe finden, um ihre Macht zu legitimieren",
-      "link": "https://www.spiegel.de/geschichte/wie-koenigshaeuser-immer-wieder-neue-kniffe-finden-um-ihre-macht-zu-legimitieren-a-afa3654a-478d-4fb4-bae1-681da4cbd9dd#ref=rss",
+      "titel": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T12:29:00+00:00"
+    },
+    {
+      "titel": "Neujahr: Unbekannte zünden Pyrotechnik, Kleidung von Spaziergänger fängt Feuer",
+      "link": "https://www.spiegel.de/panorama/neujahr-unbekannte-zuenden-pyrotechnik-kleidung-von-spaziergaenger-faengt-feuer-a-86b5a968-6e5b-4c82-a741-00273bb9c9a0#ref=rss",
       "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T06:08:00+00:00"
+      "veroeffentlicht": "2027-01-02T12:20:00+00:00"
     },
     {
-      "titel": "»Tatort«-Vote: Wie gefiel Ihnen »Schützenfest« mit Maria Furtwängler?",
-      "link": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-schuetzenfest-mit-maria-furtwaengler-a-a7542ce9-b2c7-4ef2-9594-571ba6687fe9#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T06:01:00+00:00"
-    },
-    {
-      "titel": "Bag Charms: Wie Anhänger für mehr Ordnung in der Handtasche sorgen",
-      "link": "https://www.spiegel.de/stil/bag-charms-wie-anhaenger-fuer-mehr-ordnung-in-der-handtasche-sorgen-a-1c6098c7-03fa-4ff3-8e1f-c08686034a6d#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T05:54:00+00:00"
-    },
-    {
-      "titel": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "titel": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
       "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
       "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-02T05:47:44+00:00"
+      "veroeffentlicht": "2027-01-02T12:08:29+00:00"
     },
     {
-      "titel": "Friedrich Merz: Grünenchefin Dröge wirft dem Kanzler Gestümper vor",
-      "link": "https://www.spiegel.de/politik/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T05:27:00+00:00"
+      "titel": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T11:56:25+00:00"
     },
     {
-      "titel": "News: Angriff auf Iran, Neuer US-Kongress, Laura Dahlmeier",
-      "link": "https://www.spiegel.de/politik/deutschland/news-angriff-auf-iran-neuer-us-kongress-laura-dahlmeier-a-79d10a69-e11a-42a2-b749-59bec4e01dcf#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T05:21:00+00:00"
+      "titel": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+      "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T10:57:38+00:00"
     },
     {
-      "titel": "Kalifornien: Wintersturm bringt Überschwemmungen und Schlammlawinen",
-      "link": "https://www.spiegel.de/panorama/ueberschwemmungen-und-schlammlawinen-in-kalifornien-a-53988739-59fc-48d1-9b24-5b1188a51092#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T04:55:00+00:00"
+      "titel": "Nahost: Jetzt ist es vor allem ein Krieg der USA",
+      "link": "https://www.sueddeutsche.de/politik/iran-krieg-donald-trump-israel-usa-chamenei-strasse-von-hormus-li.3603882",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T10:08:35+00:00"
     },
     {
-      "titel": "Skihalle Alpincenter Hamburg-Wittenburg: Mein Selbstversuch als Outdoor-Fahrer",
-      "link": "https://www.spiegel.de/reise/deutschland/skihalle-alpincenter-hamburg-wittenburg-mein-selbstversuch-als-outdoor-fahrer-a-a10bd450-af0a-4c95-b864-15a3baa59deb#ref=rss",
-      "quelle": "SPIEGEL",
-      "veroeffentlicht": "2027-01-02T04:30:00+00:00"
+      "titel": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+      "link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html",
+      "quelle": "Tagesschau",
+      "veroeffentlicht": "2027-01-02T10:02:22+00:00"
+    },
+    {
+      "titel": "Krieg in Nahost: Für den Nahen Osten beginnt der Albtraum erneut",
+      "link": "https://www.sueddeutsche.de/politik/iran-israel-angriff-raketen-drohnen-li.3603869",
+      "quelle": "Süddeutsche",
+      "veroeffentlicht": "2027-01-02T08:26:47+00:00"
     },
     {
       "titel": "USA: Kriegsherr Trump – in den USA wird jetzt der Ruf nach einem Impeachment laut",
@@ -121,52 +151,22 @@
       "veroeffentlicht": "2027-01-02T00:21:53+00:00"
     },
     {
-      "titel": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-      "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T19:52:14+00:00"
-    },
-    {
-      "titel": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
-      "quelle": "Tagesschau",
-      "veroeffentlicht": "2027-01-01T19:41:36+00:00"
-    },
-    {
       "titel": "Autofahren: Adieu, Tankrabatt. Gut, dass es dich nicht mehr gibt",
       "link": "https://www.sueddeutsche.de/meinung/kommentar-tankrabatt-benzinpreis-spritpreisdeckel-elektroauto-li.3603599",
       "quelle": "Süddeutsche",
       "veroeffentlicht": "2027-01-01T18:40:01+00:00"
     },
     {
-      "titel": "Leverkusen: Manche Männer denken immer noch, Gewalt gegen Frauen stünde ihnen zu",
-      "link": "https://www.sueddeutsche.de/meinung/gewalt-gegen-frauen-femizid-leverkusen-stefanie-hubig-kommentar-li.3603596",
+      "titel": "Spielfilmtipps zum Wochenende: Höchster Alarm zu allen Zeiten",
+      "link": "https://www.sueddeutsche.de/medien/fernsehen-film-tv-tipps-samstag-wochenende-li.3597154",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T13:55:45+00:00"
+      "veroeffentlicht": "2027-01-01T15:17:31+00:00"
     },
     {
-      "titel": "Explosion in Leverkusen: „Ein Wahnsinn, alles“",
-      "link": "https://www.sueddeutsche.de/panorama/leverkusen-alkenrath-explosion-beziehungstat-ermittlungen-li.3603394",
+      "titel": "Schach-Historie: „Kasparow war unglaublich“",
+      "link": "https://www.sueddeutsche.de/sport/schach-legenden-buch-kasparow-carlsen-sindarov-li.3590042",
       "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T13:36:52+00:00"
-    },
-    {
-      "titel": "Anna-Fay Scharfenberg: Sie schenkt den deutschen Skispringern neue Hoffnung",
-      "link": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T13:13:08+00:00"
-    },
-    {
-      "titel": "Deutsche Bahn: Ein neues Zeitalter im deutschen Fernverkehr",
-      "link": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-italo-flixtrain-fernverkehr-ice-li.3596045",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T12:47:37+00:00"
-    },
-    {
-      "titel": "Deutsche Bahn: „Ich würde den Job immer wieder antreten“",
-      "link": "https://www.sueddeutsche.de/wirtschaft/deutsche-bahn-probleme-ziele-2027-li.3589867",
-      "quelle": "Süddeutsche",
-      "veroeffentlicht": "2027-01-01T12:47:13+00:00"
+      "veroeffentlicht": "2027-01-01T14:46:55+00:00"
     }
   ]
 }
